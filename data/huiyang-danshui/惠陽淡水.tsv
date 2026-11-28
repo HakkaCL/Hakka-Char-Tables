@@ -29,7 +29,7 @@
 九	通	U+4E5D	giu3	g	iu	3	kiu3	志書·音例	
 书	簡	U+4E66	siu1	s	iu	1	siu1	志書·詞表	書房、背書、通書
 乱	簡	U+4E71	lon5	l	on	5	lon5	志書·詞表	雞亂
-乾	繁	U+4E7E	gon1	g	on	1	kon1	志書·詞表	蘿蔔乾
+乾	繁	U+4E7E	gon1	g	on	1	kon1	志書·詞表	蘿蔔乾、菜脯乾
 亂	繁	U+4E82	lon5	l	on	5	lon5	志書·詞表	雞亂
 争	簡	U+4E89	zang1	z	ang	1	tsaŋ1	志書·詞表	爭人家錢、爭
 事	通	U+4E8B	sii5	s	ii	5	sɿ5	志書·詞表	有事幹、事
@@ -292,7 +292,6 @@
 干	簡	U+5E72	gon5	g	on	5	kon5	志書·詞表	有事幹
 平	通	U+5E73	piang2	p	iang	2	pʰiaŋ2	志書·詞表	平
 年	通	U+5E74	ngen2	ng	en	2	ŋen2	志書·詞表	年打年、過年、年三十晚
-幹	繁	U+5E79	gon1	g	on	1	kon1	志書·詞表	菜脯幹
 幹	繁	U+5E79	gon5	g	on	5	kon5	志書·詞表	有事幹
 床	簡	U+5E8A	cong2	c	ong	2	tsʰoŋ2	志書·詞表、志書·音例	牀刀
 底	通	U+5E95	dai3	d	ai	3	tai3	志書·詞表	底衫、底、底下
@@ -710,7 +709,7 @@
 脚	簡	U+811A	giog7	g	iog	7	kiok7	志書·詞表	腳臂、腳盤頭、腳零肚
 脣	繁	U+8123	sun2	s	un	2	sun2	志書·詞表	嘴脣
 脫	繁	U+812B	tod7	t	od	7	tʰot7	志書·詞表	脫孝
-脯	通	U+812F	bu3	b	u	3	pu3	志書·詞表	菜脯幹
+脯	通	U+812F	bu3	b	u	3	pu3	志書·詞表	菜脯乾
 脱	簡	U+8131	tod7	t	od	7	tʰot7	志書·詞表	脫孝
 腈	通	U+8148	ziang1	z	iang	1	tsiaŋ1	志書·詞表	腈豬肉
 腈	通	U+8148	ci5	c	i	5	tsʰi5	志書·詞表	腈
@@ -750,7 +749,7 @@
 药	簡	U+836F	iog8		iog	8	iok8	志書·詞表、志書·音例	檢藥
 荷	通	U+8377	ho2	h	o	2	ho2	志書·詞表	芋荷
 莲	簡	U+83B2	len2	l	en	2	len2	志書·詞表	蓮藕
-菜	通	U+83DC	coi5	c	oi	5	tsʰoi5	志書·詞表	菜脯幹、角菜、青菜
+菜	通	U+83DC	coi5	c	oi	5	tsʰoi5	志書·詞表	菜脯乾、角菜、青菜
 華	繁	U+83EF	fa2	f	a	2	fa2	志書·音例	
 萝	簡	U+841D	lo2	l	o	2	lo2	志書·詞表	蘿蔔乾、蘿蔔擦、蘿蔔鋼
 落	通	U+843D	log7	l	og	7	lok7	志書·詞表	角落頭
