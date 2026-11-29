@@ -1,6 +1,6 @@
 # 長汀
 
-福建龍巖長汀。母本周存《長汀話詞典》（2023）正文逐條注音。5,932 條／4,920 字。
+福建龍巖長汀。母本周存《長汀話詞典》（2023）正文逐條注音。6,177 條／5,086 字。
 
 要點：
 
@@ -15,9 +15,9 @@
 以下按本表實際出現的客拼歸納；母本音系表以原書為準。
 
 - **聲母（23，含零聲母）**：b p m f v　d t n l　g k ng h　z c s　j q x　zh ch sh　∅
-- **韻母（27）**
-  - 陰聲：a e i o u ai eu ia ii io iu oo ua ue ui ioo
-  - 陽聲：ang eng ing ong ung iang iong oong uang ueng ioong
+- **韻母（29）**
+  - 陰聲：a e i o u ai eu ia ie ii io iu oo ua ue ui ioo
+  - 陽聲：ang eng ing ong ung iang ieng iong oong uang ueng ioong
 
 **聲調**（五調）
 

@@ -275,7 +275,6 @@
 傳	繁	U+50B3	chon2	ch	on	2	tʃʰon2	詞典、母語者表	
 債	繁	U+50B5	zai5	z	ai	5	tsai5	詞典、母語者表	
 傷	繁	U+50B7	shong1	sh	ong	1	ʃɔŋ1	詞典、母語者表	
-傻	通	U+50BB	ngog7	ng	og	7	ŋɔk7	詞典	
 傾	繁	U+50BE	cin3	c	in	3	tsʰin3	母語者表	
 僅	繁	U+50C5	giun3	g	iun	3	kiun3	詞典、母語者表	
 像	通	U+50CF	siong5	s	iong	5	siɔŋ5	母語者表	
@@ -1642,7 +1641,6 @@
 挑	通	U+6311	tiau1	t	iau	1	tʰiau1	母語者表	
 挖	通	U+6316	va1	v	a	1	va1	母語者表	
 挖	通	U+6316	vied7	v	ied	7	viet7	詞典	
-挞	簡	U+631E	sung3	s	ung	3	soŋ3	詞典	
 挟	簡	U+631F	giab8	g	iab	8	kiap8	母語者表	
 挠	簡	U+6320	nau2	n	au	2	nau2	母語者表	
 挡	簡	U+6321	dong3	d	ong	3	tɔŋ3	詞典、母語者表	
@@ -1764,7 +1762,6 @@
 播	通	U+64AD	bou1	b	ou	1	pou1	母語者表	
 撮	通	U+64AE	cod7	c	od	7	tsʰot7	母語者表	
 撰	通	U+64B0	chon5	ch	on	5	tʃʰon5	母語者表	
-撻	繁	U+64BB	sung3	s	ung	3	soŋ3	詞典	
 撼	通	U+64BC	ham5	h	am	5	ham5	母語者表	
 撿	繁	U+64BF	giam3	g	iam	3	kiam3	詞典、母語者表	
 擁	繁	U+64C1	rhung1	rh	ung	1	ʒoŋ1	詞典	
@@ -2473,7 +2470,6 @@
 灑	繁	U+7051	sa3	s	a	3	sa3	詞典	
 灘	繁	U+7058	tan1	t	an	1	tʰan1	詞典	
 火	通	U+706B	fou3	f	ou	3	fou3	詞典、母語者表	~不、~開
-火	通	U+706B	leeb8	l	eeb	8	læp8	詞典	~燒
 灭	簡	U+706D	mied8	m	ied	8	miet8	母語者表	
 灯	簡	U+706F	den1	d	en	1	ten1	詞典、母語者表	
 灰	通	U+7070	foi1	f	oi	1	foi1	詞典、母語者表	
@@ -3502,6 +3498,7 @@
 艱	繁	U+8271	gien1	g	ien	1	kien1	母語者表	
 色	通	U+8272	sed7	s	ed	7	set7	詞典、母語者表	
 艺	簡	U+827A	ngi5	ng	i	5	ŋi5	母語者表	
+艻	通	U+827B	led7	l	ed	7	let7	詞典	原書作「芳」，誤；~頭（成片長刺的灌木）
 艾	通	U+827E	ngei5	ng	ei	5	ŋei5	詞典	
 艾	通	U+827E	ngie5	ng	ie	5	ŋie5	母語者表	
 节	簡	U+8282	zied7	z	ied	7	tsiet7	詞典、母語者表	
@@ -3515,7 +3512,6 @@
 芭	通	U+82AD	ba1	b	a	1	pa1	母語者表	
 花	通	U+82B1	fa1	f	a	1	fa1	詞典、母語者表	
 芳	通	U+82B3	fong1	f	ong	1	fɔŋ1	母語者表	
-芳	通	U+82B3	led7	l	ed	7	let7	詞典	
 芹	通	U+82B9	kiun2	k	iun	2	kʰiun2	母語者表	
 芽	通	U+82BD	nga2	ng	a	2	ŋa2	母語者表	
 苍	簡	U+82CD	cong1	c	ong	1	tsʰɔŋ1	母語者表	
@@ -4779,8 +4775,7 @@
 鬼	通	U+9B3C	gui3	g	ui	3	kui3	詞典、母語者表	
 魁	通	U+9B41	kui2	k	ui	2	kʰui2	母語者表	
 魂	通	U+9B42	fun2	f	un	2	fun2	母語者表	
-魄	通	U+9B44	pag7	p	ag	7	pʰak7	母語者表	
-魅	通	U+9B45	pag7	p	ag	7	pʰak7	詞典	
+魄	通	U+9B44	pag7	p	ag	7	pʰak7	詞典、母語者表	原書作「魅」，誤；~力（魄力）
 魚	繁	U+9B5A	ngi2	ng	i	2	ŋi2	詞典	
 魚	繁	U+9B5A	ng2		ng	2	ŋ̩2	母語者表	
 魯	繁	U+9B6F	lu1	l	u	1	lu1	詞典、母語者表	
@@ -4879,6 +4874,7 @@
 𠊎	通	U+2028E	ngai2	ng	ai	2	ŋai2	詞典	
 𠢠	通	U+208A0	led7	l	ed	7	let7	詞典	附篇本字：荊棘（let①）
 𡝠	簡	U+21760	mei1	m	ei	1	mei1	詞典	附篇本字：母親（mei①）
+𢰊	通	U+22C0A	sung3	s	ung	3	soŋ3	詞典	附篇考證本字（《集韻·董韻》損動切，推也）；通~
 𤌍	通	U+2430D	kog7	k	og	7	kʰɔk7	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#160；~窯（仔）＝燜烤（番薯）
 𤙓	通	U+24653	tung1	t	ung	1	tʰoŋ1	詞典	
 𤶗	通	U+24D97	ngoi2	ng	oi	2	ŋoi2	詞典	附篇本字：癡（ngoi②）

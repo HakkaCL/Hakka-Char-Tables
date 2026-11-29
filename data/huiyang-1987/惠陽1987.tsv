@@ -46,6 +46,7 @@
 亮	通	U+4EAE	liong5	l	iong	5	lioŋ5	周日健1987·表五	
 人	通	U+4EBA	ngin2	ng	in	2	ŋin2	周日健1987·表四	
 仅	簡	U+4EC5	giun3	g	iun	3	kiun3	周日健1987·表四	
+仆	簡	U+4EC6	pug8	p	ug	8	pʰuk8	周日健1987·表五	
 仍	通	U+4ECD	in2		in	2	in2	周日健1987·表四	
 仓	簡	U+4ED3	cong1	c	ong	1	tsʰoŋ1	周日健1987·表五	
 他	通	U+4ED6	ta1	t	a	1	tʰa1	周日健1987·表一	
@@ -95,6 +96,7 @@
 傳	繁	U+50B3	con2	c	on	2	tsʰon2	周日健1987·表四	
 傻	通	U+50BB	so2	s	o	2	so2	周日健1987·表一	
 僅	繁	U+50C5	giun3	g	iun	3	kiun3	周日健1987·表四	
+僕	繁	U+50D5	pug8	p	ug	8	pʰuk8	周日健1987·表五	
 僞	繁	U+50DE	ngui3	ng	ui	3	ŋui3	周日健1987·表二	
 僧	通	U+50E7	sen1	s	en	1	sen1	周日健1987·表四	
 儉	繁	U+5109	kiang5	k	iang	5	kʰiaŋ5	周日健1987·表五	
@@ -203,7 +205,7 @@
 協	繁	U+5354	hiab8	h	iab	8	hiap8	周日健1987·表三	
 卖	簡	U+5356	mai5	m	ai	5	mai5	周日健1987·表二	
 博	通	U+535A	bog7	b	og	7	pok7	周日健1987·表五	
-卜	通	U+535C	bug8	b	ug	8	puk8	周日健1987·表五	
+卜	通	U+535C	bug7	b	ug	7	puk7	周日健1987·表五	
 占	簡	U+5360	zam5	z	am	5	tsam5	周日健1987·表三	
 卢	簡	U+5362	lu2	l	u	2	lu2	周日健1987·表一	
 印	通	U+5370	in5		in	5	in5	周日健1987·表四	
@@ -327,7 +329,7 @@
 夜	通	U+591C	ia5		ia	5	ia5	周日健1987·表一	
 够	簡	U+591F	geu5	g	eu	5	keu5	周日健1987·表二	
 夠	繁	U+5920	geu5	g	eu	5	keu5	周日健1987·表二	
-夢	繁	U+5922	mug7	m	ug	7	muk7	周日健1987·表五	
+夢	繁	U+5922	mung5	m	ung	5	muŋ5	周日健1987·表五	
 天	通	U+5929	tian1	t	ian	1	tʰian1	周日健1987·表三	
 央	通	U+592E	iong1		iong	1	ioŋ1	周日健1987·表五	
 失	通	U+5931	sid7	s	id	7	sit7	周日健1987·表四	
@@ -350,7 +352,7 @@
 妾	通	U+59BE	ciab7	c	iab	7	tsʰiap7	周日健1987·表三	
 姐	通	U+59D0	zia3	z	ia	3	tsia3	周日健1987·表一	
 姑	通	U+59D1	gu1	g	u	1	ku1	周日健1987·表一	
-姓	通	U+59D3	siang3	s	iang	3	siaŋ3	周日健1987·表五	
+姓	通	U+59D3	siang5	s	iang	5	siaŋ5	周日健1987·表五	
 委	通	U+59D4	vui1	v	ui	1	vui1	周日健1987·表二	
 姘	通	U+59D8	pin1	p	in	1	pʰin1	周日健1987·表四	
 姚	通	U+59DA	mi1	m	i	1	mi1	周日健1987·表一	
@@ -416,7 +418,7 @@
 层	簡	U+5C42	cen2	c	en	2	tsʰen2	周日健1987·表四	
 居	通	U+5C45	gi1	g	i	1	ki1	周日健1987·表一	
 屋	通	U+5C4B	vug7	v	ug	7	vuk7	周日健1987·表五	
-展	通	U+5C55	kiag8	k	iag	8	kʰiak8	周日健1987·表五	
+屐	通	U+5C50	kiag8	k	iag	8	kʰiak8	周日健1987·表五	
 屙	通	U+5C59	o1		o	1	o1	周日健1987·表一	
 屡	簡	U+5C61	lui1	l	ui	1	lui1	周日健1987·表二	
 屢	繁	U+5C62	lui1	l	ui	1	lui1	周日健1987·表二	
@@ -443,6 +445,7 @@
 布	通	U+5E03	bu5	b	u	5	pu5	周日健1987·表一	
 帖	通	U+5E16	tiab7	t	iab	7	tʰiap7	周日健1987·表三	
 帝	通	U+5E1D	di5	d	i	5	ti5	周日健1987·表一	
+席	簡	U+5E2D	ciag8	c	iag	8	tsʰiak8	周日健1987·表五	
 帮	簡	U+5E2E	bong1	b	ong	1	poŋ1	周日健1987·表五	
 常	通	U+5E38	song2	s	ong	2	soŋ2	周日健1987·表五	
 幫	繁	U+5E6B	bong1	b	ong	1	poŋ1	周日健1987·表五	
@@ -543,7 +546,7 @@
 懂	通	U+61C2	dung3	d	ung	3	tuŋ3	周日健1987·表五	
 懊	通	U+61CA	au5		au	5	au5	周日健1987·表二	
 懒	簡	U+61D2	lan1	l	an	1	lan1	周日健1987·表三	
-懵	通	U+61F5	mung5	m	ung	5	muŋ5	周日健1987·表五	
+懵	通	U+61F5	mung3	m	ung	3	muŋ3	周日健1987·表五	
 懶	繁	U+61F6	lan1	l	an	1	lan1	周日健1987·表三	
 懷	繁	U+61F7	fai2	f	ai	2	fai2	周日健1987·表二	
 戀	繁	U+6200	lian5	l	ian	5	lian5	周日健1987·表三	
@@ -586,7 +589,7 @@
 拖	通	U+62D6	to1	t	o	1	tʰo1	周日健1987·表一	
 拜	通	U+62DC	bai5	b	ai	5	pai5	周日健1987·表二	
 拢	簡	U+62E2	lung3	l	ung	3	luŋ3	周日健1987·表五	
-拱	通	U+62F1	giung5	g	iung	5	kiuŋ5	周日健1987·表五	原書注：kiuŋ⁵³ 猪：喂猪
+拱	通	U+62F1	giung3	g	iung	3	kiuŋ3	周日健1987·表五	
 拿	通	U+62FF	na1	n	a	1	na1	周日健1987·表一	
 按	通	U+6309	on5		on	5	on5	周日健1987·表四	原書注：ot¹ 开：扒开
 挑	通	U+6311	tiau1	t	iau	1	tʰiau1	周日健1987·表二	
@@ -598,7 +601,7 @@
 捞	簡	U+635E	lau1	l	au	1	lau1	周日健1987·表二	
 损	簡	U+635F	sun3	s	un	3	sun3	周日健1987·表四	
 换	簡	U+6362	von5	v	on	5	von5	周日健1987·表四	
-捧	通	U+6367	bung5	b	ung	5	puŋ5	周日健1987·表五	
+捧	通	U+6367	bung3	b	ung	3	puŋ3	周日健1987·表五	
 捲	繁	U+6372	gian3	g	ian	3	kian3	周日健1987·表三	
 捷	通	U+6377	ciab8	c	iab	8	tsʰiap8	周日健1987·表三	
 掃	繁	U+6383	sau5	s	au	5	sau5	周日健1987·表二	
@@ -647,7 +650,7 @@
 支	通	U+652F	zii1	z	ii	1	tsɿ1	周日健1987·表一	
 改	通	U+6539	goi3	g	oi	3	koi3	周日健1987·表二	
 放	通	U+653E	fong5	f	ong	5	foŋ5	周日健1987·表五	
-放	通	U+653E	biong2	b	iong	2	pioŋ2	周日健1987·表五	
+放	通	U+653E	biong5	b	iong	5	pioŋ5	周日健1987·表五	
 政	通	U+653F	zin5	z	in	5	tsin5	周日健1987·表四	
 故	通	U+6545	gu5	g	u	5	ku5	周日健1987·表一	
 救	通	U+6551	giu5	g	iu	5	kiu5	周日健1987·表二	
@@ -692,7 +695,7 @@
 晓	簡	U+6653	hiau3	h	iau	3	hiau3	周日健1987·表二	
 晡	通	U+6661	bu1	b	u	1	pu1	周日健1987·表一	
 景	通	U+666F	gin3	g	in	3	kin3	周日健1987·表四	
-晴	通	U+6674	ziang1	z	iang	1	tsiaŋ1	周日健1987·表五	
+晴	通	U+6674	ciang2	c	iang	2	tsʰiaŋ2	周日健1987·表五	
 暖	通	U+6696	non1	n	on	1	non1	周日健1987·表四	
 暗	通	U+6697	am5		am	5	am5	周日健1987·表三	
 暮	通	U+66AE	mu5	m	u	5	mu5	周日健1987·表一	
@@ -700,6 +703,7 @@
 曉	繁	U+66C9	hiau3	h	iau	3	hiau3	周日健1987·表二	
 曬	繁	U+66EC	sai5	s	ai	5	sai5	周日健1987·表二	
 曲	通	U+66F2	kiug7	k	iug	7	kʰiuk7	周日健1987·表五	
+曲	簡	U+66F2	giug8	g	iug	8	kiuk8	周日健1987·表五	
 更	通	U+66F4	gen5	g	en	5	ken5	周日健1987·表四	
 書	繁	U+66F8	su1	s	u	1	su1	周日健1987·表一	
 最	通	U+6700	zui5	z	ui	5	tsui5	周日健1987·表二	
@@ -708,7 +712,7 @@
 朋	通	U+670B	pen2	p	en	2	pʰen2	周日健1987·表四	
 服	通	U+670D	fug8	f	ug	8	fuk8	周日健1987·表五	
 望	通	U+671B	mong5	m	ong	5	moŋ5	周日健1987·表五	
-木	通	U+6728	mug8	m	ug	8	muk8	周日健1987·表五	
+木	通	U+6728	mug7	m	ug	7	muk7	周日健1987·表五	
 末	通	U+672B	mad8	m	ad	8	mat8	周日健1987·表三	
 本	通	U+672C	bun3	b	un	3	pun3	周日健1987·表四	
 术	簡	U+672F	sud8	s	ud	8	sut8	周日健1987·表四	
@@ -719,9 +723,9 @@
 权	簡	U+6743	kian2	k	ian	2	kʰian2	周日健1987·表三	
 村	通	U+6751	cun1	c	un	1	tsʰun1	周日健1987·表四	
 杓	通	U+6753	sog8	s	og	8	sok8	周日健1987·表五	
-杠	簡	U+6760	mong1	m	ong	1	moŋ1	周日健1987·表五	
 条	簡	U+6761	tiau2	t	iau	2	tʰiau2	周日健1987·表二	
 来	簡	U+6765	loi2	l	oi	2	loi2	周日健1987·表二	
+杧	通	U+6767	mong1	m	ong	1	moŋ1	周日健1987·表五	
 杭	通	U+676D	hong2	h	ong	2	hoŋ2	周日健1987·表五	
 杯	通	U+676F	bui1	b	ui	1	pui1	周日健1987·表二	
 杰	簡	U+6770	giad8	g	iad	8	kiat8	周日健1987·表三	
@@ -755,7 +759,7 @@
 桥	簡	U+6865	kiau2	k	iau	2	kʰiau2	周日健1987·表二	
 桶	通	U+6876	tung3	t	ung	3	tʰuŋ3	周日健1987·表五	
 條	繁	U+689D	tiau2	t	iau	2	tʰiau2	周日健1987·表二	
-梦	簡	U+68A6	mug7	m	ug	7	muk7	周日健1987·表五	
+梦	簡	U+68A6	mung5	m	ung	5	muŋ5	周日健1987·表五	
 械	通	U+68B0	hai5	h	ai	5	hai5	周日健1987·表二	
 梳	通	U+68B3	so1	s	o	1	so1	周日健1987·表一	
 检	簡	U+68C0	giam3	g	iam	3	kiam3	周日健1987·表三	
@@ -772,7 +776,6 @@
 榄	簡	U+6984	nam3	n	am	3	nam3	周日健1987·表三	
 榜	通	U+699C	bong3	b	ong	3	poŋ3	周日健1987·表五	
 槍	繁	U+69CD	ciong1	c	iong	1	tsʰioŋ1	周日健1987·表五	
-槓	繁	U+69D3	mong1	m	ong	1	moŋ1	周日健1987·表五	
 樓	繁	U+6A13	leu2	l	eu	2	leu2	周日健1987·表二	
 標	繁	U+6A19	biau1	b	iau	1	piau1	周日健1987·表二	
 樣	繁	U+6A23	iong5		iong	5	ioŋ5	周日健1987·表五	
@@ -916,7 +919,7 @@
 焦	通	U+7126	ziau1	z	iau	1	tsiau1	周日健1987·表二	
 然	通	U+7136	ian2		ian	2	ian2	周日健1987·表三	
 煎	通	U+714E	zian1	z	ian	1	tsian1	周日健1987·表三	
-煤	通	U+7164	sab8	s	ab	8	sap8	周日健1987·表三	
+煠	通	U+7160	sab8	s	ab	8	sap8	周日健1987·表三	
 煨	通	U+7168	voi1	v	oi	1	voi1	周日健1987·表二	
 煮	通	U+716E	zu3	z	u	3	tsu3	周日健1987·表一	
 熊	通	U+718A	hiung2	h	iung	2	hiuŋ2	周日健1987·表五	
@@ -937,6 +940,7 @@
 片	通	U+7247	pian3	p	ian	3	pʰian3	周日健1987·表三	
 牙	通	U+7259	nga2	ng	a	2	ŋa2	周日健1987·表一	
 牛	通	U+725B	ngiu2	ng	iu	2	ŋiu2	周日健1987·表二	
+牧	通	U+7267	mug8	m	ug	8	muk8	周日健1987·表五	
 牵	簡	U+7275	kian1	k	ian	1	kʰian1	周日健1987·表三	
 牽	繁	U+727D	kian1	k	ian	1	kʰian1	周日健1987·表三	
 狂	通	U+72C2	kong2	k	ong	2	kʰoŋ2	周日健1987·表五	
@@ -1006,7 +1010,7 @@
 看	通	U+770B	kon5	k	on	5	kʰon5	周日健1987·表四	
 眼	通	U+773C	ngan3	ng	an	3	ŋan3	周日健1987·表三	
 着	通	U+7740	cog8	c	og	8	tsʰok8	周日健1987·表五	
-睛	通	U+775B	ciang2	c	iang	2	tsʰiaŋ2	周日健1987·表五	
+睛	通	U+775B	ziang1	z	iang	1	tsiaŋ1	周日健1987·表五	
 睡	通	U+7761	soi5	s	oi	5	soi5	周日健1987·表二	
 督	通	U+7763	dug7	d	ug	7	tuk7	周日健1987·表五	
 瞎	通	U+778E	had7	h	ad	7	hat7	周日健1987·表三	
@@ -1024,7 +1028,7 @@
 碑	通	U+7891	bi1	b	i	1	pi1	周日健1987·表一	
 碓	通	U+7893	doi5	d	oi	5	toi5	周日健1987·表二	
 碗	通	U+7897	von3	v	on	3	von3	周日健1987·表四	
-碰	通	U+78B0	pug7	p	ug	7	pʰuk7	周日健1987·表五	
+碰	通	U+78B0	pung5	p	ung	5	pʰuŋ5	周日健1987·表五	
 碾	通	U+78BE	ngian3	ng	ian	3	ŋian3	周日健1987·表三	
 磅	通	U+78C5	pong5	p	ong	5	pʰoŋ5	周日健1987·表五	
 磨	通	U+78E8	mo2	m	o	2	mo2	周日健1987·表一	
@@ -1078,6 +1082,7 @@
 笪	通	U+7B2A	dad7	d	ad	7	tat7	周日健1987·表三	
 筆	繁	U+7B46	bid7	b	id	7	pit7	周日健1987·表四	
 等	通	U+7B49	den3	d	en	3	ten3	周日健1987·表四	
+筐	通	U+7B50	kiong1	k	iong	1	kʰioŋ1	周日健1987·表五	
 答	通	U+7B54	dab7	d	ab	7	tap7	周日健1987·表三	
 签	簡	U+7B7E	ciam1	c	iam	1	tsʰiam1	周日健1987·表三	
 算	通	U+7B97	son5	s	on	5	son5	周日健1987·表四	
@@ -1086,7 +1091,7 @@
 範	繁	U+7BC4	fam5	f	am	5	fam5	周日健1987·表三	
 篇	通	U+7BC7	pian1	p	ian	1	pʰian1	周日健1987·表三	
 篮	簡	U+7BEE	lam2	l	am	2	lam2	周日健1987·表三	
-篷	通	U+7BF7	pung3	p	ung	3	pʰuŋ3	周日健1987·表五	
+篷	通	U+7BF7	pung2	p	ung	2	pʰuŋ2	周日健1987·表五	
 簪	通	U+7C2A	zam1	z	am	1	tsam1	周日健1987·表三	
 籃	繁	U+7C43	lam2	l	am	2	lam2	周日健1987·表三	
 籤	繁	U+7C64	ciam1	c	iam	1	tsʰiam1	周日健1987·表三	
@@ -1107,7 +1112,7 @@
 索	通	U+7D22	sog7	s	og	7	sok7	周日健1987·表五	
 紫	通	U+7D2B	zii3	z	ii	3	tsɿ3	周日健1987·表一	
 細	繁	U+7D30	se5	s	e	5	se5	周日健1987·表一	
-網	繁	U+7DB2	miong1	m	iong	1	mioŋ1	周日健1987·表五	
+網	繁	U+7DB2	miong2	m	iong	2	mioŋ2	周日健1987·表五	
 緒	繁	U+7DD2	si5	s	i	5	si5	周日健1987·表一	
 線	繁	U+7DDA	sian5	s	ian	5	sian5	周日健1987·表三	
 緬	繁	U+7DEC	mian3	m	ian	3	mian3	周日健1987·表三	
@@ -1124,7 +1129,7 @@
 缅	簡	U+7F05	mian3	m	ian	3	mian3	周日健1987·表三	
 缴	簡	U+7F34	giau3	g	iau	3	kiau3	周日健1987·表二	
 缺	通	U+7F3A	kiad7	k	iad	7	kʰiat7	周日健1987·表三	
-网	簡	U+7F51	miong1	m	iong	1	mioŋ1	周日健1987·表五	
+网	簡	U+7F51	miong2	m	iong	2	mioŋ2	周日健1987·表五	
 罕	通	U+7F55	hon3	h	on	3	hon3	周日健1987·表四	
 罗	簡	U+7F57	lo2	l	o	2	lo2	周日健1987·表一	
 罪	通	U+7F6A	cui5	c	ui	5	tsʰui5	周日健1987·表二	
@@ -1164,7 +1169,7 @@
 胸	通	U+80F8	hiung1	h	iung	1	hiuŋ1	周日健1987·表五	
 能	通	U+80FD	nen2	n	en	2	nen2	周日健1987·表四	
 脑	簡	U+8111	nau3	n	au	3	nau3	周日健1987·表二	
-脚	簡	U+811A	giong5	g	iong	5	kioŋ5	周日健1987·表五	
+脚	簡	U+811A	giog7	g	iog	7	kiok7	周日健1987·表五	
 脫	繁	U+812B	tod7	t	od	7	tʰot7	周日健1987·表四	
 脯	通	U+812F	pu2	p	u	2	pʰu2	周日健1987·表一	
 脱	簡	U+8131	tod7	t	od	7	tʰot7	周日健1987·表四	
@@ -1177,7 +1182,7 @@
 腫	繁	U+816B	zung3	z	ung	3	tsuŋ3	周日健1987·表五	
 腮	通	U+816E	soi1	s	oi	1	soi1	周日健1987·表二	
 腰	通	U+8170	iau1		iau	1	iau1	周日健1987·表二	
-腳	繁	U+8173	giong5	g	iong	5	kioŋ5	周日健1987·表五	
+腳	繁	U+8173	giog7	g	iog	7	kiok7	周日健1987·表五	
 腻	簡	U+817B	ni5	n	i	5	ni5	周日健1987·表一	
 腾	簡	U+817E	ten2	t	en	2	tʰen2	周日健1987·表四	
 腿	通	U+817F	tui3	t	ui	3	tʰui3	周日健1987·表二	
@@ -1220,10 +1225,10 @@
 葬	通	U+846C	zong5	z	ong	5	tsoŋ5	周日健1987·表五	
 葱	簡	U+8471	siung1	s	iung	1	siuŋ1	周日健1987·表五	
 葵	通	U+8475	kui2	k	ui	2	kʰui2	周日健1987·表二	
-蒂	通	U+8482	ciag8	c	iag	8	tsʰiak8	周日健1987·表五	
 蒋	簡	U+848B	ziong3	z	iong	3	tsioŋ3	周日健1987·表五	
-蒙	通	U+8499	mung3	m	ung	3	muŋ3	周日健1987·表五	
+蒙	通	U+8499	mung2	m	ung	2	muŋ2	周日健1987·表五	
 蒿	通	U+84BF	hau1	h	au	1	hau1	周日健1987·表二	
+蓆	繁	U+84C6	ciag8	c	iag	8	tsʰiak8	周日健1987·表五	
 蓋	繁	U+84CB	goi5	g	oi	5	koi5	周日健1987·表二	
 蔑	通	U+8511	miad7	m	iad	7	miat7	周日健1987·表三	
 蔡	通	U+8521	cai5	c	ai	5	tsʰai5	周日健1987·表二	
@@ -1365,7 +1370,6 @@
 赠	簡	U+8D60	zen5	z	en	5	tsen5	周日健1987·表四	
 走	通	U+8D70	zeu3	z	eu	3	tseu3	周日健1987·表二	
 趋	簡	U+8D8B	ci1	c	i	1	tsʰi1	周日健1987·表一	
-趣	通	U+8DA3	giug8	g	iug	8	kiuk8	周日健1987·表五	
 趣	通	U+8DA3	ci5	c	i	5	tsʰi5	周日健1987·表一	
 趨	繁	U+8DA8	ci1	c	i	1	tsʰi1	周日健1987·表一	
 足	通	U+8DB3	ziug7	z	iug	7	tsiuk7	周日健1987·表五	
@@ -1445,7 +1449,7 @@
 酿	簡	U+917F	ngiong5	ng	iong	5	ŋioŋ5	周日健1987·表五	
 醃	繁	U+9183	iab7		iab	7	iap7	周日健1987·表三	
 醃	繁	U+9183	zoi1	z	oi	1	tsoi1	周日健1987·表二	
-醒	通	U+9192	siang2	s	iang	2	siaŋ2	周日健1987·表五	
+醒	通	U+9192	siang3	s	iang	3	siaŋ3	周日健1987·表五	
 醬	繁	U+91AC	ziong5	z	iong	5	tsioŋ5	周日健1987·表五	
 醮	通	U+91AE	ziau5	z	iau	5	tsiau5	周日健1987·表二	
 釀	繁	U+91C0	ngiong5	ng	iong	5	ŋioŋ5	周日健1987·表五	
@@ -1465,7 +1469,6 @@
 錢	繁	U+9322	cian2	c	ian	2	tsʰian2	周日健1987·表三	
 錦	繁	U+9326	gim3	g	im	3	kim3	周日健1987·表三	
 錫	繁	U+932B	siag7	s	iag	7	siak7	周日健1987·表五	
-鍍	繁	U+934D	vog8	v	og	8	vok8	周日健1987·表五	
 鍬	繁	U+936C	ciau1	c	iau	1	tsʰiau1	周日健1987·表二	
 鎖	繁	U+9396	so3	s	o	3	so3	周日健1987·表一	
 鏟	繁	U+93DF	can3	c	an	3	tsʰan3	周日健1987·表三	
@@ -1473,6 +1476,7 @@
 鐃	繁	U+9403	nau2	n	au	2	nau2	周日健1987·表二	
 鐵	繁	U+9435	tiad7	t	iad	7	tʰiat7	周日健1987·表三	
 鐸	繁	U+9438	tog8	t	og	8	tʰok8	周日健1987·表五	
+鑊	繁	U+944A	vog8	v	og	8	vok8	周日健1987·表五	
 鑑	繁	U+9451	gam5	g	am	5	kam5	周日健1987·表三	
 鑽	繁	U+947D	zon5	z	on	5	tson5	周日健1987·表四	
 针	簡	U+9488	zim1	z	im	1	tsim1	周日健1987·表三	
@@ -1496,8 +1500,8 @@
 锦	簡	U+9526	gim3	g	im	3	kim3	周日健1987·表三	
 锯	簡	U+952F	gi5	g	i	5	ki5	周日健1987·表一	
 锹	簡	U+9539	ciau1	c	iau	1	tsʰiau1	周日健1987·表二	
-镀	簡	U+9540	vog8	v	og	8	vok8	周日健1987·表五	
 镜	簡	U+955C	giang5	g	iang	5	kiaŋ5	周日健1987·表五	原書注：kiak¹：快
+镬	簡	U+956C	vog8	v	og	8	vok8	周日健1987·表五	
 門	繁	U+9580	mun2	m	un	2	mun2	周日健1987·表四	
 閉	繁	U+9589	bi5	b	i	5	pi5	周日健1987·表一	
 開	繁	U+958B	hoi1	h	oi	1	hoi1	周日健1987·表二	
@@ -1629,6 +1633,7 @@
 鹅	簡	U+9E45	ngo2	ng	o	2	ŋo2	周日健1987·表一	
 麥	繁	U+9EA5	mag8	m	ag	8	mak8	周日健1987·表五	
 麦	簡	U+9EA6	mag8	m	ag	8	mak8	周日健1987·表五	
+麴	繁	U+9EB4	giug8	g	iug	8	kiuk8	周日健1987·表五	
 麻	通	U+9EBB	ma2	m	a	2	ma2	周日健1987·表一	原書注：阿 ma¹¹：祖母
 黃	繁	U+9EC3	vong2	v	ong	2	voŋ2	周日健1987·表五	
 黄	簡	U+9EC4	vong2	v	ong	2	voŋ2	周日健1987·表五	
