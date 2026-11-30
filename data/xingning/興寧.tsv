@@ -30,8 +30,8 @@
 下	通	U+4E0B	ha5	h	a	5	ha5	同音字表	文讀；~~、~想
 不	通	U+4E0D	bud7	b	ud	7	put7	同音字表	時~時、爛屎~通
 不	通	U+4E0D	dun3	d	un	3	tun3	同音字表	燭~、黦~
-與	繁	U+8207	rhi1	rh	i	1	ʐʅ1	同音字表	
-与	簡	U+4E0E	rhi1	rh	i	1	ʐʅ1	同音字表	
+與	繁	U+8207	rhii1	rh	ii	1	ʐʅ1	同音字表	
+与	簡	U+4E0E	rhii1	rh	ii	1	ʐʅ1	同音字表	
 丐	通	U+4E10	goi5	g	oi	5	kɔi5	同音字表	
 丐	通	U+4E10	mien3	m	ien	3	mien3	同音字表	
 丑	通	U+4E11	chu3	ch	u	3	tʂʰu3	同音字表	
@@ -88,7 +88,7 @@
 么	簡	U+4E48	rhau1	rh	au	1	ʐau1	同音字表	小
 義	繁	U+7FA9	ni5	n	i	5	ni5	同音字表	
 义	簡	U+4E49	ni5	n	i	5	ni5	同音字表	
-之	通	U+4E4B	zhi1	zh	i	1	tʂʅ1	同音字表	
+之	通	U+4E4B	zhii1	zh	ii	1	tʂʅ1	同音字表	
 烏	繁	U+70CF	vu1	v	u	1	vu1	同音字表	
 乌	簡	U+4E4C	vu1	v	u	1	vu1	同音字表	
 乍	通	U+4E4D	za5	z	a	5	tsa5	同音字表	
@@ -113,7 +113,7 @@
 亂	繁	U+4E82	lon5	l	on	5	lɔn5	同音字表	
 乱	簡	U+4E71	lon5	l	on	5	lɔn5	同音字表	
 乳	通	U+4E73	nien5	n	ien	5	nien5	同音字表	白讀；~嘴、~姑
-乳	通	U+4E73	rhi1	rh	i	1	ʐʅ1	同音字表	文讀
+乳	通	U+4E73	rhii1	rh	ii	1	ʐʅ1	同音字表	文讀
 乾	繁	U+4E7E	gon1	g	on	1	kɔn1	同音字表	同干
 乾	繁	U+4E7E	kien2	k	ien	2	kʰien2	同音字表	~坤
 干	簡	U+5E72	kien2	k	ien	2	kʰien2	同音字表	~坤
@@ -125,7 +125,7 @@
 争	簡	U+4E89	zien1	z	ien	1	tsien1	同音字表	文讀
 事	通	U+4E8B	sii5	s	ii	5	sɿ5	同音字表	
 二	通	U+4E8C	ni5	n	i	5	ni5	同音字表	
-于	通	U+4E8E	rhi1	rh	i	1	ʐʅ1	同音字表	
+于	通	U+4E8E	rhii1	rh	ii	1	ʐʅ1	同音字表	
 虧	繁	U+8667	kui1	k	ui	1	kʰui1	同音字表	
 亏	簡	U+4E8F	kui1	k	ui	1	kʰui1	同音字表	
 雲	繁	U+96F2	rhun2	rh	un	2	ʐun2	同音字表	
@@ -154,8 +154,8 @@
 亲	簡	U+4EB2	cin1	c	in	1	tsʰin1	同音字表	
 亹	通	U+4EB9	mun2	m	un	2	mun2	同音字表	~源
 人	通	U+4EBA	nin2	n	in	2	nin2	同音字表	
-億	繁	U+5104	rhi5	rh	i	5	ʐʅ5	同音字表	
-亿	簡	U+4EBF	rhi5	rh	i	5	ʐʅ5	同音字表	
+億	繁	U+5104	rhii5	rh	ii	5	ʐʅ5	同音字表	
+亿	簡	U+4EBF	rhii5	rh	ii	5	ʐʅ5	同音字表	
 什	通	U+4EC0	zhug8	zh	ug	8	tʂuk8	同音字表	
 仁	通	U+4EC1	du3	d	u	3	tu3	同音字表	
 仁	通	U+4EC1	rhin2	rh	in	2	ʐin2	同音字表	松~、欖~
@@ -187,7 +187,7 @@
 仟	通	U+4EDF	cien1	c	ien	1	tsʰien1	同音字表	
 代	通	U+4EE3	toi5	t	oi	5	tʰɔi5	同音字表	
 令	通	U+4EE4	lin5	l	in	5	lin5	同音字表	
-以	通	U+4EE5	rhi1	rh	i	1	ʐʅ1	同音字表	
+以	通	U+4EE5	rhii1	rh	ii	1	ʐʅ1	同音字表	
 仨	通	U+4EE8	sa1	s	a	1	sa1	同音字表	
 儀	繁	U+5100	ni2	n	i	2	ni2	同音字表	
 仪	簡	U+4EEA	ni2	n	i	2	ni2	同音字表	
@@ -207,7 +207,7 @@
 份	通	U+4EFD	fun5	f	un	5	fun5	同音字表	
 仿	通	U+4EFF	fong3	f	ong	3	fɔŋ3	同音字表	
 企	通	U+4F01	ki1	k	i	1	kʰi1	同音字表	
-伊	通	U+4F0A	rhi2	rh	i	2	ʐʅ2	同音字表	
+伊	通	U+4F0A	rhii2	rh	ii	2	ʐʅ2	同音字表	
 伍	通	U+4F0D	ng3		ng	3	ŋ̍3	同音字表	
 伎	通	U+4F0E	ki1	k	i	1	kʰi1	同音字表	
 伏	通	U+4F0F	fug7	f	ug	7	fuk7	同音字表	~日
@@ -225,8 +225,8 @@
 会	簡	U+4F1A	fi5	f	i	5	fi5	同音字表	文讀
 会	簡	U+4F1A	kai5	k	ai	5	kʰai5	同音字表	~計
 会	簡	U+4F1A	voi5	v	oi	5	vɔi5	同音字表	吉~里、老虎也~督目睡
-傴	繁	U+50B4	rhi3	rh	i	3	ʐʅ3	同音字表	
-伛	簡	U+4F1B	rhi3	rh	i	3	ʐʅ3	同音字表	
+傴	繁	U+50B4	rhii3	rh	ii	3	ʐʅ3	同音字表	
+伛	簡	U+4F1B	rhii3	rh	ii	3	ʐʅ3	同音字表	
 傘	繁	U+5098	san5	s	an	5	san5	同音字表	
 伞	簡	U+4F1E	san5	s	an	5	san5	同音字表	
 偉	繁	U+5049	vi3	v	i	3	vi3	同音字表	
@@ -266,7 +266,7 @@
 體	繁	U+9AD4	ti3	t	i	3	tʰi3	同音字表	
 体	簡	U+4F53	ti3	t	i	3	tʰi3	同音字表	
 何	通	U+4F55	ho2	h	o	2	hɔ2	同音字表	
-余	通	U+4F59	rhi2	rh	i	2	ʐʅ2	同音字表	
+余	通	U+4F59	rhii2	rh	ii	2	ʐʅ2	同音字表	
 佚	通	U+4F5A	rhid8	rh	id	8	ʐit8	同音字表	
 佛	通	U+4F5B	fud7	f	ud	7	fut7	同音字表	彷~
 佛	通	U+4F5B	fud8	f	ud	8	fut8	同音字表	臭狐~
@@ -302,7 +302,7 @@
 侘	通	U+4F98	ca5	c	a	5	tsʰa5	同音字表	
 供	通	U+4F9B	giung1	g	iung	1	kiuŋ1	同音字表	
 侜	通	U+4F9C	zhu1	zh	u	1	tʂu1	同音字表	
-依	通	U+4F9D	rhi3	rh	i	3	ʐʅ3	同音字表	
+依	通	U+4F9D	rhii3	rh	ii	3	ʐʅ3	同音字表	
 依	通	U+4F9D	si1	s	i	1	si1	同音字表	
 侶	繁	U+4FB6	li3	l	i	3	li3	同音字表	
 侣	簡	U+4FA3	li3	l	i	3	li3	同音字表	
@@ -322,7 +322,7 @@
 侵	通	U+4FB5	ciung1	c	iung	1	tsʰiuŋ1	同音字表	
 便	通	U+4FBF	pien2	p	ien	2	pʰien2	同音字表	~宜
 便	通	U+4FBF	pien5	p	ien	5	pʰien5	同音字表	方~、~等
-係	繁	U+4FC2	shi5	sh	i	5	ʂʅ5	同音字表	
+係	繁	U+4FC2	shii5	sh	ii	5	ʂʅ5	同音字表	
 促	通	U+4FC3	cug7	c	ug	7	tsʰuk7	同音字表	
 俄	通	U+4FC4	ngo2	ng	o	2	ŋɔ2	同音字表	
 俅	通	U+4FC5	kiu2	k	iu	2	kʰiu2	同音字表	
@@ -350,7 +350,7 @@
 俩	簡	U+4FE9	liong3	l	iong	3	liɔŋ3	同音字表	
 儷	繁	U+5137	li5	l	i	5	li5	同音字表	
 俪	簡	U+4FEA	li5	l	i	5	li5	同音字表	
-修	通	U+4FEE	chi1	ch	i	1	tʂʰʅ1	同音字表	
+修	通	U+4FEE	chii1	ch	ii	1	tʂʰʅ1	同音字表	
 修	通	U+4FEE	siu1	s	iu	1	siu1	同音字表	矛~
 俯	通	U+4FEF	fu3	f	u	3	fu3	同音字表	
 俱	通	U+4FF1	ki5	k	i	5	kʰi5	同音字表	
@@ -360,7 +360,7 @@
 俶	通	U+4FF6	tid7	t	id	7	tʰit7	同音字表	灑脫
 俸	通	U+4FF8	fung5	f	ung	5	fuŋ5	同音字表	
 俺	通	U+4FFA	ang1		ang	1	aŋ1	同音字表	
-俼	通	U+4FFC	rhi2	rh	i	2	ʐʅ2	同音字表	
+俼	通	U+4FFC	rhii2	rh	ii	2	ʐʅ2	同音字表	
 俾	通	U+4FFE	bi1	b	i	1	pi1	同音字表	
 俾	通	U+4FFE	pi1	p	i	1	pʰi1	同音字表	
 倍	通	U+500D	pi5	p	i	5	pʰi5	同音字表	
@@ -370,7 +370,7 @@
 倔	通	U+5014	kid7	k	id	7	kʰit7	同音字表	
 倕	通	U+5015	nia1	n	ia	1	nia1	單字詞條	
 倘	通	U+5018	tong3	t	ong	3	tʰɔŋ3	同音字表	
-倚	通	U+501A	rhi3	rh	i	3	ʐʅ3	同音字表	
+倚	通	U+501A	rhii3	rh	ii	3	ʐʅ3	同音字表	
 倜	通	U+501C	cia1	c	ia	1	tsʰia1	同音字表	~里
 倜	通	U+501C	tid7	t	id	7	tʰit7	同音字表	
 借	通	U+501F	zia5	z	ia	5	tsia5	同音字表	
@@ -437,7 +437,7 @@
 傻	通	U+50BB	so2	s	o	2	sɔ2	同音字表	~仔、~貨
 僆	通	U+50C6	lien5	l	ien	5	lien5	同音字表	
 像	通	U+50CF	siong5	s	iong	5	siɔŋ5	同音字表	文讀
-僖	通	U+50D6	shi1	sh	i	1	ʂʅ1	同音字表	
+僖	通	U+50D6	shii1	sh	ii	1	ʂʅ1	同音字表	
 僚	通	U+50DA	liau2	l	iau	2	liau2	同音字表	
 僡	通	U+50E1	fi5	f	i	5	fi5	同音字表	
 僣	通	U+50E3	ziang5	z	iang	5	tsiaŋ5	同音字表	傾~
@@ -450,13 +450,13 @@
 儆	通	U+5106	gin3	g	in	3	kin3	同音字表	
 儇	通	U+5107	shen1	sh	en	1	ʂen1	同音字表	
 儋	通	U+510B	dang1	d	ang	1	taŋ1	同音字表	
-儒	通	U+5112	rhi2	rh	i	2	ʐʅ2	同音字表	
+儒	通	U+5112	rhii2	rh	ii	2	ʐʅ2	同音字表	
 儕	繁	U+5115	cai2	c	ai	2	tsʰai2	同音字表	
 侪	簡	U+4FAA	cai2	c	ai	2	tsʰai2	同音字表	
 儡	通	U+5121	lui3	l	ui	3	lui3	同音字表	
 儴	通	U+5134	nong2	n	ong	2	nɔŋ2	同音字表	
-兒	繁	U+5152	rhi2	rh	i	2	ʐʅ2	同音字表	
-儿	簡	U+513F	rhi2	rh	i	2	ʐʅ2	同音字表	
+兒	繁	U+5152	rhii2	rh	ii	2	ʐʅ2	同音字表	
+儿	簡	U+513F	rhii2	rh	ii	2	ʐʅ2	同音字表	
 兀	通	U+5140	ki2	k	i	2	kʰi2	同音字表	
 兀	通	U+5140	ngud7	ng	ud	7	ŋut7	同音字表	
 允	通	U+5141	rhun1	rh	un	1	ʐun1	同音字表	
@@ -485,7 +485,7 @@
 公	通	U+516C	gung1	g	ung	1	kuŋ1	同音字表	
 六	通	U+516D	liug7	l	iug	7	liuk7	同音字表	四~、四~嫲
 六	通	U+516D	lug7	l	ug	7	luk7	同音字表	傲氣~天、坐五望~
-兮	通	U+516E	shi1	sh	i	1	ʂʅ1	同音字表	
+兮	通	U+516E	shii1	sh	ii	1	ʂʅ1	同音字表	
 蘭	繁	U+862D	lan2	l	an	2	lan2	同音字表	
 兰	簡	U+5170	lan2	l	an	2	lan2	同音字表	
 共	通	U+5171	kiung5	k	iung	5	kʰiuŋ5	同音字表	
@@ -607,7 +607,7 @@
 刮	通	U+522E	gad8	g	ad	8	kat8	同音字表	用刀~
 到	通	U+5230	dau5	d	au	5	tau5	同音字表	
 刲	通	U+5232	kui1	k	ui	1	kʰui1	同音字表	
-制	通	U+5236	zhi5	zh	i	5	tʂʅ5	同音字表	
+制	通	U+5236	zhii5	zh	ii	5	tʂʅ5	同音字表	
 刷	通	U+5237	sod7	s	od	7	sɔt7	同音字表	垃圾
 券	通	U+5238	kien5	k	ien	5	kʰien5	同音字表	
 剎	繁	U+524E	pai1	p	ai	1	pʰai1	同音字表	削
@@ -689,8 +689,8 @@
 劳	簡	U+52B3	lau2	l	au	2	lau2	同音字表	
 劻	通	U+52BB	kiong1	k	iong	1	kʰiɔŋ1	同音字表	
 劾	通	U+52BE	hied8	h	ied	8	hiet8	同音字表	
-勢	繁	U+52E2	shi5	sh	i	5	ʂʅ5	同音字表	
-势	簡	U+52BF	shi5	sh	i	5	ʂʅ5	同音字表	
+勢	繁	U+52E2	shii5	sh	ii	5	ʂʅ5	同音字表	
+势	簡	U+52BF	shii5	sh	ii	5	ʂʅ5	同音字表	
 勃	通	U+52C3	pud8	p	ud	8	pʰut8	同音字表	
 勇	通	U+52C7	rhung3	rh	ung	3	ʐuŋ3	同音字表	
 勉	通	U+52C9	mien3	m	ien	3	mien3	同音字表	
@@ -719,7 +719,7 @@
 匕	通	U+5315	bi3	b	i	3	pi3	同音字表	
 化	通	U+5316	fa5	f	a	5	fa5	同音字表	
 北	通	U+5317	bied7	b	ied	7	piet7	同音字表	
-匜	通	U+531C	rhi2	rh	i	2	ʐʅ2	同音字表	
+匜	通	U+531C	rhii2	rh	ii	2	ʐʅ2	同音字表	
 匡	通	U+5321	kiong1	k	iong	1	kʰiɔŋ1	同音字表	
 匣	通	U+5323	hag8	h	ag	8	hak8	同音字表	
 匭	繁	U+532D	gui3	g	ui	3	kui3	同音字表	
@@ -730,8 +730,8 @@
 匹	通	U+5339	pud7	p	ud	7	pʰut7	同音字表	
 區	繁	U+5340	ki1	k	i	1	kʰi1	同音字表	~別
 区	簡	U+533A	ki1	k	i	1	kʰi1	同音字表	~別
-醫	繁	U+91AB	rhi1	rh	i	1	ʐʅ1	同音字表	
-医	簡	U+533B	rhi1	rh	i	1	ʐʅ1	同音字表	
+醫	繁	U+91AB	rhii1	rh	ii	1	ʐʅ1	同音字表	
+医	簡	U+533B	rhii1	rh	ii	1	ʐʅ1	同音字表	
 匼	通	U+533C	kan3	k	an	3	kʰan3	單字詞條	
 匾	通	U+533E	bien3	b	ien	3	pien3	同音字表	
 匿	通	U+533F	nid8	n	id	8	nit8	同音字表	
@@ -772,7 +772,7 @@
 卧	簡	U+5367	ngo5	ng	o	5	ŋɔ5	同音字表	
 衛	繁	U+885B	vi5	v	i	5	vi5	同音字表	
 卫	簡	U+536B	vi5	v	i	5	vi5	同音字表	
-卮	通	U+536E	zhi1	zh	i	1	tʂʅ1	同音字表	
+卮	通	U+536E	zhii1	zh	ii	1	tʂʅ1	同音字表	
 卯	通	U+536F	mau1	m	au	1	mau1	同音字表	
 卯	通	U+536F	mau3	m	au	3	mau3	同音字表	用上身推撞
 印	通	U+5370	rhin5	rh	in	5	ʐin5	同音字表	
@@ -801,8 +801,8 @@
 厌	簡	U+538C	rhang5	rh	ang	5	ʐaŋ5	同音字表	
 厙	繁	U+5399	sha5	sh	a	5	ʂa5	同音字表	
 厍	簡	U+538D	sha5	sh	a	5	ʂa5	同音字表	
-厔	通	U+5394	shi5	sh	i	5	ʂʅ5	同音字表	
-厔	通	U+5394	zhi5	zh	i	5	tʂʅ5	同音字表	
+厔	通	U+5394	shii5	sh	ii	5	ʂʅ5	同音字表	
+厔	通	U+5394	zhii5	zh	ii	5	tʂʅ5	同音字表	
 廁	繁	U+5EC1	ca3	c	a	3	tsʰa3	同音字表	
 厕	簡	U+5395	ca3	c	a	3	tsʰa3	同音字表	
 厖	通	U+5396	mang2	m	ang	2	maŋ2	同音字表	
@@ -824,7 +824,7 @@
 厮	簡	U+53AE	sii1	s	ii	1	sɿ1	同音字表	
 厶	通	U+53B6	sii1	s	ii	1	sɿ1	同音字表	
 去	通	U+53BB	ki5	k	i	5	kʰi5	同音字表	文讀；~毒、~溼
-去	通	U+53BB	shi5	sh	i	5	ʂʅ5	同音字表	白讀；~來、入~
+去	通	U+53BB	shii5	sh	ii	5	ʂʅ5	同音字表	白讀；~來、入~
 縣	繁	U+7E23	rhen5	rh	en	5	ʐen5	同音字表	
 县	簡	U+53BF	rhen5	rh	en	5	ʐen5	同音字表	
 叄	繁	U+53C4	sang1	s	ang	1	saŋ1	同音字表	
@@ -891,8 +891,8 @@
 嘰	繁	U+5630	zad8	z	ad	8	tsat8	同音字表	~~下
 叽	簡	U+53FD	gi1	g	i	1	ki1	同音字表	~~呱呱、~哩交嘮
 叽	簡	U+53FD	zad8	z	ad	8	tsat8	同音字表	~~下
-吁	通	U+5401	rhi5	rh	i	5	ʐʅ5	同音字表	呼~
-吁	通	U+5401	shi1	sh	i	1	ʂʅ1	同音字表	嘆息
+吁	通	U+5401	rhii5	rh	ii	5	ʐʅ5	同音字表	呼~
+吁	通	U+5401	shii1	sh	ii	1	ʂʅ1	同音字表	嘆息
 吂	通	U+5402	sang3	s	ang	3	saŋ3	單字詞條	
 吃	通	U+5403	chid8	ch	id	8	tʂʰit8	同音字表	
 各	通	U+5404	gog7	g	og	7	kɔk7	同音字表	
@@ -937,7 +937,7 @@
 听	簡	U+542C	tin5	t	in	5	tʰin5	同音字表	文讀
 啓	繁	U+5553	ki3	k	i	3	kʰi3	同音字表	
 启	簡	U+542F	ki3	k	i	3	kʰi3	同音字表	
-吱	通	U+5431	zhi1	zh	i	1	tʂʅ1	同音字表	
+吱	通	U+5431	zhii1	zh	ii	1	tʂʅ1	同音字表	
 吳	繁	U+5433	ng2		ng	2	ŋ̍2	同音字表	
 吴	簡	U+5434	ng2		ng	2	ŋ̍2	同音字表	
 吵	通	U+5435	cau2	c	au	2	tsʰau2	同音字表	~交里、~死人
@@ -972,10 +972,10 @@
 呗	簡	U+5457	bi5	b	i	5	pi5	同音字表	
 員	繁	U+54E1	rhun2	rh	un	2	ʐun2	同音字表	古人名用字
 員	繁	U+54E1	rhun5	rh	un	5	ʐun5	同音字表	姓
-員	繁	U+54E1	shi5	sh	i	5	ʂʅ5	同音字表	
+員	繁	U+54E1	shii5	sh	ii	5	ʂʅ5	同音字表	
 员	簡	U+5458	rhun2	rh	un	2	ʐun2	同音字表	古人名用字
 员	簡	U+5458	rhun5	rh	un	5	ʐun5	同音字表	姓
-员	簡	U+5458	shi5	sh	i	5	ʂʅ5	同音字表	
+员	簡	U+5458	shii5	sh	ii	5	ʂʅ5	同音字表	
 咼	繁	U+54BC	vag7	v	ag	7	vak7	單字詞條	
 呙	簡	U+5459	vag7	v	ag	7	vak7	單字詞條	
 嗆	繁	U+55C6	ciong5	c	iong	5	tsʰiɔŋ5	同音字表	
@@ -1037,8 +1037,8 @@
 咤	簡	U+54A4	ca5	c	a	5	tsʰa5	同音字表	
 咥	通	U+54A5	bud8	b	ud	8	put8	同音字表	~~車
 咥	通	U+54A5	died7	d	ied	7	tiet7	同音字表	
-咥	通	U+54A5	shi5	sh	i	5	ʂʅ5	同音字表	大笑
-咦	通	U+54A6	rhi2	rh	i	2	ʐʅ2	同音字表	
+咥	通	U+54A5	shii5	sh	ii	5	ʂʅ5	同音字表	大笑
+咦	通	U+54A6	rhii2	rh	ii	2	ʐʅ2	同音字表	
 咧	通	U+54A7	lied8	l	ied	8	liet8	同音字表	
 諮	繁	U+8AEE	zii1	z	ii	1	tsɿ1	同音字表	
 咨	簡	U+54A8	zii1	z	ii	1	tsɿ1	同音字表	
@@ -1059,7 +1059,7 @@
 咸	通	U+54B8	shang2	sh	ang	2	ʂaŋ2	同音字表	做~了
 咽	通	U+54BD	rhag7	rh	ag	7	ʐak7	同音字表	凹下
 咽	通	U+54BD	rhen1	rh	en	1	ʐen1	同音字表	
-咿	通	U+54BF	rhi1	rh	i	1	ʐʅ1	同音字表	
+咿	通	U+54BF	rhii1	rh	ii	1	ʐʅ1	同音字表	
 哀	通	U+54C0	oi1		oi	1	ɔi1	同音字表	
 品	通	U+54C1	pun3	p	un	3	pʰun3	同音字表	
 哄	通	U+54C4	hiung1	h	iung	1	hiuŋ1	同音字表	起~
@@ -1136,7 +1136,7 @@
 唉	通	U+5509	tud8	t	ud	8	tʰut8	同音字表	~佢
 唊	通	U+550A	ciag7	c	iag	7	tsʰiak7	單字詞條	
 唏	通	U+550F	hoi1	h	oi	1	hɔi1	同音字表	嘆詞
-唏	通	U+550F	shi1	sh	i	1	ʂʅ1	同音字表	
+唏	通	U+550F	shii1	sh	ii	1	ʂʅ1	同音字表	
 唐	通	U+5510	tong2	t	ong	2	tʰɔŋ2	同音字表	
 唑	通	U+5511	niung1	n	iung	1	niuŋ1	單字詞條	
 唔	通	U+5514	m2		m	2	m̩2	同音字表	~乖、~使
@@ -1234,7 +1234,7 @@
 喘	通	U+5598	chon3	ch	on	3	tʂʰɔn3	同音字表	
 喙	通	U+5599	fi5	f	i	5	fi5	同音字表	
 喙	通	U+5599	hie1	h	ie	1	hie1	同音字表	~佢
-喜	通	U+559C	shi3	sh	i	3	ʂʅ3	同音字表	
+喜	通	U+559C	shii3	sh	ii	3	ʂʅ3	同音字表	
 喝	通	U+559D	hod7	h	od	7	hɔt7	同音字表	
 喟	通	U+559F	kui5	k	ui	5	kʰui5	同音字表	
 喤	通	U+55A4	fong2	f	ong	2	fɔŋ2	同音字表	
@@ -1264,7 +1264,7 @@
 嗖	通	U+55D6	siu1	s	iu	1	siu1	同音字表	
 嗙	通	U+55D9	bong2	b	ong	2	pɔŋ2	同音字表	~~條
 嗙	通	U+55D9	pong3	p	ong	3	pʰɔŋ3	同音字表	
-嗜	通	U+55DC	shi5	sh	i	5	ʂʅ5	同音字表	
+嗜	通	U+55DC	shii5	sh	ii	5	ʂʅ5	同音字表	
 嗝	通	U+55DD	gag7	g	ag	7	kak7	同音字表	
 嗝	通	U+55DD	vo1	v	o	1	vɔ1	同音字表	
 嗝	通	U+55DD	vo3	v	o	3	vɔ3	同音字表	~佢去
@@ -1294,8 +1294,8 @@
 嘎	通	U+560E	ga1	g	a	1	ka1	同音字表	象聲詞
 嘎	通	U+560E	ga3	g	a	3	ka3	同音字表	同生
 嘏	通	U+560F	ga3	g	a	3	ka3	同音字表	
-噓	繁	U+5653	shi1	sh	i	1	ʂʅ1	同音字表	
-嘘	簡	U+5618	shi1	sh	i	1	ʂʅ1	同音字表	
+噓	繁	U+5653	shii1	sh	ii	1	ʂʅ1	同音字表	
+嘘	簡	U+5618	shii1	sh	ii	1	ʂʅ1	同音字表	
 嘚	通	U+561A	die2	d	ie	2	tie2	單字詞條	
 嘛	通	U+561B	ma3	m	a	3	ma3	同音字表	助詞
 嘟	通	U+561F	du1	d	u	1	tu1	同音字表	喙~~里
@@ -1313,7 +1313,7 @@
 嘴	通	U+5634	zui3	z	ui	3	tsui3	同音字表	~甲、~里
 嘶	通	U+5636	sii1	s	ii	1	sɿ1	同音字表	
 嘹	通	U+5639	liau2	l	iau	2	liau2	同音字表	
-嘻	通	U+563B	shi1	sh	i	1	ʂʅ1	同音字表	
+嘻	通	U+563B	shii1	sh	ii	1	ʂʅ1	同音字表	
 噀	通	U+5640	sun5	s	un	5	sun5	同音字表	
 噁	繁	U+5641	iog8		iog	8	iɔk8	單字詞條	
 恶	簡	U+6076	iog8		iog	8	iɔk8	單字詞條	
@@ -1331,15 +1331,15 @@
 噤	通	U+5664	giung5	g	iung	5	kiuŋ5	同音字表	
 噩	通	U+5669	ngog8	ng	og	8	ŋɔk8	同音字表	
 噪	通	U+566A	cau5	c	au	5	tsʰau5	同音字表	
-噫	通	U+566B	rhi5	rh	i	5	ʐʅ5	同音字表	
 噫	通	U+566B	rhid7	rh	id	7	ʐit7	同音字表	
-噬	通	U+566C	shi5	sh	i	5	ʂʅ5	同音字表	
+噫	通	U+566B	rhii5	rh	ii	5	ʐʅ5	同音字表	
+噬	通	U+566C	shii5	sh	ii	5	ʂʅ5	同音字表	
 噰	通	U+5670	rhung1	rh	ung	1	ʐuŋ1	同音字表	
 噱	通	U+5671	giog8	g	iog	8	kiɔk8	同音字表	
 噱	通	U+5671	nong1	n	ong	1	nɔŋ1	同音字表	肚~
 噶	通	U+5676	god7	g	od	7	kɔt7	同音字表	
 噼	通	U+567C	biag8	b	iag	8	piak8	同音字表	很
-嚅	通	U+5685	rhi2	rh	i	2	ʐʅ2	同音字表	
+嚅	通	U+5685	rhii2	rh	ii	2	ʐʅ2	同音字表	
 嚎	通	U+568E	hau2	h	au	2	hau2	同音字表	
 嚏	通	U+568F	ti5	t	i	5	tʰi5	同音字表	
 嚓	通	U+5693	cad7	c	ad	7	tsʰat7	同音字表	男生殖器的別稱
@@ -1391,12 +1391,12 @@
 圣	簡	U+5723	shin5	sh	in	5	ʂin5	同音字表	
 在	通	U+5728	cai5	c	ai	5	tsʰai5	同音字表	文讀；~行、好~
 在	通	U+5728	coi1	c	oi	1	tsʰɔi1	同音字表	
-圩	通	U+5729	shi1	sh	i	1	ʂʅ1	同音字表	~場、~日
+圩	通	U+5729	shii1	sh	ii	1	ʂʅ1	同音字表	~場、~日
 圩	通	U+5729	vi2	v	i	2	vi2	同音字表	~田
 圬	通	U+572C	vu1	v	u	1	vu1	同音字表	
 圭	通	U+572D	gui1	g	ui	1	kui1	同音字表	
 圮	通	U+572E	pi3	p	i	3	pʰi3	同音字表	
-圯	通	U+572F	rhi2	rh	i	2	ʐʅ2	同音字表	
+圯	通	U+572F	rhii2	rh	ii	2	ʐʅ2	同音字表	
 地	通	U+5730	ti5	t	i	5	tʰi5	同音字表	
 圳	通	U+5733	zhun5	zh	un	5	tʂun5	同音字表	
 壙	繁	U+58D9	kog7	k	og	7	kʰɔk7	同音字表	
@@ -1533,7 +1533,7 @@
 牆	繁	U+7246	ciong2	c	iong	2	tsʰiɔŋ2	同音字表	
 墙	簡	U+5899	ciong2	c	iong	2	tsʰiɔŋ2	同音字表	
 增	通	U+589E	zien1	z	ien	1	tsien1	同音字表	
-墟	通	U+589F	shi1	sh	i	1	ʂʅ1	同音字表	
+墟	通	U+589F	shii1	sh	ii	1	ʂʅ1	同音字表	
 墠	繁	U+58A0	shen5	sh	en	5	ʂen5	同音字表	
 𫮃	簡	U+2BB83	shen5	sh	en	5	ʂen5	同音字表	
 墨	通	U+58A8	mied8	m	ied	8	miet8	同音字表	字~
@@ -1583,7 +1583,7 @@
 失	通	U+5931	shid7	sh	id	7	ʂit7	同音字表	
 頭	繁	U+982D	tio2	t	io	2	tʰiɔ2	同音字表	
 头	簡	U+5934	tio2	t	io	2	tʰiɔ2	同音字表	
-夷	通	U+5937	rhi2	rh	i	2	ʐʅ2	同音字表	
+夷	通	U+5937	rhii2	rh	ii	2	ʐʅ2	同音字表	
 誇	繁	U+8A87	ka1	k	a	1	kʰa1	同音字表	
 夸	簡	U+5938	ka1	k	a	1	kʰa1	同音字表	
 夾	繁	U+593E	gag7	g	ag	7	kak7	同音字表	~己、~死
@@ -1615,7 +1615,7 @@
 奘	通	U+5958	zong1	z	ong	1	tsɔŋ1	同音字表	
 奚	通	U+595A	hai1	h	ai	1	hai1	同音字表	哈喇
 奚	通	U+595A	hai2	h	ai	2	hai2	同音字表	不平靜
-奚	通	U+595A	shi1	sh	i	1	ʂʅ1	同音字表	
+奚	通	U+595A	shii1	sh	ii	1	ʂʅ1	同音字表	
 奠	通	U+5960	tien5	t	ien	5	tʰien5	同音字表	
 奢	通	U+5962	cha1	ch	a	1	tʂʰa1	同音字表	
 奧	繁	U+5967	au5		au	5	au5	同音字表	
@@ -1628,7 +1628,7 @@
 她	通	U+5979	ta1	t	a	1	tʰa1	同音字表	
 好	通	U+597D	hau3	h	au	3	hau3	同音字表	~壞
 好	通	U+597D	hau5	h	au	5	hau5	同音字表	愛~
-如	通	U+5982	rhi2	rh	i	2	ʐʅ2	同音字表	
+如	通	U+5982	rhii2	rh	ii	2	ʐʅ2	同音字表	
 妃	通	U+5983	fi1	f	i	1	fi1	同音字表	
 妄	通	U+5984	vong3	v	ong	3	vɔŋ3	同音字表	
 妝	繁	U+599D	zong1	z	ong	1	tsɔŋ1	同音字表	
@@ -1647,14 +1647,14 @@
 妙	通	U+5999	miau5	m	iau	5	miau5	同音字表	
 妞	通	U+599E	niu3	n	iu	3	niu3	同音字表	
 妣	通	U+59A3	bi3	b	i	3	pi3	同音字表	
-妤	通	U+59A4	rhi2	rh	i	2	ʐʅ2	同音字表	
+妤	通	U+59A4	rhii2	rh	ii	2	ʐʅ2	同音字表	
 妥	通	U+59A5	to3	t	o	3	tʰɔ3	同音字表	
 妧	通	U+59A7	nien2	n	ien	2	nien2	同音字表	
 妨	通	U+59A8	fong2	f	ong	2	fɔŋ2	同音字表	
 嫵	繁	U+5AF5	vu3	v	u	3	vu3	同音字表	
 妩	簡	U+59A9	vu3	v	u	3	vu3	同音字表	
-嫗	繁	U+5AD7	rhi5	rh	i	5	ʐʅ5	同音字表	
-妪	簡	U+59AA	rhi5	rh	i	5	ʐʅ5	同音字表	
+嫗	繁	U+5AD7	rhii5	rh	ii	5	ʐʅ5	同音字表	
+妪	簡	U+59AA	rhii5	rh	ii	5	ʐʅ5	同音字表	
 嬀	繁	U+5B00	gui1	g	ui	1	kui1	同音字表	
 妫	簡	U+59AB	gui1	g	ui	1	kui1	同音字表	
 妮	通	U+59AE	ni2	n	i	2	ni2	同音字表	
@@ -1665,7 +1665,7 @@
 妹	通	U+59B9	moi5	m	oi	5	mɔi5	同音字表	~家、~里
 妻	通	U+59BB	ci1	c	i	1	tsʰi1	同音字表	
 妾	通	U+59BE	ciag7	c	iag	7	tsʰiak7	同音字表	
-姁	通	U+59C1	shi3	sh	i	3	ʂʅ3	同音字表	
+姁	通	U+59C1	shii3	sh	ii	3	ʂʅ3	同音字表	
 姆	通	U+59C6	mu1	m	u	1	mu1	同音字表	
 姊	通	U+59CA	zi3	z	i	3	tsi3	同音字表	
 姐	通	U+59D0	zia3	z	ia	3	tsia3	同音字表	
@@ -1683,7 +1683,7 @@
 姣	通	U+59E3	hau2	h	au	2	hau2	同音字表	淫蕩
 姥	通	U+59E5	lau3	l	au	3	lau3	同音字表	
 姦	繁	U+59E6	gan1	g	an	1	kan1	同音字表	
-姨	通	U+59E8	rhi2	rh	i	2	ʐʅ2	同音字表	
+姨	通	U+59E8	rhii2	rh	ii	2	ʐʅ2	同音字表	
 姬	通	U+59EC	gi1	g	i	1	ki1	同音字表	
 姻	通	U+59FB	rhen1	rh	en	1	ʐen1	同音字表	
 姻	通	U+59FB	rhin1	rh	in	1	ʐin1	同音字表	
@@ -1774,7 +1774,7 @@
 婳	簡	U+5A73	vag8	v	ag	8	vak8	同音字表	
 嬃	繁	U+5B03	si1	s	i	1	si1	同音字表	
 媭	簡	U+5AAD	si1	s	i	1	si1	同音字表	
-嬉	通	U+5B09	shi1	sh	i	1	ʂʅ1	同音字表	
+嬉	通	U+5B09	shii1	sh	ii	1	ʂʅ1	同音字表	
 嬖	通	U+5B16	bi5	b	i	5	pi5	同音字表	
 嬗	通	U+5B17	shen5	sh	en	5	ʂen5	同音字表	
 子	通	U+5B50	zii3	z	ii	3	tsɿ3	同音字表	
@@ -1802,7 +1802,7 @@
 孰	通	U+5B70	zhug8	zh	ug	8	tʂuk8	同音字表	
 孱	通	U+5B71	can5	c	an	5	tsʰan5	同音字表	
 孳	通	U+5B73	zii1	z	ii	1	tsɿ1	同音字表	
-孺	通	U+5B7A	rhi2	rh	i	2	ʐʅ2	同音字表	
+孺	通	U+5B7A	rhii2	rh	ii	2	ʐʅ2	同音字表	
 孽	通	U+5B7D	nied7	n	ied	7	niet7	同音字表	
 寧	繁	U+5BE7	chog7	ch	og	7	tʂʰɔk7	同音字表	遊遊~~
 寧	繁	U+5BE7	nien2	n	ien	2	nien2	同音字表	
@@ -1811,7 +1811,7 @@
 它	通	U+5B83	ta1	t	a	1	tʰa1	同音字表	
 它	通	U+5B83	to2	t	o	2	tʰɔ2	同音字表	
 宄	通	U+5B84	gui3	g	ui	3	kui3	同音字表	
-宇	通	U+5B87	rhi3	rh	i	3	ʐʅ3	同音字表	
+宇	通	U+5B87	rhii3	rh	ii	3	ʐʅ3	同音字表	
 守	通	U+5B88	shu3	sh	u	3	ʂu3	同音字表	
 安	通	U+5B89	on1		on	1	ɔn1	同音字表	
 宋	通	U+5B8B	cung5	c	ung	5	tsʰuŋ5	同音字表	
@@ -1838,7 +1838,7 @@
 宣	通	U+5BA3	sien1	s	ien	1	sien1	同音字表	
 室	通	U+5BA4	shid7	sh	id	7	ʂit7	同音字表	
 宦	通	U+5BA6	fon5	f	on	5	fɔn5	同音字表	
-宦	通	U+5BA6	rhi2	rh	i	2	ʐʅ2	同音字表	
+宦	通	U+5BA6	rhii2	rh	ii	2	ʐʅ2	同音字表	
 憲	繁	U+61B2	shen3	sh	en	3	ʂen3	同音字表	
 宪	簡	U+5BAA	shen3	sh	en	3	ʂen3	同音字表	
 宮	繁	U+5BAE	giung1	g	iung	1	kiuŋ1	同音字表	
@@ -1863,7 +1863,7 @@
 寐	通	U+5BD0	mi5	m	i	5	mi5	同音字表	
 寒	通	U+5BD2	hon2	h	on	2	hɔn2	同音字表	
 寓	通	U+5BD3	ni5	n	i	5	ni5	同音字表	
-寓	通	U+5BD3	shi1	sh	i	1	ʂʅ1	同音字表	
+寓	通	U+5BD3	shii1	sh	ii	1	ʂʅ1	同音字表	
 寔	通	U+5BD4	shid8	sh	id	8	ʂit8	同音字表	
 寢	繁	U+5BE2	ciung3	c	iung	3	tsʰiuŋ3	同音字表	
 寢	繁	U+5BE2	ciung5	c	iung	5	tsʰiuŋ5	同音字表	
@@ -1883,7 +1883,7 @@
 寸	通	U+5BF8	cun5	c	un	5	tsʰun5	同音字表	打蛇就愛打七~
 對	繁	U+5C0D	dui5	d	ui	5	tui5	同音字表	
 对	簡	U+5BF9	dui5	d	ui	5	tui5	同音字表	
-寺	通	U+5BFA	chi5	ch	i	5	tʂʰʅ5	同音字表	
+寺	通	U+5BFA	chii5	ch	ii	5	tʂʰʅ5	同音字表	
 寺	通	U+5BFA	sii5	s	ii	5	sɿ5	同音字表	
 尋	繁	U+5C0B	ciung2	c	iung	2	tsʰiuŋ2	同音字表	
 寻	簡	U+5BFB	ciung2	c	iung	2	tsʰiuŋ2	同音字表	
@@ -1920,8 +1920,8 @@
 就	通	U+5C31	ciu5	c	iu	5	tsʰiu5	同音字表	
 尷	繁	U+5C37	gang1	g	ang	1	kaŋ1	同音字表	
 尴	簡	U+5C34	gang1	g	ang	1	kaŋ1	同音字表	
-屍	繁	U+5C4D	shi1	sh	i	1	ʂʅ1	同音字表	
-尸	簡	U+5C38	shi1	sh	i	1	ʂʅ1	同音字表	
+屍	繁	U+5C4D	shii1	sh	ii	1	ʂʅ1	同音字表	
+尸	簡	U+5C38	shii1	sh	ii	1	ʂʅ1	同音字表	
 尺	通	U+5C3A	chag7	ch	ag	7	tʂʰak7	同音字表	曲~、軟~
 尺	通	U+5C3A	chid7	ch	id	7	tʂʰit7	同音字表	
 尻	通	U+5C3B	kau1	k	au	1	kʰau1	同音字表	屁股
@@ -1942,12 +1942,12 @@
 届	簡	U+5C4A	gai5	g	ai	5	kai5	同音字表	
 屋	通	U+5C4B	vug7	v	ug	7	vuk7	同音字表	
 屌	通	U+5C4C	diau3	d	iau	3	tiau3	單字詞條	
-屎	通	U+5C4E	shi3	sh	i	3	ʂʅ3	單字詞條	
+屎	通	U+5C4E	shii3	sh	ii	3	ʂʅ3	單字詞條	
 屏	通	U+5C4F	lin3	l	in	3	lin3	同音字表	~棍
 屏	通	U+5C4F	pun2	p	un	2	pʰun2	同音字表	鏡~
 屐	通	U+5C50	kiag8	k	iag	8	kʰiak8	同音字表	
-屓	繁	U+5C53	rhi3	rh	i	3	ʐʅ3	同音字表	
-屃	簡	U+5C43	rhi3	rh	i	3	ʐʅ3	同音字表	
+屓	繁	U+5C53	rhii3	rh	ii	3	ʐʅ3	同音字表	
+屃	簡	U+5C43	rhii3	rh	ii	3	ʐʅ3	同音字表	
 展	通	U+5C55	zhen3	zh	en	3	tʂen3	同音字表	
 屙	通	U+5C59	gi5	g	i	5	ki5	同音字表	
 屙	通	U+5C59	o1		o	1	ɔ1	同音字表	~呵、~尿
@@ -1969,8 +1969,8 @@
 屹	通	U+5C79	ngad7	ng	ad	7	ŋat7	同音字表	
 屺	通	U+5C7A	ki3	k	i	3	kʰi3	同音字表	
 屾	通	U+5C7E	san1	s	an	1	san1	同音字表	
-嶼	繁	U+5DBC	rhi3	rh	i	3	ʐʅ3	同音字表	
-屿	簡	U+5C7F	rhi3	rh	i	3	ʐʅ3	同音字表	
+嶼	繁	U+5DBC	rhii3	rh	ii	3	ʐʅ3	同音字表	
+屿	簡	U+5C7F	rhii3	rh	ii	3	ʐʅ3	同音字表	
 歲	繁	U+6B72	soi5	s	oi	5	sɔi5	同音字表	
 岁	簡	U+5C81	soi5	s	oi	5	sɔi5	同音字表	
 豈	繁	U+8C48	ki3	k	i	3	kʰi3	同音字表	
@@ -2014,8 +2014,8 @@
 峋	通	U+5CCB	sun2	s	un	2	sun2	同音字表	
 峒	通	U+5CD2	tung2	t	ung	2	tʰuŋ2	同音字表	
 峒	通	U+5CD2	tung5	t	ung	5	tʰuŋ5	同音字表	山~
-峙	通	U+5CD9	chi5	ch	i	5	tʂʰʅ5	同音字表	
-峙	通	U+5CD9	shi5	sh	i	5	ʂʅ5	同音字表	
+峙	通	U+5CD9	chii5	ch	ii	5	tʂʰʅ5	同音字表	
+峙	通	U+5CD9	shii5	sh	ii	5	ʂʅ5	同音字表	
 嶠	繁	U+5DA0	kiau2	k	iau	2	kʰiau2	同音字表	山道
 峤	簡	U+5CE4	kiau2	k	iau	2	kʰiau2	同音字表	山道
 崢	繁	U+5D22	zien1	z	ien	1	tsien1	同音字表	
@@ -2054,7 +2054,7 @@
 嵋	通	U+5D4B	mi2	m	i	2	mi2	同音字表	
 嵌	通	U+5D4C	kang3	k	ang	3	kʰaŋ3	同音字表	
 嵌	通	U+5D4C	kang5	k	ang	5	kʰaŋ5	同音字表	
-嵎	通	U+5D4E	rhi2	rh	i	2	ʐʅ2	同音字表	
+嵎	通	U+5D4E	rhii2	rh	ii	2	ʐʅ2	同音字表	
 嶔	繁	U+5D94	kang3	k	ang	3	kʰaŋ3	同音字表	
 嵚	簡	U+5D5A	kang3	k	ang	3	kʰaŋ3	同音字表	
 嶁	繁	U+5D81	liu3	l	iu	3	liu3	同音字表	
@@ -2089,7 +2089,7 @@
 差	通	U+5DEE	ca1	c	a	1	tsʰa1	同音字表	~錯
 差	通	U+5DEE	cai1	c	ai	1	tsʰai1	同音字表	出~
 己	通	U+5DF1	gi3	g	i	3	ki3	同音字表	
-已	通	U+5DF2	rhi2	rh	i	2	ʐʅ2	同音字表	~經
+已	通	U+5DF2	rhii2	rh	ii	2	ʐʅ2	同音字表	~經
 巳	通	U+5DF3	sii5	s	ii	5	sɿ5	同音字表	
 巴	通	U+5DF4	ba1	b	a	1	pa1	同音字表	
 巷	通	U+5DF7	hong5	h	ong	5	hɔŋ5	同音字表	~牀
@@ -2097,13 +2097,13 @@
 巾	通	U+5DFE	gin1	g	in	1	kin1	同音字表	
 幣	繁	U+5E63	bi5	b	i	5	pi5	同音字表	
 币	簡	U+5E01	bi5	b	i	5	pi5	同音字表	
-市	通	U+5E02	shi5	sh	i	5	ʂʅ5	同音字表	
+市	通	U+5E02	shii5	sh	ii	5	ʂʅ5	同音字表	
 布	通	U+5E03	bu5	b	u	5	pu5	同音字表	
 帥	繁	U+5E25	sai5	s	ai	5	sai5	同音字表	
 帅	簡	U+5E05	sai5	s	ai	5	sai5	同音字表	
 師	繁	U+5E2B	sii1	s	ii	1	sɿ1	同音字表	
 师	簡	U+5E08	sii1	s	ii	1	sɿ1	同音字表	
-希	通	U+5E0C	shi1	sh	i	1	ʂʅ1	同音字表	
+希	通	U+5E0C	shii1	sh	ii	1	ʂʅ1	同音字表	
 幃	繁	U+5E43	vi2	v	i	2	vi2	同音字表	
 帏	簡	U+5E0F	vi2	v	i	2	vi2	同音字表	
 帳	繁	U+5E33	zhong5	zh	ong	5	tʂɔŋ5	同音字表	
@@ -2206,10 +2206,10 @@
 开	簡	U+5F00	hoi1	h	oi	1	hɔi1	同音字表	白讀；~伙、~喙
 开	簡	U+5F00	koi1	k	oi	1	kʰɔi1	同音字表	文讀；徙~、天門~
 弁	通	U+5F01	bien5	b	ien	5	pien5	同音字表	
-異	繁	U+7570	rhi5	rh	i	5	ʐʅ5	同音字表	
-异	簡	U+5F02	rhi5	rh	i	5	ʐʅ5	同音字表	
-棄	繁	U+68C4	shi5	sh	i	5	ʂʅ5	同音字表	
-弃	簡	U+5F03	shi5	sh	i	5	ʂʅ5	同音字表	
+異	繁	U+7570	rhii5	rh	ii	5	ʐʅ5	同音字表	
+异	簡	U+5F02	rhii5	rh	ii	5	ʐʅ5	同音字表	
+棄	繁	U+68C4	shii5	sh	ii	5	ʂʅ5	同音字表	
+弃	簡	U+5F03	shii5	sh	ii	5	ʂʅ5	同音字表	
 弄	通	U+5F04	lung5	l	ung	5	luŋ5	同音字表	~銃、~銑
 弄	通	U+5F04	ngau5	ng	au	5	ŋau5	同音字表	
 弅	通	U+5F05	niang3	n	iang	3	niaŋ3	同音字表	
@@ -2217,14 +2217,14 @@
 弊	通	U+5F0A	bi5	b	i	5	pi5	同音字表	
 式	通	U+5F0F	ni5	n	i	5	ni5	同音字表	
 式	通	U+5F0F	shid7	sh	id	7	ʂit7	同音字表	
-弒	繁	U+5F12	shi5	sh	i	5	ʂʅ5	同音字表	
-弑	簡	U+5F11	shi5	sh	i	5	ʂʅ5	同音字表	
+弒	繁	U+5F12	shii5	sh	ii	5	ʂʅ5	同音字表	
+弑	簡	U+5F11	shii5	sh	ii	5	ʂʅ5	同音字表	
 弓	通	U+5F13	giung1	g	iung	1	kiuŋ1	同音字表	
 引	通	U+5F15	rhin3	rh	in	3	ʐin3	同音字表	
 弗	通	U+5F17	fud7	f	ud	7	fut7	同音字表	
 弘	通	U+5F18	fien2	f	ien	2	fien2	同音字表	
-弛	通	U+5F1B	chi1	ch	i	1	tʂʰʅ1	同音字表	
-弛	通	U+5F1B	shi1	sh	i	1	ʂʅ1	同音字表	
+弛	通	U+5F1B	chii1	ch	ii	1	tʂʰʅ1	同音字表	
+弛	通	U+5F1B	shii1	sh	ii	1	ʂʅ1	同音字表	
 弟	通	U+5F1F	ti5	t	i	5	tʰi5	同音字表	文讀
 張	繁	U+5F35	zhong1	zh	ong	1	tʂɔŋ1	同音字表	
 张	簡	U+5F20	zhong1	zh	ong	1	tʂɔŋ1	同音字表	
@@ -2254,7 +2254,7 @@
 當	繁	U+7576	dong1	d	ong	1	tɔŋ1	同音字表	應~
 當	繁	U+7576	dong5	d	ong	5	tɔŋ5	同音字表	上~
 彗	通	U+5F57	fi5	f	i	5	fi5	同音字表	
-彘	通	U+5F58	chi5	ch	i	5	tʂʰʅ5	同音字表	
+彘	通	U+5F58	chii5	ch	ii	5	tʂʰʅ5	同音字表	
 形	通	U+5F62	shin2	sh	in	2	ʂin2	同音字表	
 彤	通	U+5F64	tung2	t	ung	2	tʰuŋ2	同音字表	
 彥	繁	U+5F65	ngan5	ng	an	5	ŋan5	同音字表	
@@ -2297,9 +2297,9 @@
 徭	通	U+5FAD	rhau2	rh	au	2	ʐau2	同音字表	姓
 微	通	U+5FAE	mi2	m	i	2	mi2	同音字表	
 徯	通	U+5FAF	hai1	h	ai	1	hai1	同音字表	
-徵	繁	U+5FB5	zhi3	zh	i	3	tʂʅ3	同音字表	古代五音之一
+徵	繁	U+5FB5	zhii3	zh	ii	3	tʂʅ3	同音字表	古代五音之一
 徵	繁	U+5FB5	zhin1	zh	in	1	tʂin1	同音字表	
-征	簡	U+5F81	zhi3	zh	i	3	tʂʅ3	同音字表	古代五音之一
+征	簡	U+5F81	zhii3	zh	ii	3	tʂʅ3	同音字表	古代五音之一
 德	通	U+5FB7	died7	d	ied	7	tiet7	同音字表	
 徼	通	U+5FBC	moi2	m	oi	2	mɔi2	同音字表	
 徽	通	U+5FBD	fi1	f	i	1	fi1	同音字表	
@@ -2320,13 +2320,13 @@
 忒	通	U+5FD2	tied7	t	ied	7	tʰiet7	同音字表	~過、~短
 忖	通	U+5FD6	cun5	c	un	5	tsʰun5	單字詞條	
 志	通	U+5FD7	tan3	t	an	3	tʰan3	同音字表	
-志	通	U+5FD7	zhi5	zh	i	5	tʂʅ5	同音字表	低~
+志	通	U+5FD7	zhii5	zh	ii	5	tʂʅ5	同音字表	低~
 忘	通	U+5FD8	mong2	m	ong	2	mɔŋ2	同音字表	
 忙	通	U+5FD9	mong2	m	ong	2	mɔŋ2	同音字表	
 忝	通	U+5FDD	tiang3	t	iang	3	tʰiaŋ3	同音字表	
 忠	通	U+5FE0	zhung1	zh	ung	1	tʂuŋ1	同音字表	
 忤	通	U+5FE4	vu3	v	u	3	vu3	同音字表	
-忮	通	U+5FEE	zhi5	zh	i	5	tʂʅ5	同音字表	
+忮	通	U+5FEE	zhii5	zh	ii	5	tʂʅ5	同音字表	
 忳	通	U+5FF3	siung2	s	iung	2	siuŋ2	同音字表	憂鬱
 念	通	U+5FF5	niang5	n	iang	5	niaŋ5	同音字表	
 忸	通	U+5FF8	niu3	n	iu	3	niu3	同音字表	
@@ -2357,7 +2357,7 @@
 思	通	U+601D	sii1	s	ii	1	sɿ1	同音字表	
 怞	通	U+601E	ziu5	z	iu	5	tsiu5	同音字表	
 怠	通	U+6020	tai5	t	ai	5	tʰai5	同音字表	
-怡	通	U+6021	rhi2	rh	i	2	ʐʅ2	同音字表	
+怡	通	U+6021	rhii2	rh	ii	2	ʐʅ2	同音字表	
 急	通	U+6025	giug7	g	iug	7	kiuk7	同音字表	
 性	通	U+6027	sin5	s	in	5	sin5	同音字表	
 怨	通	U+6028	rhen5	rh	en	5	ʐen5	同音字表	
@@ -2373,7 +2373,7 @@
 懟	繁	U+61DF	dui5	d	ui	5	tui5	同音字表	
 怼	簡	U+603C	dui5	d	ui	5	tui5	同音字表	
 恂	通	U+6042	sun2	s	un	2	sun2	同音字表	
-恃	通	U+6043	shi5	sh	i	5	ʂʅ5	同音字表	
+恃	通	U+6043	shii5	sh	ii	5	ʂʅ5	同音字表	
 戀	繁	U+6200	lien5	l	ien	5	lien5	同音字表	
 恋	簡	U+604B	lien5	l	ien	5	lien5	同音字表	
 恍	通	U+604D	fong3	f	ong	3	fɔŋ3	同音字表	
@@ -2478,10 +2478,10 @@
 愀	通	U+6100	ciu1	c	iu	1	tsʰiu1	同音字表	
 愀	通	U+6100	ziau3	z	iau	3	tsiau3	同音字表	低窪
 愁	通	U+6101	siu2	s	iu	2	siu2	同音字表	
-愈	通	U+6108	rhi5	rh	i	5	ʐʅ5	同音字表	
-愉	通	U+6109	rhi5	rh	i	5	ʐʅ5	同音字表	
+愈	通	U+6108	rhii5	rh	ii	5	ʐʅ5	同音字表	
+愉	通	U+6109	rhii5	rh	ii	5	ʐʅ5	同音字表	
 愎	通	U+610E	bi5	b	i	5	pi5	同音字表	
-意	通	U+610F	rhi5	rh	i	5	ʐʅ5	同音字表	
+意	通	U+610F	rhii5	rh	ii	5	ʐʅ5	同音字表	
 愕	通	U+6115	ngog8	ng	og	8	ŋɔk8	同音字表	
 愚	通	U+611A	ni2	n	i	2	ni2	同音字表	
 愜	繁	U+611C	ad7		ad	7	at7	單字詞條	
@@ -2514,8 +2514,8 @@
 憋	通	U+618B	bied7	b	ied	7	piet7	同音字表	
 憓	通	U+6193	fi5	f	i	5	fi5	同音字表	
 憔	通	U+6194	ziau2	z	iau	2	tsiau2	同音字表	
-憙	通	U+6199	shi1	sh	i	1	ʂʅ1	同音字表	
-憙	通	U+6199	shi5	sh	i	5	ʂʅ5	同音字表	
+憙	通	U+6199	shii1	sh	ii	1	ʂʅ1	同音字表	
+憙	通	U+6199	shii5	sh	ii	5	ʂʅ5	同音字表	
 憬	通	U+61AC	gin3	g	in	3	kin3	同音字表	
 憾	通	U+61BE	hang5	h	ang	5	haŋ5	同音字表	
 懂	通	U+61C2	dung3	d	ung	3	tuŋ3	同音字表	
@@ -2532,7 +2532,7 @@
 懦	通	U+61E6	no5	n	o	5	nɔ5	同音字表	
 懭	通	U+61ED	kong3	k	ong	3	kʰɔŋ3	同音字表	
 懵	通	U+61F5	mung3	m	ung	3	muŋ3	同音字表	
-懿	通	U+61FF	rhi5	rh	i	5	ʐʅ5	同音字表	
+懿	通	U+61FF	rhii5	rh	ii	5	ʐʅ5	同音字表	
 戈	通	U+6208	ko1	k	o	1	kʰɔ1	同音字表	
 戊	通	U+620A	vu5	v	u	5	vu5	同音字表	
 戔	繁	U+6214	zien1	z	ien	1	tsien1	同音字表	
@@ -2540,7 +2540,7 @@
 戍	通	U+620D	sud7	s	ud	7	sut7	同音字表	
 戎	通	U+620E	rhung2	rh	ung	2	ʐuŋ2	同音字表	
 戲	繁	U+6232	fu1	f	u	1	fu1	同音字表	於~
-戲	繁	U+6232	shi5	sh	i	5	ʂʅ5	同音字表	做~、噆把~
+戲	繁	U+6232	shii5	sh	ii	5	ʂʅ5	同音字表	做~、噆把~
 成	通	U+6210	chang2	ch	ang	2	tʂʰaŋ2	同音字表	八~
 我	通	U+6211	ngo1	ng	o	1	ŋɔ1	同音字表	
 戕	通	U+6215	zhin1	zh	in	1	tʂin1	同音字表	
@@ -2556,10 +2556,10 @@
 戩	繁	U+6229	zien3	z	ien	3	tsien3	同音字表	
 戬	簡	U+622C	zien3	z	ien	3	tsien3	同音字表	
 截	通	U+622A	zied8	z	ied	8	tsiet8	同音字表	
-戲	繁	U+6232	shi1	sh	i	1	ʂʅ1	同音字表	
+戲	繁	U+6232	shii1	sh	ii	1	ʂʅ1	同音字表	
 戏	簡	U+620F	fu1	f	u	1	fu1	同音字表	於~
-戏	簡	U+620F	shi5	sh	i	5	ʂʅ5	同音字表	做~、噆把~
-戏	簡	U+620F	shi1	sh	i	1	ʂʅ1	同音字表	
+戏	簡	U+620F	shii5	sh	ii	5	ʂʅ5	同音字表	做~、噆把~
+戏	簡	U+620F	shii1	sh	ii	1	ʂʅ1	同音字表	
 戳	通	U+6233	cog8	c	og	8	tsʰɔk8	同音字表	
 戴	通	U+6234	dai5	d	ai	5	tai5	同音字表	
 戶	繁	U+6236	fu5	f	u	5	fu5	同音字表	
@@ -2641,7 +2641,7 @@
 抬	通	U+62AC	toi2	t	oi	2	tʰɔi2	同音字表	
 抱	通	U+62B1	pau5	p	au	5	pʰau5	同音字表	
 抵	通	U+62B5	di3	d	i	3	ti3	同音字表	~得、~錢
-抵	通	U+62B5	zhi3	zh	i	3	tʂʅ3	同音字表	~掌
+抵	通	U+62B5	zhii3	zh	ii	3	tʂʅ3	同音字表	~掌
 抹	通	U+62B9	mad7	m	ad	7	mat7	同音字表	
 抻	通	U+62BB	chin1	ch	in	1	tʂʰin1	同音字表	
 押	通	U+62BC	ag8		ag	8	ak8	同音字表	
@@ -2699,16 +2699,16 @@
 拶	通	U+62F6	zhen3	zh	en	3	tʂen3	同音字表	
 拼	通	U+62FC	pun1	p	un	1	pʰun1	同音字表	
 拽	通	U+62FD	rhe1	rh	e	1	ʐe1	同音字表	敞開；坦露
-拽	通	U+62FD	rhi3	rh	i	3	ʐʅ3	同音字表	
+拽	通	U+62FD	rhii3	rh	ii	3	ʐʅ3	同音字表	
 拽	通	U+62FD	zai1	z	ai	1	tsai1	同音字表	用力扔
 拽	通	U+62FD	zai5	z	ai	5	tsai5	同音字表	拉
 拾	通	U+62FE	shug8	sh	ug	8	ʂuk8	同音字表	
 拿	通	U+62FF	na1	n	a	1	na1	同音字表	
-持	通	U+6301	chi2	ch	i	2	tʂʰʅ2	同音字表	
+持	通	U+6301	chii2	ch	ii	2	tʂʰʅ2	同音字表	
 掛	繁	U+639B	ga5	g	a	5	ka5	同音字表	
 挂	簡	U+6302	ga5	g	a	5	ka5	同音字表	
 挆	通	U+6306	sang3	s	ang	3	saŋ3	單字詞條	
-指	通	U+6307	zhi3	zh	i	3	tʂʅ3	同音字表	
+指	通	U+6307	zhii3	zh	ii	3	tʂʅ3	同音字表	
 按	通	U+6309	on5		on	5	ɔn5	同音字表	
 挎	通	U+630E	ka1	k	a	1	kʰa1	同音字表	
 挑	通	U+6311	tiau1	t	iau	1	tʰiau1	同音字表	眼~針、~三~四
@@ -2716,8 +2716,8 @@
 挓	通	U+6313	za1	z	a	1	tsa1	同音字表	
 挖	通	U+6316	va1	v	a	1	va1	同音字表	白讀；臨急~糞坑
 挖	通	U+6316	vad7	v	ad	7	vat7	同音字表	白讀；~牆腳、屎出~糞坑
-摯	繁	U+646F	zhi5	zh	i	5	tʂʅ5	同音字表	
-挚	簡	U+631A	zhi5	zh	i	5	tʂʅ5	同音字表	
+摯	繁	U+646F	zhii5	zh	ii	5	tʂʅ5	同音字表	
+挚	簡	U+631A	zhii5	zh	ii	5	tʂʅ5	同音字表	
 攣	繁	U+6523	lan2	l	an	2	lan2	同音字表	
 挛	簡	U+631B	lan2	l	an	2	lan2	同音字表	
 撻	繁	U+64BB	tad7	t	ad	7	tʰat7	同音字表	
@@ -2810,7 +2810,7 @@
 采	簡	U+91C7	cai2	c	ai	2	tsʰai2	單字詞條	
 探	通	U+63A2	tang3	t	ang	3	tʰaŋ3	同音字表	~險
 探	通	U+63A2	tang5	t	ang	5	tʰaŋ5	同音字表	~親
-掣	通	U+63A3	zhi5	zh	i	5	tʂʅ5	同音字表	
+掣	通	U+63A3	zhii5	zh	ii	5	tʂʅ5	同音字表	
 接	通	U+63A5	ziag7	z	iag	7	tsiak7	同音字表	
 控	通	U+63A7	kung5	k	ung	5	kʰuŋ5	同音字表	
 推	通	U+63A8	tui1	t	ui	1	tʰui1	同音字表	
@@ -2828,14 +2828,14 @@
 掺	簡	U+63BA	cang5	c	ang	5	tsʰaŋ5	同音字表	
 掾	通	U+63BE	rhen5	rh	en	5	ʐen5	同音字表	
 揁	通	U+63C1	din5	d	in	5	tin5	單字詞條	
-揄	通	U+63C4	rhi5	rh	i	5	ʐʅ5	同音字表	
+揄	通	U+63C4	rhii5	rh	ii	5	ʐʅ5	同音字表	
 揆	通	U+63C6	kui2	k	ui	2	kʰui2	同音字表	
 揇	通	U+63C7	nan3	n	an	3	nan3	單字詞條	
 揍	通	U+63CD	ziu5	z	iu	5	tsiu5	同音字表	
 揎	通	U+63CE	sien1	s	ien	1	sien1	同音字表	
 描	通	U+63CF	miau2	m	iau	2	miau2	同音字表	
 提	通	U+63D0	ti2	t	i	2	tʰi2	同音字表	
-揓	通	U+63D3	rhi2	rh	i	2	ʐʅ2	同音字表	
+揓	通	U+63D3	rhii2	rh	ii	2	ʐʅ2	同音字表	
 揞	通	U+63DE	kien5	k	ien	5	kʰien5	同音字表	
 揠	通	U+63E0	vai5	v	ai	5	vai5	同音字表	撒
 握	通	U+63E1	vog7	v	og	7	vɔk7	同音字表	
@@ -2888,8 +2888,8 @@
 搰	通	U+6430	gud7	g	ud	7	kut7	同音字表	
 搰	通	U+6430	gud8	g	ud	8	kut8	同音字表	~佢
 搴	通	U+6434	kien1	k	ien	1	kʰien1	同音字表	
-攜	繁	U+651C	shi1	sh	i	1	ʂʅ1	同音字表	
-携	簡	U+643A	shi1	sh	i	1	ʂʅ1	同音字表	
+攜	繁	U+651C	shii1	sh	ii	1	ʂʅ1	同音字表	
+携	簡	U+643A	shii1	sh	ii	1	ʂʅ1	同音字表	
 搽	通	U+643D	ca2	c	a	2	tsʰa2	同音字表	
 搽	通	U+643D	tiang3	t	iang	3	tʰiaŋ3	同音字表	
 搿	通	U+643F	kag8	k	ag	8	kʰak8	單字詞條	
@@ -2959,9 +2959,9 @@
 擂	通	U+64C2	lui3	l	ui	3	lui3	同音字表	自吹自~
 擅	通	U+64C5	chen3	ch	en	3	tʂʰen3	同音字表	
 擅	通	U+64C5	tan2	t	an	2	tʰan2	同音字表	
-擊	繁	U+64CA	shi5	sh	i	5	ʂʅ5	同音字表	
+擊	繁	U+64CA	shii5	sh	ii	5	ʂʅ5	同音字表	
 击	簡	U+51FB	gid7	g	id	7	kit7	同音字表	
-击	簡	U+51FB	shi5	sh	i	5	ʂʅ5	同音字表	
+击	簡	U+51FB	shii5	sh	ii	5	ʂʅ5	同音字表	
 擎	通	U+64CE	kiang2	k	iang	2	kʰiaŋ2	單字詞條	
 擒	通	U+64D2	kiung2	k	iung	2	kʰiuŋ2	同音字表	
 擓	繁	U+64D3	gi5	g	i	5	ki5	同音字表	
@@ -2973,7 +2973,7 @@
 擞	簡	U+64DE	siu3	s	iu	3	siu3	同音字表	
 擦	通	U+64E6	cad7	c	ad	7	tsʰat7	同音字表	水~
 擦	通	U+64E6	cai5	c	ai	5	tsʰai5	同音字表	
-擩	通	U+64E9	rhi3	rh	i	3	ʐʅ3	同音字表	
+擩	通	U+64E9	rhii3	rh	ii	3	ʐʅ3	同音字表	
 攀	通	U+6500	ban1	b	an	1	pan1	同音字表	~等
 攀	通	U+6500	pan1	p	an	1	pʰan1	同音字表	~登
 攄	繁	U+6504	fong3	f	ong	3	fɔŋ3	同音字表	
@@ -2987,7 +2987,7 @@
 攥	通	U+6525	zon5	z	on	5	tsɔn5	同音字表	
 攧	通	U+6527	dien1	d	ien	1	tien1	同音字表	
 攮	通	U+652E	nong3	n	ong	3	nɔŋ3	同音字表	
-支	通	U+652F	zhi1	zh	i	1	tʂʅ1	同音字表	
+支	通	U+652F	zhii1	zh	ii	1	tʂʅ1	同音字表	
 收	通	U+6536	shu1	sh	u	1	ʂu1	同音字表	
 改	通	U+6539	goi3	g	oi	3	kɔi3	同音字表	
 攻	通	U+653B	gung1	g	ung	1	kuŋ1	同音字表	
@@ -3060,10 +3060,10 @@
 斯	通	U+65AF	sii1	s	ii	1	sɿ1	同音字表	
 新	通	U+65B0	sin1	s	in	1	sin1	同音字表	
 方	通	U+65B9	fong1	f	ong	1	fɔŋ1	同音字表	
-於	繁	U+65BC	rhi1	rh	i	1	ʐʅ1	同音字表	~此
+於	繁	U+65BC	rhii1	rh	ii	1	ʐʅ1	同音字表	~此
 於	繁	U+65BC	vu1	v	u	1	vu1	同音字表	古嘆詞
 于	簡	U+4E8E	vu1	v	u	1	vu1	同音字表	古嘆詞
-施	通	U+65BD	shi1	sh	i	1	ʂʅ1	同音字表	
+施	通	U+65BD	shii1	sh	ii	1	ʂʅ1	同音字表	
 旁	通	U+65C1	pong2	p	ong	2	pʰɔŋ2	同音字表	
 旂	繁	U+65C2	ki2	k	i	2	kʰi2	同音字表	
 旃	通	U+65C3	zhen7	zh	en	7	tʂen7	同音字表	
@@ -3075,7 +3075,7 @@
 旎	通	U+65CE	ni2	n	i	2	ni2	同音字表	
 族	通	U+65CF	cug8	c	ug	8	tsʰuk8	同音字表	
 旒	通	U+65D2	liu2	l	iu	2	liu2	同音字表	
-旖	通	U+65D6	rhi3	rh	i	3	ʐʅ3	同音字表	
+旖	通	U+65D6	rhii3	rh	ii	3	ʐʅ3	同音字表	
 旗	通	U+65D7	ki2	k	i	2	kʰi2	同音字表	
 無	繁	U+7121	vu2	v	u	2	vu2	同音字表	
 无	簡	U+65E0	vu2	v	u	2	vu2	同音字表	
@@ -3084,14 +3084,14 @@
 旦	通	U+65E6	dan5	d	an	5	tan5	同音字表	
 舊	繁	U+820A	kiu5	k	iu	5	kʰiu5	同音字表	
 旧	簡	U+65E7	kiu5	k	iu	5	kʰiu5	同音字表	
-旨	通	U+65E8	zhi3	zh	i	3	tʂʅ3	同音字表	
+旨	通	U+65E8	zhii3	zh	ii	3	tʂʅ3	同音字表	
 早	通	U+65E9	zau3	z	au	3	tsau3	同音字表	
 旬	通	U+65EC	sun2	s	un	2	sun2	同音字表	
 旮	通	U+65EE	gag7	g	ag	7	kak7	同音字表	
 旮	通	U+65EE	gog7	g	og	7	kɔk7	同音字表	
 旰	通	U+65F0	gon5	g	on	5	kɔn5	同音字表	
 旱	通	U+65F1	hon1	h	on	1	hɔn1	同音字表	
-旴	通	U+65F4	shi1	sh	i	1	ʂʅ1	同音字表	
+旴	通	U+65F4	shii1	sh	ii	1	ʂʅ1	同音字表	
 旺	通	U+65FA	vong5	v	ong	5	vɔŋ5	同音字表	
 旻	通	U+65FB	mun2	m	un	2	mun2	同音字表	
 昀	通	U+6600	rhun2	rh	un	2	ʐun2	同音字表	
@@ -3103,8 +3103,8 @@
 明	通	U+660E	mun2	m	un	2	mun2	同音字表	
 昏	通	U+660F	fun1	f	un	1	fun1	同音字表	
 昒	通	U+6612	fud7	f	ud	7	fut7	同音字表	
-易	通	U+6613	rhi5	rh	i	5	ʐʅ5	同音字表	容~
 易	通	U+6613	rhid8	rh	id	8	ʐit8	同音字表	交~
+易	通	U+6613	rhii5	rh	ii	5	ʐʅ5	同音字表	容~
 昔	通	U+6614	sid7	s	id	7	sit7	同音字表	
 映	通	U+6620	rhang3	rh	ang	3	ʐaŋ3	同音字表	
 春	通	U+6625	chun1	ch	un	1	tʂʰun1	同音字表	~光、交~
@@ -3112,7 +3112,7 @@
 昨	通	U+6628	cog7	c	og	7	tsʰɔk7	同音字表	
 昪	通	U+662A	bien5	b	ien	5	pien5	同音字表	
 昭	通	U+662D	zhau1	zh	au	1	tʂau1	同音字表	
-是	通	U+662F	shi5	sh	i	5	ʂʅ5	同音字表	
+是	通	U+662F	shii5	sh	ii	5	ʂʅ5	同音字表	
 昱	通	U+6631	rhug7	rh	ug	7	ʐuk7	同音字表	
 昳	通	U+6633	died7	d	ied	7	tiet7	同音字表	
 暱	通	U+66B1	ni2	n	i	2	ni2	同音字表	
@@ -3122,8 +3122,8 @@
 顯	繁	U+986F	shen3	sh	en	3	ʂen3	同音字表	
 显	簡	U+663E	shen3	sh	en	3	ʂen3	同音字表	
 晁	通	U+6641	chau2	ch	au	2	tʂʰau2	同音字表	
-時	繁	U+6642	shi5	sh	i	5	ʂʅ5	同音字表	
-时	簡	U+65F6	shi5	sh	i	5	ʂʅ5	同音字表	
+時	繁	U+6642	shii5	sh	ii	5	ʂʅ5	同音字表	
+时	簡	U+65F6	shii5	sh	ii	5	ʂʅ5	同音字表	
 晃	通	U+6643	fong3	f	ong	3	fɔŋ3	同音字表	
 晉	繁	U+6649	zin3	z	in	3	tsin3	同音字表	
 晋	簡	U+664B	zin3	z	in	3	tsin3	同音字表	
@@ -3138,7 +3138,7 @@
 暉	繁	U+6689	fi1	f	i	1	fi1	同音字表	
 晖	簡	U+6656	fi1	f	i	1	fi1	同音字表	
 晚	通	U+665A	van3	v	an	3	van3	同音字表	
-晞	通	U+665E	shi1	sh	i	1	ʂʅ1	同音字表	
+晞	通	U+665E	shii1	sh	ii	1	ʂʅ1	同音字表	
 晡	通	U+6661	bu2	b	u	2	pu2	同音字表	
 晢	通	U+6662	zhed7	zh	ed	7	tʂet7	同音字表	
 晣	通	U+6663	zhed7	zh	ed	7	tʂet7	同音字表	
@@ -3152,7 +3152,7 @@
 晰	通	U+6670	zang3	z	ang	3	tsaŋ3	同音字表	
 晶	通	U+6676	zin1	z	in	1	tsin1	同音字表	
 晷	通	U+6677	gui3	g	ui	3	kui3	同音字表	
-智	通	U+667A	zhi5	zh	i	5	tʂʅ5	同音字表	
+智	通	U+667A	zhii5	zh	ii	5	tʂʅ5	同音字表	
 暄	通	U+6684	sien1	s	ien	1	sien1	同音字表	
 暇	通	U+6687	ha3	h	a	3	ha3	同音字表	
 暌	通	U+668C	kui2	k	ui	2	kʰui2	同音字表	
@@ -3171,11 +3171,11 @@
 曜	通	U+66DC	rhau5	rh	au	5	ʐau5	同音字表	
 曝	通	U+66DD	ci1	c	i	1	tsʰi1	同音字表	
 曝	通	U+66DD	pau5	p	au	5	pʰau5	同音字表	
-曦	通	U+66E6	shi1	sh	i	1	ʂʅ1	同音字表	
+曦	通	U+66E6	shii1	sh	ii	1	ʂʅ1	同音字表	
 曩	通	U+66E9	nong2	n	ong	2	nɔŋ2	同音字表	
 曰	通	U+66F0	rhed8	rh	ed	8	ʐet8	同音字表	
 曲	通	U+66F2	kiug7	k	iug	7	kʰiuk7	同音字表	~尺
-曳	通	U+66F3	rhi3	rh	i	3	ʐʅ3	同音字表	
+曳	通	U+66F3	rhii3	rh	ii	3	ʐʅ3	同音字表	
 更	通	U+66F4	gang1	g	ang	1	kaŋ1	同音字表	打~
 更	通	U+66F4	gien1	g	ien	1	kien1	同音字表	~換
 更	通	U+66F4	gien5	g	ien	5	kien5	同音字表	~加
@@ -3282,7 +3282,7 @@
 枚	通	U+679A	moi2	m	oi	2	mɔi2	同音字表	
 果	通	U+679C	go3	g	o	3	kɔ3	同音字表	
 枝	通	U+679D	gi1	g	i	1	ki1	同音字表	白讀；菑~
-枝	通	U+679D	zhi1	zh	i	1	tʂʅ1	同音字表	水橫~、荔~乾
+枝	通	U+679D	zhii1	zh	ii	1	tʂʅ1	同音字表	水橫~、荔~乾
 樅	繁	U+6A05	ziung1	z	iung	1	tsiuŋ1	同音字表	
 枞	簡	U+679E	ziung1	z	iung	1	tsiuŋ1	同音字表	
 樞	繁	U+6A1E	ki1	k	i	1	kʰi1	同音字表	
@@ -3357,13 +3357,13 @@
 树	簡	U+6811	shu5	sh	u	5	ʂu5	同音字表	
 栓	通	U+6813	cien2	c	ien	2	tsʰien2	同音字表	
 棲	繁	U+68F2	ci1	c	i	1	tsʰi1	同音字表	
-棲	繁	U+68F2	shi1	sh	i	1	ʂʅ1	同音字表	
+棲	繁	U+68F2	shii1	sh	ii	1	ʂʅ1	同音字表	
 栖	簡	U+6816	ci1	c	i	1	tsʰi1	同音字表	
-栖	簡	U+6816	shi1	sh	i	1	ʂʅ1	同音字表	
+栖	簡	U+6816	shii1	sh	ii	1	ʂʅ1	同音字表	
 栗	通	U+6817	lid8	l	id	8	lit8	同音字表	
 栝	通	U+681D	tiang2	t	iang	2	tʰiaŋ2	同音字表	
 校	通	U+6821	gau3	g	au	3	kau3	同音字表	學~
-栩	通	U+6829	shi3	sh	i	3	ʂʅ3	同音字表	
+栩	通	U+6829	shii3	sh	ii	3	ʂʅ3	同音字表	
 株	通	U+682A	zhu1	zh	u	1	tʂu1	同音字表	
 栱	通	U+6831	gung3	g	ung	3	kuŋ3	同音字表	
 栲	通	U+6832	kau3	k	au	3	kʰau3	同音字表	
@@ -3386,7 +3386,7 @@
 桊	通	U+684A	kien5	k	ien	5	kʰien5	單字詞條	
 桌	通	U+684C	zog7	z	og	7	tsɔk7	同音字表	
 桎	通	U+684E	shin5	sh	in	5	ʂin5	同音字表	
-桎	通	U+684E	zhi5	zh	i	5	tʂʅ5	同音字表	
+桎	通	U+684E	zhii5	zh	ii	5	tʂʅ5	同音字表	
 桐	通	U+6850	tung2	t	ung	2	tʰuŋ2	同音字表	
 桑	通	U+6851	song1	s	ong	1	sɔŋ1	同音字表	
 桓	通	U+6853	fan2	f	an	2	fan2	同音字表	
@@ -3439,7 +3439,7 @@
 梳	通	U+68B3	so1	s	o	1	sɔ1	單字詞條	
 檮	繁	U+6AAE	tau2	t	au	2	tʰau2	同音字表	
 梼	簡	U+68BC	tau2	t	au	2	tʰau2	同音字表	
-梽	通	U+68BD	zhi5	zh	i	5	tʂʅ5	同音字表	
+梽	通	U+68BD	zhii5	zh	ii	5	tʂʅ5	同音字表	
 棉	通	U+68C9	mien2	m	ien	2	mien2	同音字表	
 棋	通	U+68CB	ki2	k	i	2	kʰi2	同音字表	
 棍	通	U+68CD	gun5	g	un	5	kun5	同音字表	
@@ -3456,7 +3456,7 @@
 棹	通	U+68F9	zog7	z	og	7	tsɔk7	同音字表	
 棻	通	U+68FB	fun1	f	un	1	fun1	同音字表	
 棼	通	U+68FC	fun2	f	un	2	fun2	同音字表	
-椅	通	U+6905	rhi3	rh	i	3	ʐʅ3	同音字表	
+椅	通	U+6905	rhii3	rh	ii	3	ʐʅ3	同音字表	
 椋	通	U+690B	liong2	l	iong	2	liɔŋ2	同音字表	
 植	通	U+690D	chid8	ch	id	8	tʂʰit8	同音字表	
 植	通	U+690D	zhid8	zh	id	8	tʂit8	同音字表	
@@ -3469,7 +3469,7 @@
 椟	簡	U+691F	tug8	t	ug	8	tʰuk8	同音字表	
 欏	繁	U+6B0F	lo2	l	o	2	lɔ2	同音字表	
 椤	簡	U+6924	lo2	l	o	2	lɔ2	同音字表	
-椥	通	U+6925	zhi1	zh	i	1	tʂʅ1	同音字表	
+椥	通	U+6925	zhii1	zh	ii	1	tʂʅ1	同音字表	
 橢	繁	U+6A62	to5	t	o	5	tʰɔ5	同音字表	~圓
 椭	簡	U+692D	to5	t	o	5	tʰɔ5	同音字表	~圓
 椰	通	U+6930	rha2	rh	a	2	ʐa2	同音字表	
@@ -3573,14 +3573,14 @@
 歡	繁	U+6B61	fon1	f	on	1	fɔn1	同音字表	
 欢	簡	U+6B22	fon1	f	on	1	fɔn1	同音字表	
 欣	通	U+6B23	shun1	sh	un	1	ʂun1	同音字表	
-歟	繁	U+6B5F	rhi1	rh	i	1	ʐʅ1	同音字表	
-歟	繁	U+6B5F	rhi5	rh	i	5	ʐʅ5	同音字表	
-欤	簡	U+6B24	rhi1	rh	i	1	ʐʅ1	同音字表	
-欤	簡	U+6B24	rhi5	rh	i	5	ʐʅ5	同音字表	
+歟	繁	U+6B5F	rhii1	rh	ii	1	ʐʅ1	同音字表	
+歟	繁	U+6B5F	rhii5	rh	ii	5	ʐʅ5	同音字表	
+欤	簡	U+6B24	rhii1	rh	ii	1	ʐʅ1	同音字表	
+欤	簡	U+6B24	rhii5	rh	ii	5	ʐʅ5	同音字表	
 欬	通	U+6B2C	koi5	k	oi	5	kʰɔi5	同音字表	
 欲	通	U+6B32	rhug8	rh	ug	8	ʐuk8	同音字表	
 欵	通	U+6B35	ai1		ai	1	ai1	同音字表	象聲詞
-欷	通	U+6B37	shi1	sh	i	1	ʂʅ1	同音字表	
+欷	通	U+6B37	shii1	sh	ii	1	ʂʅ1	同音字表	
 欸	通	U+6B38	e1		e	1	e1	同音字表	嘆詞
 欸	通	U+6B38	e2		e	2	e2	同音字表	又讀
 欸	通	U+6B38	e3		e	3	e3	同音字表	又讀
@@ -3590,9 +3590,9 @@
 款	通	U+6B3E	kan3	k	an	3	kʰan3	同音字表	
 歇	通	U+6B47	shed7	sh	ed	7	ʂet7	同音字表	
 歌	通	U+6B4C	go1	g	o	1	kɔ1	同音字表	
-歔	通	U+6B54	shi1	sh	i	1	ʂʅ1	同音字表	
+歔	通	U+6B54	shii1	sh	ii	1	ʂʅ1	同音字表	
 歕	通	U+6B55	pun2	p	un	2	pʰun2	單字詞條	
-止	通	U+6B62	zhi3	zh	i	3	tʂʅ3	同音字表	
+止	通	U+6B62	zhii3	zh	ii	3	tʂʅ3	同音字表	
 正	通	U+6B63	zhang1	zh	ang	1	tʂaŋ1	同音字表	~月
 正	通	U+6B63	zhang5	zh	ang	5	tʂaŋ5	同音字表	~話
 正	通	U+6B63	zhin5	zh	in	5	tʂin5	同音字表	文讀
@@ -3660,15 +3660,15 @@
 毽	通	U+6BFD	gien5	g	ien	5	kien5	同音字表	
 氅	通	U+6C05	chong3	ch	ong	3	tʂʰɔŋ3	同音字表	
 氍	通	U+6C0D	ki2	k	i	2	kʰi2	同音字表	
-氏	通	U+6C0F	shi5	sh	i	5	ʂʅ5	同音字表	
-氏	通	U+6C0F	zhi1	zh	i	1	tʂʅ1	同音字表	
+氏	通	U+6C0F	shii5	sh	ii	5	ʂʅ5	同音字表	
+氏	通	U+6C0F	zhii1	zh	ii	1	tʂʅ1	同音字表	
 氐	通	U+6C10	di3	d	i	3	ti3	同音字表	
 民	通	U+6C11	mun2	m	un	2	mun2	同音字表	
 氓	通	U+6C13	mang2	m	ang	2	maŋ2	同音字表	
 氣	繁	U+6C23	pied7	p	ied	7	pʰiet7	同音字表	憋~
-氣	繁	U+6C23	shi5	sh	i	5	ʂʅ5	同音字表	~力、~脈
+氣	繁	U+6C23	shii5	sh	ii	5	ʂʅ5	同音字表	~力、~脈
 气	簡	U+6C14	pied7	p	ied	7	pʰiet7	同音字表	憋~
-气	簡	U+6C14	shi5	sh	i	5	ʂʅ5	同音字表	~力、~脈
+气	簡	U+6C14	shii5	sh	ii	5	ʂʅ5	同音字表	~力、~脈
 氖	通	U+6C16	nai1	n	ai	1	nai1	同音字表	
 氚	通	U+6C1A	chon1	ch	on	1	tʂʰɔn1	同音字表	
 氛	通	U+6C1B	fun1	f	un	1	fun1	同音字表	
@@ -3712,7 +3712,7 @@
 汞	通	U+6C5E	gung5	g	ung	5	kuŋ5	同音字表	
 汞	通	U+6C5E	hung3	h	ung	3	huŋ3	同音字表	
 江	通	U+6C5F	gong1	g	ong	1	kɔŋ1	同音字表	
-池	通	U+6C60	chi2	ch	i	2	tʂʰʅ2	同音字表	
+池	通	U+6C60	chii2	ch	ii	2	tʂʰʅ2	同音字表	
 污	通	U+6C61	vu1	v	u	1	vu1	同音字表	
 湯	繁	U+6E6F	tong1	t	ong	1	tʰɔŋ1	同音字表	
 汤	簡	U+6C64	tong1	t	ong	1	tʰɔŋ1	同音字表	
@@ -3725,10 +3725,10 @@
 汶	通	U+6C76	vun2	v	un	2	vun2	同音字表	
 洶	繁	U+6D36	shung1	sh	ung	1	ʂuŋ1	同音字表	
 汹	簡	U+6C79	shung1	sh	ung	1	ʂuŋ1	同音字表	
-汽	通	U+6C7D	shi5	sh	i	5	ʂʅ5	同音字表	
+汽	通	U+6C7D	shii5	sh	ii	5	ʂʅ5	同音字表	
 汾	通	U+6C7E	fun1	f	un	1	fun1	同音字表	
 沁	通	U+6C81	siung3	s	iung	3	siuŋ3	同音字表	
-沂	通	U+6C82	rhi2	rh	i	2	ʐʅ2	同音字表	
+沂	通	U+6C82	rhii2	rh	ii	2	ʐʅ2	同音字表	
 沃	通	U+6C83	vog7	v	og	7	vɔk7	同音字表	
 沆	通	U+6C86	hong1	h	ong	1	hɔŋ1	同音字表	
 沈	通	U+6C88	chung2	ch	ung	2	tʂʰuŋ2	同音字表	
@@ -3741,7 +3741,7 @@
 沔	通	U+6C94	mien3	m	ien	3	mien3	同音字表	
 沘	通	U+6C98	bi3	b	i	3	pi3	同音字表	
 沙	通	U+6C99	sa1	s	a	1	sa1	同音字表	
-沚	通	U+6C9A	zhi3	zh	i	3	tʂʅ3	同音字表	
+沚	通	U+6C9A	zhii3	zh	ii	3	tʂʅ3	同音字表	
 沛	通	U+6C9B	pi5	p	i	5	pʰi5	同音字表	
 溝	繁	U+6E9D	giu1	g	iu	1	kiu1	同音字表	
 沟	簡	U+6C9F	giu1	g	iu	1	kiu1	同音字表	
@@ -3771,7 +3771,7 @@
 河	通	U+6CB3	ho2	h	o	2	hɔ2	同音字表	~塱、~壩
 沷	通	U+6CB7	bud8	b	ud	8	put8	單字詞條	
 沸	通	U+6CB8	bi5	b	i	5	pi5	同音字表	
-治	通	U+6CBB	chi5	ch	i	5	tʂʰʅ5	同音字表	
+治	通	U+6CBB	chii5	ch	ii	5	tʂʰʅ5	同音字表	
 沼	通	U+6CBC	zhau3	zh	au	3	tʂau3	同音字表	
 沽	通	U+6CBD	ku1	k	u	1	kʰu1	同音字表	
 沾	通	U+6CBE	zhang1	zh	ang	1	tʂaŋ1	同音字表	
@@ -3790,7 +3790,7 @@
 泗	通	U+6CD7	si5	s	i	5	si5	同音字表	
 泙	通	U+6CD9	gag8	g	ag	8	kak8	單字詞條	
 泚	通	U+6CDA	pon1	p	on	1	pʰɔn1	單字詞條	
-泜	通	U+6CDC	zhi1	zh	i	1	tʂʅ1	同音字表	
+泜	通	U+6CDC	zhii1	zh	ii	1	tʂʅ1	同音字表	
 泡	通	U+6CE1	pau1	p	au	1	pʰau1	同音字表	水~
 泡	通	U+6CE1	pau5	p	au	5	pʰau5	同音字表	~茶
 波	通	U+6CE2	bo1	b	o	1	pɔ1	同音字表	
@@ -3872,9 +3872,9 @@
 浑	簡	U+6D51	fun2	f	un	2	fun2	同音字表	文讀
 浑	簡	U+6D51	vun2	v	un	2	vun2	同音字表	~水、河水慣~
 滸	繁	U+6EF8	fu3	f	u	3	fu3	同音字表	水~
-滸	繁	U+6EF8	shi3	sh	i	3	ʂʅ3	同音字表	地名
+滸	繁	U+6EF8	shii3	sh	ii	3	ʂʅ3	同音字表	地名
 浒	簡	U+6D52	fu3	f	u	3	fu3	同音字表	水~
-浒	簡	U+6D52	shi3	sh	i	3	ʂʅ3	同音字表	地名
+浒	簡	U+6D52	shii3	sh	ii	3	ʂʅ3	同音字表	地名
 濃	繁	U+6FC3	niung2	n	iung	2	niuŋ2	同音字表	白讀；茶忒~、眼眉毛系~
 濃	繁	U+6FC3	nung2	n	ung	2	nuŋ2	同音字表	文讀
 浓	簡	U+6D53	niung2	n	iung	2	niuŋ2	同音字表	白讀；茶忒~、眼眉毛系~
@@ -3886,7 +3886,7 @@
 浜	通	U+6D5C	bong1	b	ong	1	pɔŋ1	同音字表	
 浞	通	U+6D5E	zog7	z	og	7	tsɔk7	同音字表	
 浞	通	U+6D5E	zug7	z	ug	7	tsuk7	同音字表	
-浠	通	U+6D60	shi1	sh	i	1	ʂʅ1	同音字表	
+浠	通	U+6D60	shii1	sh	ii	1	ʂʅ1	同音字表	
 浣	通	U+6D63	fon5	f	on	5	fɔn5	同音字表	
 浦	通	U+6D66	pu3	p	u	3	pʰu3	同音字表	
 浩	通	U+6D69	hau1	h	au	1	hau1	同音字表	
@@ -3952,7 +3952,7 @@
 淞	通	U+6DDE	siung1	s	iung	1	siuŋ1	同音字表	
 淠	通	U+6DE0	pi5	p	i	5	pʰi5	同音字表	
 淡	通	U+6DE1	tang1	t	ang	1	tʰaŋ1	同音字表	白讀
-淤	通	U+6DE4	rhi1	rh	i	1	ʐʅ1	同音字表	
+淤	通	U+6DE4	rhii1	rh	ii	1	ʐʅ1	同音字表	
 淬	通	U+6DEC	cui5	c	ui	5	tsʰui5	同音字表	
 淮	通	U+6DEE	fai2	f	ai	2	fai2	同音字表	
 淮	通	U+6DEE	pog7	p	og	7	pʰɔk7	同音字表	
@@ -3974,8 +3974,8 @@
 渐	簡	U+6E10	ciang5	c	iang	5	tsʰiaŋ5	同音字表	
 澠	繁	U+6FA0	mien3	m	ien	3	mien3	同音字表	
 渑	簡	U+6E11	mien3	m	ien	3	mien3	同音字表	
-漁	繁	U+6F01	rhi2	rh	i	2	ʐʅ2	同音字表	
-渔	簡	U+6E14	rhi2	rh	i	2	ʐʅ2	同音字表	
+漁	繁	U+6F01	rhii2	rh	ii	2	ʐʅ2	同音字表	
+渔	簡	U+6E14	rhii2	rh	ii	2	ʐʅ2	同音字表	
 滲	繁	U+6EF2	cang5	c	ang	5	tsʰaŋ5	同音字表	文讀
 滲	繁	U+6EF2	sang5	s	ang	5	saŋ5	同音字表	~里顫
 滲	繁	U+6EF2	zang5	z	ang	5	tsaŋ5	同音字表	白讀
@@ -3983,7 +3983,7 @@
 渗	簡	U+6E17	sang5	s	ang	5	saŋ5	同音字表	~里顫
 渗	簡	U+6E17	zang5	z	ang	5	tsaŋ5	同音字表	白讀
 渚	通	U+6E1A	zhu3	zh	u	3	tʂu3	同音字表	
-渝	通	U+6E1D	rhi5	rh	i	5	ʐʅ5	同音字表	
+渝	通	U+6E1D	rhii5	rh	ii	5	ʐʅ5	同音字表	
 渠	通	U+6E20	gi2	g	i	2	ki2	同音字表	他、她
 渡	通	U+6E21	tu5	t	u	5	tʰu5	同音字表	
 渣	通	U+6E23	za1	z	a	1	tsa1	同音字表	
@@ -4061,9 +4061,9 @@
 滚	簡	U+6EDA	gun3	g	un	3	kun3	同音字表	
 滝	通	U+6EDD	rhang1	rh	ang	1	ʐaŋ1	單字詞條	
 滯	繁	U+6EEF	ce5	c	e	5	tsʰe5	同音字表	傳染
-滯	繁	U+6EEF	chi5	ch	i	5	tʂʰʅ5	同音字表	
+滯	繁	U+6EEF	chii5	ch	ii	5	tʂʰʅ5	同音字表	
 滞	簡	U+6EDE	ce5	c	e	5	tsʰe5	同音字表	傳染
-滞	簡	U+6EDE	chi5	ch	i	5	tʂʰʅ5	同音字表	
+滞	簡	U+6EDE	chii5	ch	ii	5	tʂʰʅ5	同音字表	
 灩	繁	U+7069	rhang5	rh	ang	5	ʐaŋ5	同音字表	
 滟	簡	U+6EDF	rhang5	rh	ang	5	ʐaŋ5	同音字表	
 滿	繁	U+6EFF	man1	m	an	1	man1	同音字表	
@@ -4097,7 +4097,7 @@
 漤	通	U+6F24	lang3	l	ang	3	laŋ3	同音字表	
 漦	通	U+6F26	li2	l	i	2	li2	同音字表	
 漩	通	U+6F29	son2	s	on	2	sɔn2	同音字表	
-漪	通	U+6F2A	rhi3	rh	i	3	ʐʅ3	同音字表	
+漪	通	U+6F2A	rhii3	rh	ii	3	ʐʅ3	同音字表	
 漫	通	U+6F2B	man5	m	an	5	man5	同音字表	
 漯	通	U+6F2F	lo5	l	o	5	lɔ5	同音字表	
 漯	通	U+6F2F	tag8	t	ag	8	tʰak8	同音字表	~河
@@ -4155,7 +4155,7 @@
 濛	繁	U+6FDB	mung2	m	ung	2	muŋ2	同音字表	~沙、~霧
 濞	通	U+6FDE	pi5	p	i	5	pʰi5	同音字表	
 濠	通	U+6FE0	hau2	h	au	2	hau2	同音字表	
-濡	通	U+6FE1	rhi2	rh	i	2	ʐʅ2	同音字表	
+濡	通	U+6FE1	rhii2	rh	ii	2	ʐʅ2	同音字表	
 濮	通	U+6FEE	pog7	p	og	7	pʰɔk7	同音字表	
 濯	通	U+6FEF	cog7	c	og	7	tsʰɔk7	同音字表	
 濲	通	U+6FF2	gug7	g	ug	7	kuk7	同音字表	
@@ -4185,7 +4185,7 @@
 燦	繁	U+71E6	sien1	s	ien	1	sien1	同音字表	
 灿	簡	U+707F	can5	c	an	5	tsʰan5	同音字表	半爛~
 灿	簡	U+707F	sien1	s	ien	1	sien1	同音字表	
-炁	通	U+7081	shi5	sh	i	5	ʂʅ5	同音字表	
+炁	通	U+7081	shii5	sh	ii	5	ʂʅ5	同音字表	
 炅	通	U+7085	gui5	g	ui	5	kui5	同音字表	
 炆	通	U+7086	mun1	m	un	1	mun1	同音字表	
 爐	繁	U+7210	lu2	l	u	2	lu2	同音字表	
@@ -4242,7 +4242,7 @@
 烫	簡	U+70EB	tong5	t	ong	5	tʰɔŋ5	同音字表	
 熱	繁	U+71B1	nied8	n	ied	8	niet8	同音字表	
 热	簡	U+70ED	nied8	n	ied	8	niet8	同音字表	
-烯	通	U+70EF	shi1	sh	i	1	ʂʅ1	同音字表	
+烯	通	U+70EF	shii1	sh	ii	1	ʂʅ1	同音字表	
 烷	通	U+70F7	van2	v	an	2	van2	同音字表	
 烹	通	U+70F9	pang1	p	ang	1	pʰaŋ1	同音字表	
 焉	通	U+7109	rhen2	rh	en	2	ʐen2	同音字表	
@@ -4276,7 +4276,7 @@
 煠	通	U+7160	sag8	s	ag	8	sak8	同音字表	~熟
 煠	通	U+7160	za5	z	a	5	tsa5	同音字表	
 煤	通	U+7164	moi2	m	oi	2	mɔi2	同音字表	
-煦	通	U+7166	shi1	sh	i	1	ʂʅ1	同音字表	
+煦	通	U+7166	shii1	sh	ii	1	ʂʅ1	同音字表	
 照	通	U+7167	zhau5	zh	au	5	tʂau5	同音字表	
 煨	通	U+7168	foi5	f	oi	5	fɔi5	同音字表	
 煨	通	U+7168	voi1	v	oi	1	vɔi1	同音字表	該~、頦~
@@ -4291,11 +4291,11 @@
 熏	簡	U+718F	shun1	sh	un	1	ʂun1	同音字表	
 熔	通	U+7194	rhung3	rh	ung	3	ʐuŋ3	同音字表	
 熘	通	U+7198	liu1	l	iu	1	liu1	同音字表	
-熙	通	U+7199	shi1	sh	i	1	ʂʅ1	同音字表	
+熙	通	U+7199	shii1	sh	ii	1	ʂʅ1	同音字表	
 熝	通	U+719D	lug8	l	ug	8	luk8	單字詞條	
 熟	通	U+719F	shug8	sh	ug	8	ʂuk8	同音字表	
 熨	通	U+71A8	rhun5	rh	un	5	ʐun5	同音字表	
-熹	通	U+71B9	shi1	sh	i	1	ʂʅ1	同音字表	
+熹	通	U+71B9	shii1	sh	ii	1	ʂʅ1	同音字表	
 燃	通	U+71C3	rhen2	rh	en	2	ʐen2	同音字表	
 燎	通	U+71CE	liau2	l	iau	2	liau2	同音字表	
 燏	通	U+71CF	lud8	l	ud	8	lut8	同音字表	
@@ -4304,7 +4304,7 @@
 燠	通	U+71E0	rhug7	rh	ug	7	ʐuk7	同音字表	
 燥	通	U+71E5	cau5	c	au	5	tsʰau5	同音字表	
 燧	通	U+71E7	sui5	s	ui	5	sui5	同音字表	
-燨	通	U+71E8	shi1	sh	i	1	ʂʅ1	同音字表	
+燨	通	U+71E8	shii1	sh	ii	1	ʂʅ1	同音字表	
 爆	通	U+7206	bau5	b	au	5	pau5	同音字表	破
 爆	通	U+7206	pau5	p	au	5	pʰau5	同音字表	
 爬	通	U+722C	pa2	p	a	2	pʰa2	同音字表	
@@ -4393,7 +4393,7 @@
 狰	簡	U+72F0	zien1	z	ien	1	tsien1	同音字表	
 猻	繁	U+733B	sun1	s	un	1	sun1	同音字表	
 狲	簡	U+72F2	sun1	s	un	1	sun1	同音字表	
-狳	通	U+72F3	rhi2	rh	i	2	ʐʅ2	同音字表	
+狳	通	U+72F3	rhii2	rh	ii	2	ʐʅ2	同音字表	
 狴	通	U+72F4	bi5	b	i	5	pi5	同音字表	
 狸	通	U+72F8	li2	l	i	2	li2	同音字表	
 狺	通	U+72FA	nun2	n	un	2	nun2	同音字表	
@@ -4405,7 +4405,7 @@
 獼	繁	U+737C	ni1	n	i	1	ni1	同音字表	
 猕	簡	U+7315	ni1	n	i	1	ni1	同音字表	
 猖	通	U+7316	chong1	ch	ong	1	tʂʰɔŋ1	同音字表	
-猗	通	U+7317	rhi3	rh	i	3	ʐʅ3	同音字表	
+猗	通	U+7317	rhii3	rh	ii	3	ʐʅ3	同音字表	
 猛	通	U+731B	mang1	m	ang	1	maŋ1	同音字表	~嘢
 猛	通	U+731B	mang3	m	ang	3	maŋ3	同音字表	兇~
 猜	通	U+731C	cai1	c	ai	1	tsʰai1	同音字表	
@@ -4525,7 +4525,7 @@
 瑙	通	U+7459	nau3	n	au	3	nau3	同音字表	
 瑚	通	U+745A	fu2	f	u	2	fu2	同音字表	
 瑛	通	U+745B	rhin1	rh	in	1	ʐin1	同音字表	
-瑜	通	U+745C	rhi5	rh	i	5	ʐʅ5	同音字表	
+瑜	通	U+745C	rhii5	rh	ii	5	ʐʅ5	同音字表	
 瑞	通	U+745E	shui5	sh	ui	5	ʂui5	同音字表	
 瑟	通	U+745F	sid7	s	id	7	sit7	同音字表	
 瑭	通	U+746D	tong2	t	ong	2	tʰɔŋ2	同音字表	
@@ -4613,7 +4613,7 @@
 番	通	U+756A	pan1	p	an	1	pʰan1	同音字表	~禺
 畯	通	U+756F	zun5	z	un	5	tsun5	同音字表	
 畲	通	U+7572	cia2	c	ia	2	tsʰia2	同音字表	
-畲	通	U+7572	rhi2	rh	i	2	ʐʅ2	同音字表	
+畲	通	U+7572	rhii2	rh	ii	2	ʐʅ2	同音字表	
 畲	通	U+7572	sha2	sh	a	2	ʂa2	同音字表	
 疇	繁	U+7587	shu2	sh	u	2	ʂu2	同音字表	
 畴	簡	U+7574	shu2	sh	u	2	ʂu2	同音字表	
@@ -4625,7 +4625,7 @@
 畿	通	U+757F	gi1	g	i	1	ki1	同音字表	
 疆	通	U+7586	giong1	g	iong	1	kiɔŋ1	同音字表	
 疏	通	U+758F	ciu2	c	iu	2	tsʰiu2	同音字表	
-疐	通	U+7590	zhi5	zh	i	5	tʂʅ5	同音字表	
+疐	通	U+7590	zhii5	zh	ii	5	tʂʅ5	同音字表	
 疑	通	U+7591	ni2	n	i	2	ni2	同音字表	
 疑	通	U+7591	vo2	v	o	2	vɔ2	同音字表	
 癤	繁	U+7664	zied7	z	ied	7	tsiet7	同音字表	
@@ -4679,14 +4679,14 @@
 痉	簡	U+75C9	gin1	g	in	1	kin1	同音字表	
 痊	通	U+75CA	cien2	c	ien	2	tsʰien2	同音字表	
 痌	通	U+75CC	tung1	t	ung	1	tʰuŋ1	同音字表	
-痍	通	U+75CD	rhi2	rh	i	2	ʐʅ2	同音字表	
+痍	通	U+75CD	rhii2	rh	ii	2	ʐʅ2	同音字表	
 痎	通	U+75CE	gia1	g	ia	1	kia1	單字詞條	
 痏	通	U+75CF	vi3	v	i	3	vi3	同音字表	
 痑	通	U+75D1	tien3	t	ien	3	tʰien3	同音字表	~~光
 癢	繁	U+7662	ngien1	ng	ien	1	ŋien1	同音字表	尿騷味
 痒	簡	U+75D2	ngien1	ng	ien	1	ŋien1	同音字表	尿騷味
-痔	通	U+75D4	chi5	ch	i	5	tʂʰʅ5	同音字表	
-痔	通	U+75D4	shi5	sh	i	5	ʂʅ5	同音字表	
+痔	通	U+75D4	chii5	ch	ii	5	tʂʰʅ5	同音字表	
+痔	通	U+75D4	shii5	sh	ii	5	ʂʅ5	同音字表	
 痕	通	U+75D5	hien2	h	ien	2	hien2	同音字表	牙~
 痕	通	U+75D5	ngien2	ng	ien	2	ŋien2	同音字表	
 瘂	繁	U+7602	a3		a	3	a3	同音字表	
@@ -4698,7 +4698,7 @@
 痟	通	U+75DF	siu2	s	iu	2	siu2	同音字表	肌肉
 痠	繁	U+75E0	son1	s	on	1	sɔn1	同音字表	
 痢	通	U+75E2	li5	l	i	5	li5	同音字表	
-痣	通	U+75E3	zhi5	zh	i	5	tʂʅ5	同音字表	
+痣	通	U+75E3	zhii5	zh	ii	5	tʂʅ5	同音字表	
 痦	通	U+75E6	ngu5	ng	u	5	ŋu5	同音字表	
 痧	通	U+75E7	choi2	ch	oi	2	tʂʰɔi2	同音字表	~里
 痧	通	U+75E7	sa1	s	a	1	sa1	同音字表	
@@ -4713,7 +4713,7 @@
 痼	通	U+75FC	gu5	g	u	5	ku5	同音字表	
 痿	通	U+75FF	vi1	v	i	1	vi1	同音字表	
 瘃	通	U+7603	zhug7	zh	ug	7	tʂuk7	同音字表	
-瘈	通	U+7608	zhi5	zh	i	5	tʂʅ5	同音字表	
+瘈	通	U+7608	zhii5	zh	ii	5	tʂʅ5	同音字表	
 瘊	通	U+760A	hiu2	h	iu	2	hiu2	同音字表	
 瘑	通	U+7611	hod8	h	od	8	hɔt8	同音字表	~呀死
 瘕	通	U+7615	ga3	g	a	3	ka3	同音字表	
@@ -4785,7 +4785,7 @@
 皱	簡	U+76B1	ziu5	z	iu	5	tsiu5	同音字表	
 皴	通	U+76B4	cun5	c	un	5	tsʰun5	同音字表	
 皿	通	U+76BF	mun1	m	un	1	mun1	同音字表	
-盂	通	U+76C2	rhi1	rh	i	1	ʐʅ1	同音字表	
+盂	通	U+76C2	rhii1	rh	ii	1	ʐʅ1	同音字表	
 盅	通	U+76C5	zhung1	zh	ung	1	tʂuŋ1	同音字表	
 盆	通	U+76C6	pun2	p	un	2	pʰun2	同音字表	
 盈	通	U+76C8	rhin2	rh	in	2	ʐin2	同音字表	
@@ -4825,7 +4825,7 @@
 盹	通	U+76F9	dun3	d	un	3	tun3	同音字表	
 盹	通	U+76F9	tun5	t	un	5	tʰun5	同音字表	
 盹	通	U+76F9	zhun1	zh	un	1	tʂun1	同音字表	
-盻	通	U+76FB	shi5	sh	i	5	ʂʅ5	同音字表	
+盻	通	U+76FB	shii5	sh	ii	5	ʂʅ5	同音字表	
 盼	通	U+76FC	pun1	p	un	1	pʰun1	單字詞條	
 盾	通	U+76FE	tud7	t	ud	7	tʰut7	同音字表	
 盾	通	U+76FE	tun3	t	un	3	tʰun3	同音字表	
@@ -4841,7 +4841,7 @@
 看	通	U+770B	kon5	k	on	5	kʰɔn5	同音字表	
 瞘	繁	U+7798	kiu1	k	iu	1	kʰiu1	同音字表	
 眍	簡	U+770D	kiu1	k	iu	1	kʰiu1	同音字表	
-眙	通	U+7719	rhi2	rh	i	2	ʐʅ2	同音字表	
+眙	通	U+7719	rhii2	rh	ii	2	ʐʅ2	同音字表	
 眚	通	U+771A	shin3	sh	in	3	ʂin3	同音字表	
 眚	通	U+771A	ziung5	z	iung	5	tsiuŋ5	同音字表	
 眛	通	U+771B	mi5	m	i	5	mi5	同音字表	
@@ -4920,9 +4920,9 @@
 矜	通	U+77DC	gin1	g	in	1	kin1	同音字表	憐恤
 矜	通	U+77DC	kiung2	k	iung	2	kʰiuŋ2	同音字表	
 矞	通	U+77DE	lud8	l	ud	8	lut8	同音字表	
-矣	通	U+77E3	rhi1	rh	i	1	ʐʅ1	同音字表	
+矣	通	U+77E3	rhii1	rh	ii	1	ʐʅ1	同音字表	
 知	通	U+77E5	di1	d	i	1	ti1	同音字表	白讀；~到、~差
-知	通	U+77E5	zhi1	zh	i	1	tʂʅ1	同音字表	文讀
+知	通	U+77E5	zhii1	zh	ii	1	tʂʅ1	同音字表	文讀
 矧	通	U+77E7	shin3	sh	in	3	ʂin3	同音字表	
 矩	通	U+77E9	gi3	g	i	3	ki3	同音字表	
 矯	繁	U+77EF	gau3	g	au	3	kau3	同音字表	
@@ -5051,7 +5051,7 @@
 礓	通	U+7913	giong1	g	iong	1	kiɔŋ1	同音字表	
 礡	通	U+7921	pog8	p	og	8	pʰɔk8	同音字表	
 礳	通	U+7933	mo5	m	o	5	mɔ5	同音字表	
-示	通	U+793A	shi5	sh	i	5	ʂʅ5	同音字表	
+示	通	U+793A	shii5	sh	ii	5	ʂʅ5	同音字表	
 禮	繁	U+79AE	li1	l	i	1	li1	同音字表	
 礼	簡	U+793C	li1	l	i	1	li1	同音字表	
 礽	通	U+793D	rhin2	rh	in	2	ʐin2	同音字表	
@@ -5061,10 +5061,10 @@
 禡	繁	U+79A1	ma5	m	a	5	ma5	同音字表	
 祃	簡	U+7943	ma5	m	a	5	ma5	同音字表	
 祇	通	U+7947	ki2	k	i	2	kʰi2	同音字表	
-祇	通	U+7947	zhi1	zh	i	1	tʂʅ1	同音字表	
 祇	通	U+7947	zhid7	zh	id	7	tʂit7	同音字表	同「只」
+祇	通	U+7947	zhii1	zh	ii	1	tʂʅ1	同音字表	
 祈	通	U+7948	ki2	k	i	2	kʰi2	同音字表	
-祉	通	U+7949	zhi3	zh	i	3	tʂʅ3	同音字表	
+祉	通	U+7949	zhii3	zh	ii	3	tʂʅ3	同音字表	
 禕	繁	U+7995	fi1	f	i	1	fi1	同音字表	
 祎	簡	U+794E	fi1	f	i	1	fi1	同音字表	
 祓	通	U+7953	fud7	f	ud	7	fut7	同音字表	
@@ -5102,8 +5102,8 @@
 禚	通	U+799A	zog7	z	og	7	tsɔk7	同音字表	
 禢	通	U+79A2	shen1	sh	en	1	ʂen1	同音字表	
 禢	通	U+79A2	tag7	t	ag	7	tʰak7	同音字表	
-禧	通	U+79A7	shi3	sh	i	3	ʂʅ3	同音字表	
-禹	通	U+79B9	rhi1	rh	i	1	ʐʅ1	同音字表	
+禧	通	U+79A7	shii3	sh	ii	3	ʂʅ3	同音字表	
+禹	通	U+79B9	rhii1	rh	ii	1	ʐʅ1	同音字表	
 禺	通	U+79BA	ni2	n	i	2	ni2	同音字表	
 離	繁	U+96E2	li2	l	i	2	li2	同音字表	
 离	簡	U+79BB	li2	l	i	2	li2	同音字表	
@@ -5138,12 +5138,12 @@
 积	簡	U+79EF	zid7	z	id	7	tsit7	同音字表	熱~、疳~
 稱	繁	U+7A31	chin1	ch	in	1	tʂʰin1	同音字表	名~
 称	簡	U+79F0	chin1	ch	in	1	tʂʰin1	同音字表	名~
-移	通	U+79FB	rhi2	rh	i	2	ʐʅ2	同音字表	
+移	通	U+79FB	rhii2	rh	ii	2	ʐʅ2	同音字表	
 穢	繁	U+7A62	voi8	v	oi	8	vɔi8	同音字表	
 秽	簡	U+79FD	voi8	v	oi	8	vɔi8	同音字表	
 穠	繁	U+7A60	nung2	n	ung	2	nuŋ2	同音字表	
 秾	簡	U+79FE	nung2	n	ung	2	nuŋ2	同音字表	
-稀	通	U+7A00	shi1	sh	i	1	ʂʅ1	同音字表	
+稀	通	U+7A00	shii1	sh	ii	1	ʂʅ1	同音字表	
 稂	通	U+7A02	long2	l	ong	2	lɔŋ2	同音字表	
 稃	通	U+7A03	fu1	f	u	1	fu1	同音字表	
 穭	繁	U+7A6D	li3	l	i	3	li3	同音字表	
@@ -5164,7 +5164,7 @@
 稷	通	U+7A37	zi5	z	i	5	tsi5	同音字表	
 稹	通	U+7A39	zhin3	zh	in	3	tʂin3	同音字表	
 稼	通	U+7A3C	ga5	g	a	5	ka5	同音字表	
-稽	通	U+7A3D	shi1	sh	i	1	ʂʅ1	同音字表	
+稽	通	U+7A3D	shii1	sh	ii	1	ʂʅ1	同音字表	
 稿	通	U+7A3F	gau2	g	au	2	kau2	同音字表	
 穀	繁	U+7A40	gug7	g	ug	7	kuk7	同音字表	~籮、~糠
 穄	通	U+7A44	zi5	z	i	5	tsi5	同音字表	
@@ -5209,9 +5209,9 @@
 窦	簡	U+7AA6	tiu5	t	iu	5	tʰiu5	同音字表	鼻~
 窪	繁	U+7AAA	va1	v	a	1	va1	同音字表	
 洼	簡	U+6D3C	va1	v	a	1	va1	同音字表	
-窬	通	U+7AAC	rhi5	rh	i	5	ʐʅ5	同音字表	
-窳	通	U+7AB3	rhi3	rh	i	3	ʐʅ3	同音字表	
-窳	通	U+7AB3	rhi5	rh	i	5	ʐʅ5	同音字表	
+窬	通	U+7AAC	rhii5	rh	ii	5	ʐʅ5	同音字表	
+窳	通	U+7AB3	rhii3	rh	ii	3	ʐʅ3	同音字表	
+窳	通	U+7AB3	rhii5	rh	ii	5	ʐʅ5	同音字表	
 窸	通	U+7AB8	sid7	s	id	7	sit7	同音字表	
 窾	通	U+7ABE	kan3	k	an	3	kʰan3	同音字表	
 窿	通	U+7ABF	lung1	l	ung	1	luŋ1	同音字表	
@@ -5231,7 +5231,7 @@
 竹	通	U+7AF9	zhug7	zh	ug	7	tʂuk7	同音字表	
 竺	通	U+7AFA	zhug7	zh	ug	7	tʂuk7	同音字表	
 竻	通	U+7AFB	lid8	l	id	8	lit8	同音字表	
-竽	通	U+7AFD	rhi3	rh	i	3	ʐʅ3	同音字表	
+竽	通	U+7AFD	rhii3	rh	ii	3	ʐʅ3	同音字表	
 竿	通	U+7AFF	gon1	g	on	1	kɔn1	同音字表	
 篤	繁	U+7BE4	dug7	d	ug	7	tuk7	同音字表	
 篤	繁	U+7BE4	hog8	h	og	8	hɔk8	同音字表	
@@ -5288,7 +5288,7 @@
 筠	通	U+7B60	rhun2	rh	un	2	ʐun2	同音字表	
 筥	通	U+7B65	gi3	g	i	3	ki3	同音字表	
 筭	通	U+7B6D	son5	s	on	5	sɔn5	同音字表	
-筮	通	U+7B6E	shi5	sh	i	5	ʂʅ5	同音字表	
+筮	通	U+7B6E	shii5	sh	ii	5	ʂʅ5	同音字表	
 筱	通	U+7B71	siau3	s	iau	3	siau3	同音字表	
 筷	通	U+7B77	kai5	k	ai	5	kʰai5	同音字表	
 籌	繁	U+7C4C	chu2	ch	u	2	tʂʰu2	同音字表	
@@ -5412,7 +5412,7 @@
 糠	通	U+7CE0	kong1	k	ong	1	kʰɔŋ1	同音字表	
 糯	通	U+7CEF	no5	n	o	5	nɔ5	同音字表	
 系	通	U+7CFB	hie5	h	ie	5	hie5	同音字表	是
-系	通	U+7CFB	shi5	sh	i	5	ʂʅ5	同音字表	
+系	通	U+7CFB	shii5	sh	ii	5	ʂʅ5	同音字表	
 紃	繁	U+7D03	shun2	sh	un	2	ʂun2	同音字表	
 𬘓	簡	U+2C613	shun2	sh	un	2	ʂun2	同音字表	
 紊	通	U+7D0A	vun3	v	un	3	vun3	同音字表	
@@ -5483,8 +5483,8 @@
 纶	簡	U+7EB6	lun2	l	un	2	lun2	同音字表	
 紛	繁	U+7D1B	fun1	f	un	1	fun1	同音字表	
 纷	簡	U+7EB7	fun1	f	un	1	fun1	同音字表	
-紙	繁	U+7D19	zhi3	zh	i	3	tʂʅ3	同音字表	
-纸	簡	U+7EB8	zhi3	zh	i	3	tʂʅ3	同音字表	
+紙	繁	U+7D19	zhii3	zh	ii	3	tʂʅ3	同音字表	
+纸	簡	U+7EB8	zhii3	zh	ii	3	tʂʅ3	同音字表	
 紋	繁	U+7D0B	vun2	v	un	2	vun2	同音字表	
 纹	簡	U+7EB9	vun2	v	un	2	vun2	同音字表	
 紡	繁	U+7D21	piong3	p	iong	3	pʰiɔŋ3	同音字表	~紗
@@ -5577,8 +5577,8 @@
 绩	簡	U+7EE9	zid7	z	id	7	tsit7	同音字表	
 緒	繁	U+7DD2	si5	s	i	5	si5	同音字表	
 绪	簡	U+7EEA	si5	s	i	5	si5	同音字表	
-綺	繁	U+7DBA	rhi3	rh	i	3	ʐʅ3	同音字表	
-绮	簡	U+7EEE	rhi3	rh	i	3	ʐʅ3	同音字表	
+綺	繁	U+7DBA	rhii3	rh	ii	3	ʐʅ3	同音字表	
+绮	簡	U+7EEE	rhii3	rh	ii	3	ʐʅ3	同音字表	
 緋	繁	U+7DCB	fi1	f	i	1	fi1	同音字表	
 绯	簡	U+7EEF	fi1	f	i	1	fi1	同音字表	
 綽	繁	U+7DBD	cog7	c	og	7	tsʰɔk7	同音字表	~號
@@ -5722,7 +5722,7 @@
 罦	通	U+7F66	fiu2	f	iu	2	fiu2	同音字表	
 罩	通	U+7F69	zhau5	zh	au	5	tʂau5	同音字表	
 罪	通	U+7F6A	cui5	c	ui	5	tsʰui5	同音字表	
-置	通	U+7F6E	zhi5	zh	i	5	tʂʅ5	同音字表	
+置	通	U+7F6E	zhii5	zh	ii	5	tʂʅ5	同音字表	
 罱	通	U+7F71	lan3	l	an	3	lan3	同音字表	
 罱	通	U+7F71	lang3	l	ang	3	laŋ3	同音字表	
 罳	通	U+7F73	sii1	s	ii	1	sɿ1	同音字表	
@@ -5741,11 +5741,11 @@
 羡	簡	U+7FA1	son3	s	on	3	sɔn3	同音字表	
 羣	繁	U+7FA3	kin2	k	in	2	kʰin2	同音字表	
 群	簡	U+7FA4	kin2	k	in	2	kʰin2	同音字表	
-羲	通	U+7FB2	shi1	sh	i	1	ʂʅ1	同音字表	
+羲	通	U+7FB2	shii1	sh	ii	1	ʂʅ1	同音字表	
 羸	通	U+7FB8	lui2	l	ui	2	lui2	同音字表	
 羹	通	U+7FB9	gang1	g	ang	1	kaŋ1	同音字表	
 羽	通	U+7FBD	shen1	sh	en	1	ʂen1	同音字表	
-羿	通	U+7FBF	rhi5	rh	i	5	ʐʅ5	同音字表	
+羿	通	U+7FBF	rhii5	rh	ii	5	ʐʅ5	同音字表	
 翁	通	U+7FC1	vung1	v	ung	1	vuŋ1	同音字表	
 翊	通	U+7FCA	rhid8	rh	id	8	ʐit8	同音字表	
 翌	通	U+7FCC	rhid8	rh	id	8	ʐit8	同音字表	
@@ -5773,7 +5773,7 @@
 者	通	U+8005	zha3	zh	a	3	tʂa3	同音字表	
 耆	通	U+8006	ki2	k	i	2	kʰi2	同音字表	
 耋	通	U+800B	died7	d	ied	7	tiet7	同音字表	
-而	通	U+800C	rhi2	rh	i	2	ʐʅ2	同音字表	
+而	通	U+800C	rhii2	rh	ii	2	ʐʅ2	同音字表	
 耍	通	U+800D	sa3	s	a	3	sa3	同音字表	
 耐	通	U+8010	nai5	n	ai	5	nai5	同音字表	
 耑	通	U+8011	zhon1	zh	on	1	tʂɔn1	同音字表	
@@ -5793,8 +5793,8 @@
 耳	通	U+8033	ni3	n	i	3	ni3	同音字表	
 耶	通	U+8036	rha2	rh	a	2	ʐa2	同音字表	
 耷	通	U+8037	dag8	d	ag	8	tak8	單字詞條	
-恥	繁	U+6065	chi3	ch	i	3	tʂʰʅ3	同音字表	
-耻	簡	U+803B	chi3	ch	i	3	tʂʰʅ3	同音字表	
+恥	繁	U+6065	chii3	ch	ii	3	tʂʰʅ3	同音字表	
+耻	簡	U+803B	chii3	ch	ii	3	tʂʰʅ3	同音字表	
 耽	通	U+803D	dang1	d	ang	1	taŋ1	同音字表	
 聆	通	U+8046	zhin1	zh	in	1	tʂin1	同音字表	
 聊	通	U+804A	liau2	l	iau	2	liau2	同音字表	
@@ -5814,7 +5814,7 @@
 聿	通	U+807F	lud8	l	ud	8	lut8	同音字表	
 肅	繁	U+8085	siug7	s	iug	7	siuk7	同音字表	
 肃	簡	U+8083	siug7	s	iug	7	siuk7	同音字表	
-肄	通	U+8084	rhi5	rh	i	5	ʐʅ5	同音字表	
+肄	通	U+8084	rhii5	rh	ii	5	ʐʅ5	同音字表	
 肆	通	U+8086	si5	s	i	5	si5	同音字表	
 肇	通	U+8087	shau5	sh	au	5	ʂau5	同音字表	
 肇	通	U+8087	zhau5	zh	au	5	tʂau5	同音字表	
@@ -5828,7 +5828,7 @@
 腸	繁	U+8178	chong2	ch	ong	2	tʂʰɔŋ2	同音字表	
 肠	簡	U+80A0	chong2	ch	ong	2	tʂʰɔŋ2	同音字表	
 股	通	U+80A1	gu3	g	u	3	ku3	同音字表	
-肢	通	U+80A2	zhi1	zh	i	1	tʂʅ1	同音字表	
+肢	通	U+80A2	zhii1	zh	ii	1	tʂʅ1	同音字表	
 膚	繁	U+819A	fu1	f	u	1	fu1	同音字表	
 肤	簡	U+80A4	fu1	f	u	1	fu1	同音字表	
 肥	通	U+80A5	pi2	p	i	2	pʰi2	同音字表	
@@ -5886,7 +5886,7 @@
 胫	簡	U+80EB	gin5	g	in	5	kin5	同音字表	
 胭	通	U+80ED	rhen1	rh	en	1	ʐen1	同音字表	
 胯	通	U+80EF	ka1	k	a	1	kʰa1	同音字表	
-胰	通	U+80F0	rhi2	rh	i	2	ʐʅ2	同音字表	
+胰	通	U+80F0	rhii2	rh	ii	2	ʐʅ2	同音字表	
 胳	通	U+80F3	gog7	g	og	7	kɔk7	同音字表	
 膠	繁	U+81A0	gau1	g	au	1	kau1	同音字表	
 胶	簡	U+80F6	gau1	g	au	1	kau1	同音字表	
@@ -5894,12 +5894,12 @@
 胺	通	U+80FA	on1		on	1	ɔn1	同音字表	
 能	通	U+80FD	nien2	n	ien	2	nien2	同音字表	
 胾	通	U+80FE	zai3	z	ai	3	tsai3	同音字表	
-脂	通	U+8102	zhi1	zh	i	1	tʂʅ1	同音字表	
+脂	通	U+8102	zhii1	zh	ii	1	tʂʅ1	同音字表	
 脆	通	U+8106	coi5	c	oi	5	tsʰɔi5	同音字表	
 脈	繁	U+8108	mag7	m	ag	7	mak7	同音字表	~個、~門
-脈	繁	U+8108	shi5	sh	i	5	ʂʅ5	同音字表	
+脈	繁	U+8108	shii5	sh	ii	5	ʂʅ5	同音字表	
 脉	簡	U+8109	mag7	m	ag	7	mak7	同音字表	~個、~門
-脉	簡	U+8109	shi5	sh	i	5	ʂʅ5	同音字表	
+脉	簡	U+8109	shii5	sh	ii	5	ʂʅ5	同音字表	
 脊	通	U+810A	zid7	z	id	7	tsit7	同音字表	文讀
 膾	繁	U+81BE	kai5	k	ai	5	kʰai5	同音字表	
 脍	簡	U+810D	kai5	k	ai	5	kʰai5	同音字表	
@@ -5965,7 +5965,7 @@
 腰	通	U+8170	rhau1	rh	au	1	ʐau1	同音字表	
 腱	通	U+8171	gien5	g	ien	5	kien5	同音字表	公牛
 腱	通	U+8171	kien5	k	ien	5	kʰien5	同音字表	
-腴	通	U+8174	rhi2	rh	i	2	ʐʅ2	同音字表	
+腴	通	U+8174	rhii2	rh	ii	2	ʐʅ2	同音字表	
 腹	通	U+8179	fug7	f	ug	7	fuk7	同音字表	
 腺	通	U+817A	sien5	s	ien	5	sien5	同音字表	
 靦	繁	U+9766	mien3	m	ien	3	mien3	同音字表	
@@ -6002,19 +6002,19 @@
 自	通	U+81EA	cii5	c	ii	5	tsʰɿ5	同音字表	
 臬	通	U+81EC	nied7	n	ied	7	niet7	同音字表	
 臭	通	U+81ED	chu5	ch	u	5	tʂʰu5	同音字表	
-至	通	U+81F3	zhi5	zh	i	5	tʂʅ5	同音字表	
-致	通	U+81F4	zhi5	zh	i	5	tʂʅ5	同音字表	
+至	通	U+81F3	zhii5	zh	ii	5	tʂʅ5	同音字表	
+致	通	U+81F4	zhii5	zh	ii	5	tʂʅ5	同音字表	
 臻	通	U+81FB	zin1	z	in	1	tsin1	同音字表	
 臼	通	U+81FC	kiu1	k	iu	1	kʰiu1	同音字表	
-臾	通	U+81FE	rhi2	rh	i	2	ʐʅ2	同音字表	
+臾	通	U+81FE	rhii2	rh	ii	2	ʐʅ2	同音字表	
 舀	通	U+8200	rhau3	rh	au	3	ʐau3	同音字表	
-舁	通	U+8201	rhi2	rh	i	2	ʐʅ2	同音字表	我
+舁	通	U+8201	rhii2	rh	ii	2	ʐʅ2	同音字表	我
 舄	通	U+8204	sid7	s	id	7	sit7	同音字表	
 舅	通	U+8205	kiu1	k	iu	1	kʰiu1	同音字表	
 舌	通	U+820C	shed8	sh	ed	8	ʂet8	同音字表	
 舍	通	U+820D	sha3	sh	a	3	ʂa3	同音字表	放棄
 舍	通	U+820D	sha5	sh	a	5	ʂa5	同音字表	宿~
-舐	通	U+8210	shi5	sh	i	5	ʂʅ5	同音字表	
+舐	通	U+8210	shii5	sh	ii	5	ʂʅ5	同音字表	
 舒	通	U+8212	shu1	sh	u	1	ʂu1	同音字表	
 舔	通	U+8214	tiang3	t	iang	3	tʰiaŋ3	同音字表	
 舔	通	U+8214	tie3	t	ie	3	tʰie3	同音字表	用舌舔~呀里
@@ -6041,7 +6041,7 @@
 舻	簡	U+823B	lu2	l	u	2	lu2	同音字表	
 舾	通	U+823E	si1	s	i	1	si1	同音字表	
 艄	通	U+8244	sau1	s	au	1	sau1	同音字表	
-艅	通	U+8245	rhi2	rh	i	2	ʐʅ2	同音字表	
+艅	通	U+8245	rhii2	rh	ii	2	ʐʅ2	同音字表	
 艇	通	U+8247	tin3	t	in	3	tʰin3	同音字表	
 艋	通	U+824B	mang3	m	ang	3	maŋ3	同音字表	
 艘	通	U+8258	siu3	s	iu	3	siu3	同音字表	
@@ -6075,10 +6075,10 @@
 芍	通	U+828D	giu3	g	iu	3	kiu3	同音字表	
 芒	通	U+8292	miong2	m	iong	2	miɔŋ2	同音字表	白讀
 芙	通	U+8299	fu2	f	u	2	fu2	同音字表	
-芝	通	U+829D	zhi1	zh	i	1	tʂʅ1	同音字表	
+芝	通	U+829D	zhii1	zh	ii	1	tʂʅ1	同音字表	
 芣	通	U+82A3	fiu2	f	iu	2	fiu2	同音字表	
 芤	通	U+82A4	kiu1	k	iu	1	kʰiu1	同音字表	
-芤	通	U+82A4	rhi2	rh	i	2	ʐʅ2	同音字表	
+芤	通	U+82A4	rhii2	rh	ii	2	ʐʅ2	同音字表	
 蘆	繁	U+8606	lu2	l	u	2	lu2	同音字表	
 芦	簡	U+82A6	lu2	l	u	2	lu2	同音字表	
 芪	通	U+82AA	ki2	k	i	2	kʰi2	同音字表	
@@ -6089,7 +6089,7 @@
 芰	通	U+82B0	ki1	k	i	1	kʰi1	同音字表	
 花	通	U+82B1	fa1	f	a	1	fa1	同音字表	
 芳	通	U+82B3	fong1	f	ong	1	fɔŋ1	同音字表	
-芷	通	U+82B7	zhi3	zh	i	3	tʂʅ3	同音字表	
+芷	通	U+82B7	zhii3	zh	ii	3	tʂʅ3	同音字表	
 芸	通	U+82B8	rhun2	rh	un	2	ʐun2	同音字表	
 芹	通	U+82B9	kin2	k	in	2	kʰin2	同音字表	
 芽	通	U+82BD	nga2	ng	a	2	ŋa2	同音字表	
@@ -6119,8 +6119,8 @@
 苞	通	U+82DE	bau1	b	au	1	pau1	同音字表	
 苟	通	U+82DF	giu3	g	iu	3	kiu3	同音字表	
 苠	通	U+82E0	mun2	m	un	2	mun2	同音字表	
-苡	通	U+82E1	rhi1	rh	i	1	ʐʅ1	同音字表	
-苡	通	U+82E1	rhi5	rh	i	5	ʐʅ5	同音字表	
+苡	通	U+82E1	rhii1	rh	ii	1	ʐʅ1	同音字表	
+苡	通	U+82E1	rhii5	rh	ii	5	ʐʅ5	同音字表	
 苣	通	U+82E3	ki1	k	i	1	kʰi1	同音字表	
 苤	通	U+82E4	pied7	p	ied	7	pʰiet7	同音字表	
 苦	通	U+82E6	fu3	f	u	3	fu3	同音字表	白讀；~楝樹、~瓜裏
@@ -6172,7 +6172,7 @@
 茵	通	U+8335	rhin1	rh	in	1	ʐin1	同音字表	
 茶	通	U+8336	ca2	c	a	2	tsʰa2	同音字表	
 茸	通	U+8338	rhung2	rh	ung	2	ʐuŋ2	同音字表	
-茹	通	U+8339	rhi2	rh	i	2	ʐʅ2	同音字表	
+茹	通	U+8339	rhii2	rh	ii	2	ʐʅ2	同音字表	
 茺	通	U+833A	chung1	ch	ung	1	tʂʰuŋ1	同音字表	
 荀	通	U+8340	sun2	s	un	2	sun2	同音字表	
 荃	通	U+8343	cien2	c	ien	2	tsʰien2	同音字表	
@@ -6183,7 +6183,7 @@
 草	通	U+8349	cau3	c	au	3	tsʰau3	同音字表	
 薦	繁	U+85A6	zien5	z	ien	5	tsien5	同音字表	
 荐	簡	U+8350	zien5	z	ien	5	tsien5	同音字表	
-荑	通	U+8351	rhi2	rh	i	2	ʐʅ2	同音字表	
+荑	通	U+8351	rhii2	rh	ii	2	ʐʅ2	同音字表	
 荑	通	U+8351	ti2	t	i	2	tʰi2	同音字表	
 荒	通	U+8352	fong1	f	ong	1	fɔŋ1	同音字表	
 荔	通	U+8354	li5	l	i	5	li5	同音字表	
@@ -6304,7 +6304,7 @@
 薩	繁	U+85A9	sad7	s	ad	7	sat7	同音字表	
 萨	簡	U+8428	sad7	s	ad	7	sat7	同音字表	
 萩	通	U+8429	ciu1	c	iu	1	tsʰiu1	同音字表	
-萸	通	U+8438	rhi2	rh	i	2	ʐʅ2	同音字表	
+萸	通	U+8438	rhii2	rh	ii	2	ʐʅ2	同音字表	
 萹	通	U+8439	pien1	p	ien	1	pʰien1	同音字表	
 萼	通	U+843C	ngog8	ng	og	8	ŋɔk8	同音字表	
 落	通	U+843D	log8	l	og	8	lɔk8	同音字表	
@@ -6332,9 +6332,9 @@
 蒋	簡	U+848B	ziong3	z	iong	3	tsiɔŋ3	同音字表	
 蔞	繁	U+851E	liu2	l	iu	2	liu2	同音字表	
 蒌	簡	U+848C	liu2	l	iu	2	liu2	同音字表	
-蒔	繁	U+8494	shi5	sh	i	5	ʂʅ5	同音字表	
+蒔	繁	U+8494	shii5	sh	ii	5	ʂʅ5	同音字表	
 莳	簡	U+83B3	sie1	s	ie	1	sie1	單字詞條	
-莳	簡	U+83B3	shi5	sh	i	5	ʂʅ5	同音字表	
+莳	簡	U+83B3	shii5	sh	ii	5	ʂʅ5	同音字表	
 蒗	通	U+8497	long5	l	ong	5	lɔŋ5	同音字表	
 蒙	通	U+8499	mung1	m	ung	1	muŋ1	同音字表	~~餱餱
 蒙	通	U+8499	mung2	m	ung	2	muŋ2	同音字表	眼~、眼~~里
@@ -6349,7 +6349,7 @@
 蓆	繁	U+84C6	ciag8	c	iag	8	tsʰiak8	同音字表	
 蓉	通	U+84C9	rhung2	rh	ung	2	ʐuŋ2	同音字表	
 蓊	通	U+84CA	hung5	h	ung	5	huŋ5	同音字表	
-蓍	通	U+84CD	shi1	sh	i	1	ʂʅ1	同音字表	
+蓍	通	U+84CD	shii1	sh	ii	1	ʂʅ1	同音字表	
 蓏	通	U+84CF	lo3	l	o	3	lɔ3	同音字表	
 蓐	通	U+84D0	rhug8	rh	ug	8	ʐuk8	同音字表	
 蓑	通	U+84D1	bo1	b	o	1	pɔ1	同音字表	
@@ -6409,7 +6409,7 @@
 薰	通	U+85B0	shun1	sh	un	1	ʂun1	同音字表	
 薳	繁	U+85B3	rhen2	rh	en	2	ʐen2	同音字表	
 䓕	簡	U+44D5	rhen2	rh	en	2	ʐen2	同音字表	
-薷	通	U+85B7	rhi2	rh	i	2	ʐʅ2	同音字表	
+薷	通	U+85B7	rhii2	rh	ii	2	ʐʅ2	同音字表	
 薹	繁	U+85B9	toi2	t	oi	2	tʰɔi2	同音字表	
 藁	通	U+85C1	gau2	g	au	2	kau2	同音字表	
 藉	通	U+85C9	zia5	z	ia	5	tsia5	同音字表	~故
@@ -6444,8 +6444,8 @@
 处	簡	U+5904	chu3	ch	u	3	tʂʰu3	同音字表	相~
 处	簡	U+5904	chu5	ch	u	5	tʂʰu5	同音字表	~所
 处	簡	U+5904	vo2	v	o	2	vɔ2	同音字表	
-虛	繁	U+865B	shi1	sh	i	1	ʂʅ1	同音字表	
-虚	簡	U+865A	shi1	sh	i	1	ʂʅ1	同音字表	
+虛	繁	U+865B	shii1	sh	ii	1	ʂʅ1	同音字表	
+虚	簡	U+865A	shii1	sh	ii	1	ʂʅ1	同音字表	
 虞	通	U+865E	ni2	n	i	2	ni2	同音字表	
 蟲	繁	U+87F2	chung2	ch	ung	2	tʂʰuŋ2	同音字表	
 虫	簡	U+866B	chung2	ch	ung	2	tʂʰuŋ2	同音字表	
@@ -6492,13 +6492,13 @@
 蚬	簡	U+86AC	han3	h	an	3	han3	同音字表	
 蚱	通	U+86B1	za5	z	a	5	tsa5	同音字表	
 蚲	通	U+86B2	gag7	g	ag	7	kak7	同音字表	
-蚳	通	U+86B3	chi1	ch	i	1	tʂʰʅ1	同音字表	
-蚴	通	U+86B4	zhi1	zh	i	1	tʂʅ1	同音字表	
+蚳	通	U+86B3	chii1	ch	ii	1	tʂʰʅ1	同音字表	
+蚴	通	U+86B4	zhii1	zh	ii	1	tʂʅ1	同音字表	
 蛀	通	U+86C0	zhu5	zh	u	5	tʂu5	同音字表	
 蛄	通	U+86C4	gu1	g	u	1	ku1	同音字表	
 蛆	通	U+86C6	ci1	c	i	1	tsʰi1	同音字表	
 蛆	通	U+86C6	zia2	z	ia	2	tsia2	同音字表	~另己
-蛇	通	U+86C7	rhi2	rh	i	2	ʐʅ2	同音字表	委~
+蛇	通	U+86C7	rhii2	rh	ii	2	ʐʅ2	同音字表	委~
 蛇	通	U+86C7	sha2	sh	a	2	ʂa2	同音字表	南~、泥~
 蠱	繁	U+8831	gu3	g	u	3	ku3	同音字表	
 蛊	簡	U+86CA	gu3	g	u	3	ku3	同音字表	
@@ -6512,9 +6512,9 @@
 蛛	通	U+86DB	zhu1	zh	u	1	tʂu1	同音字表	
 蛟	通	U+86DF	gau1	g	au	1	kau1	同音字表	
 蛤	通	U+86E4	ha2	h	a	2	ha2	同音字表	~蟆
-蛤	通	U+86E4	rhi5	rh	i	5	ʐʅ5	同音字表	
+蛤	通	U+86E4	rhii5	rh	ii	5	ʐʅ5	同音字表	
 蛩	通	U+86E9	kiung3	k	iung	3	kʰiuŋ3	同音字表	
-蛭	通	U+86ED	zhi5	zh	i	5	tʂʅ5	同音字表	
+蛭	通	U+86ED	zhii5	zh	ii	5	tʂʅ5	同音字表	
 蠻	繁	U+883B	man2	m	an	2	man2	同音字表	
 蛮	簡	U+86EE	man2	m	an	2	man2	同音字表	
 蟄	繁	U+87C4	chid8	ch	id	8	tʂʰit8	同音字表	
@@ -6604,7 +6604,7 @@
 蟛	通	U+87DB	cad8	c	ad	8	tsʰat8	同音字表	黃~
 蟛	通	U+87DB	pang2	p	ang	2	pʰaŋ2	同音字表	
 蟠	通	U+87E0	pan2	p	an	2	pʰan2	同音字表	
-蟢	通	U+87E2	shi3	sh	i	3	ʂʅ3	同音字表	
+蟢	通	U+87E2	shii3	sh	ii	3	ʂʅ3	同音字表	
 蟪	通	U+87EA	fi5	f	i	5	fi5	同音字表	
 蟫	通	U+87EB	chen1	ch	en	1	tʂʰen1	同音字表	用簾條或竹枝抽打
 蟮	通	U+87EE	shen1	sh	en	1	ʂen1	同音字表	
@@ -6614,7 +6614,7 @@
 蠓	通	U+8813	mung2	m	ung	2	muŋ2	同音字表	
 蠔	繁	U+8814	cad8	c	ad	8	tsʰat8	單字詞條	
 蚝	簡	U+869D	cad8	c	ad	8	tsʰat8	單字詞條	
-蠕	通	U+8815	rhi2	rh	i	2	ʐʅ2	同音字表	
+蠕	通	U+8815	rhii2	rh	ii	2	ʐʅ2	同音字表	
 蠖	通	U+8816	vog7	v	og	7	vɔk7	同音字表	
 蠛	通	U+881B	cad8	c	ad	8	tsʰat8	同音字表	蛙
 蠛	通	U+881B	mied8	m	ied	8	miet8	同音字表	~侯
@@ -6635,7 +6635,7 @@
 衠	通	U+8860	zhun1	zh	un	1	tʂun1	同音字表	
 衡	通	U+8861	fien2	f	ien	2	fien2	同音字表	
 衢	通	U+8862	ki2	k	i	2	kʰi2	同音字表	
-衣	通	U+8863	rhi1	rh	i	1	ʐʅ1	同音字表	
+衣	通	U+8863	rhii1	rh	ii	1	ʐʅ1	同音字表	
 補	繁	U+88DC	bu3	b	u	3	pu3	同音字表	
 补	簡	U+8865	bu3	b	u	3	pu3	同音字表	
 表	通	U+8868	biau1	b	iau	1	piau1	同音字表	鐘~
@@ -6659,8 +6659,8 @@
 袄	簡	U+8884	sien1	s	ien	1	sien1	同音字表	
 裊	繁	U+88CA	niau3	n	iau	3	niau3	同音字表	
 袅	簡	U+8885	niau3	n	iau	3	niau3	同音字表	
-褘	繁	U+8918	rhi1	rh	i	1	ʐʅ1	同音字表	
-袆	簡	U+8886	rhi1	rh	i	1	ʐʅ1	同音字表	
+褘	繁	U+8918	rhii1	rh	ii	1	ʐʅ1	同音字表	
+袆	簡	U+8886	rhii1	rh	ii	1	ʐʅ1	同音字表	
 袈	通	U+8888	ga1	g	a	1	ka1	同音字表	
 袋	通	U+888B	toi5	t	oi	5	tʰɔi5	同音字表	
 袍	通	U+888D	pau2	p	au	2	pʰau2	同音字表	
@@ -6684,8 +6684,8 @@
 裈	簡	U+88C8	kun1	k	un	1	kʰun1	同音字表	
 裋	通	U+88CB	shu5	sh	u	5	ʂu5	同音字表	
 裏	繁	U+88CF	li2	l	i	2	li2	同音字表	~面
-裔	通	U+88D4	rhi3	rh	i	3	ʐʅ3	同音字表	
-裕	通	U+88D5	rhi5	rh	i	5	ʐʅ5	同音字表	
+裔	通	U+88D4	rhii3	rh	ii	3	ʐʅ3	同音字表	
+裕	通	U+88D5	rhii5	rh	ii	5	ʐʅ5	同音字表	
 裘	通	U+88D8	kiu2	k	iu	2	kʰiu2	同音字表	
 裙	通	U+88D9	kin2	k	in	2	kʰin2	同音字表	
 裟	通	U+88DF	sa1	s	a	1	sa1	同音字表	
@@ -6703,11 +6703,11 @@
 裴	通	U+88F4	pi2	p	i	2	pʰi2	同音字表	
 裹	通	U+88F9	go3	g	o	3	kɔ3	同音字表	
 裼	通	U+88FC	tid7	t	id	7	tʰit7	同音字表	
-製	繁	U+88FD	zhi5	zh	i	5	tʂʅ5	同音字表	
+製	繁	U+88FD	zhii5	zh	ii	5	tʂʅ5	同音字表	
 裾	通	U+88FE	gi1	g	i	1	ki1	同音字表	
 褂	通	U+8902	ga5	g	a	5	ka5	同音字表	
 複	繁	U+8907	fug7	f	ug	7	fuk7	同音字表	
-褉	通	U+8909	shi5	sh	i	5	ʂʅ5	同音字表	
+褉	通	U+8909	shii5	sh	ii	5	ʂʅ5	同音字表	
 褊	通	U+890A	bien3	b	ien	3	pien3	同音字表	
 褐	通	U+8910	hod7	h	od	7	hɔt7	同音字表	
 褒	通	U+8912	bau1	b	au	1	pau1	同音字表	
@@ -6726,8 +6726,8 @@
 襚	通	U+895A	sui5	s	ui	5	sui5	同音字表	
 襜	通	U+895C	cang1	c	ang	1	tsʰaŋ1	同音字表	
 襟	通	U+895F	kiung1	k	iung	1	kʰiuŋ1	同音字表	
-襦	通	U+8966	rhi2	rh	i	2	ʐʅ2	同音字表	
-襧	通	U+8967	chi3	ch	i	3	tʂʰʅ3	同音字表	
+襦	通	U+8966	rhii2	rh	ii	2	ʐʅ2	同音字表	
+襧	通	U+8967	chii3	ch	ii	3	tʂʰʅ3	同音字表	
 襩	通	U+8969	gui5	g	ui	5	kui5	同音字表	
 襫	通	U+896B	sid7	s	id	7	sit7	同音字表	
 西	通	U+897F	si1	s	i	1	si1	同音字表	
@@ -6745,9 +6745,9 @@
 覓	繁	U+8993	mied7	m	ied	7	miet7	同音字表	
 觅	簡	U+89C5	mied7	m	ied	7	miet7	同音字表	
 視	繁	U+8996	gan3	g	an	3	kan3	同音字表	
-視	繁	U+8996	shi5	sh	i	5	ʂʅ5	同音字表	
+視	繁	U+8996	shii5	sh	ii	5	ʂʅ5	同音字表	
 视	簡	U+89C6	gan3	g	an	3	kan3	同音字表	
-视	簡	U+89C6	shi5	sh	i	5	ʂʅ5	同音字表	
+视	簡	U+89C6	shii5	sh	ii	5	ʂʅ5	同音字表	
 覘	繁	U+8998	cang1	c	ang	1	tsʰaŋ1	同音字表	~標
 覘	繁	U+8998	shang5	sh	ang	5	ʂaŋ5	同音字表	~公
 觇	簡	U+89C7	cang1	c	ang	1	tsʰaŋ1	同音字表	~標
@@ -6766,8 +6766,8 @@
 觌	簡	U+89CC	tid8	t	id	8	tʰit8	同音字表	
 覯	繁	U+89AF	giu5	g	iu	5	kiu5	同音字表	
 觏	簡	U+89CF	giu5	g	iu	5	kiu5	同音字表	
-覷	繁	U+89B7	shi1	sh	i	1	ʂʅ1	同音字表	
-觑	簡	U+89D1	shi1	sh	i	1	ʂʅ1	同音字表	
+覷	繁	U+89B7	shii1	sh	ii	1	ʂʅ1	同音字表	
+觑	簡	U+89D1	shii1	sh	ii	1	ʂʅ1	同音字表	
 角	通	U+89D2	gog7	g	og	7	kɔk7	同音字表	
 觜	通	U+89DC	zii1	z	ii	1	tsɿ1	同音字表	
 觜	通	U+89DC	zui3	z	ui	3	tsui3	同音字表	同嘴
@@ -6775,8 +6775,8 @@
 觸	繁	U+89F8	chug7	ch	ug	7	tʂʰuk7	同音字表	
 触	簡	U+89E6	chug7	ch	ug	7	tʂʰuk7	同音字表	
 觫	通	U+89EB	sug7	s	ug	7	suk7	同音字表	
-觶	繁	U+89F6	zhi5	zh	i	5	tʂʅ5	同音字表	
-觯	簡	U+89EF	zhi5	zh	i	5	tʂʅ5	同音字表	
+觶	繁	U+89F6	zhii5	zh	ii	5	tʂʅ5	同音字表	
+觯	簡	U+89EF	zhii5	zh	ii	5	tʂʅ5	同音字表	
 言	通	U+8A00	nien2	n	ien	2	nien2	同音字表	
 訇	通	U+8A07	hung1	h	ung	1	huŋ1	同音字表	
 訝	繁	U+8A1D	nga2	ng	a	2	ŋa2	同音字表	
@@ -6786,12 +6786,12 @@
 詈	通	U+8A48	li5	l	i	5	li5	同音字表	
 詨	通	U+8A68	gau1	g	au	1	kau1	同音字表	
 詹	通	U+8A79	zhang1	zh	ang	1	tʂaŋ1	同音字表	
-譽	繁	U+8B7D	rhi5	rh	i	5	ʐʅ5	同音字表	
-誉	簡	U+8A89	rhi5	rh	i	5	ʐʅ5	同音字表	
+譽	繁	U+8B7D	rhii5	rh	ii	5	ʐʅ5	同音字表	
+誉	簡	U+8A89	rhii5	rh	ii	5	ʐʅ5	同音字表	
 謄	繁	U+8B04	tien2	t	ien	2	tʰien2	同音字表	
 誊	簡	U+8A8A	tien2	t	ien	2	tʰien2	同音字表	
-誌	繁	U+8A8C	zhi5	zh	i	5	tʂʅ5	同音字表	
-誓	通	U+8A93	shi5	sh	i	5	ʂʅ5	同音字表	
+誌	繁	U+8A8C	zhii5	zh	ii	5	tʂʅ5	同音字表	
+誓	通	U+8A93	shii5	sh	ii	5	ʂʅ5	同音字表	
 謦	通	U+8B26	kin3	k	in	3	kʰin3	同音字表	
 警	通	U+8B66	gin3	g	in	3	kin3	同音字表	
 譬	通	U+8B6C	pud7	p	ud	7	pʰut7	同音字表	
@@ -6824,15 +6824,15 @@
 訊	繁	U+8A0A	sun3	s	un	3	sun3	同音字表	
 讯	簡	U+8BAF	sun3	s	un	3	sun3	同音字表	
 記	繁	U+8A18	gi5	g	i	5	ki5	同音字表	~性、~數
-記	繁	U+8A18	zhi5	zh	i	5	tʂʅ5	同音字表	號
+記	繁	U+8A18	zhii5	zh	ii	5	tʂʅ5	同音字表	號
 记	簡	U+8BB0	gi5	g	i	5	ki5	同音字表	~性、~數
-记	簡	U+8BB0	zhi5	zh	i	5	tʂʅ5	同音字表	號
+记	簡	U+8BB0	zhii5	zh	ii	5	tʂʅ5	同音字表	號
 講	繁	U+8B1B	gong3	g	ong	3	kɔŋ3	同音字表	
 讲	簡	U+8BB2	gong3	g	ong	3	kɔŋ3	同音字表	
 詎	繁	U+8A4E	ki3	k	i	3	kʰi3	同音字表	
 讵	簡	U+8BB5	ki3	k	i	3	kʰi3	同音字表	
-許	繁	U+8A31	shi3	sh	i	3	ʂʅ3	同音字表	
-许	簡	U+8BB8	shi3	sh	i	3	ʂʅ3	同音字表	
+許	繁	U+8A31	shii3	sh	ii	3	ʂʅ3	同音字表	
+许	簡	U+8BB8	shii3	sh	ii	3	ʂʅ3	同音字表	
 訛	繁	U+8A1B	ngo2	ng	o	2	ŋɔ2	同音字表	
 讹	簡	U+8BB9	ngo2	ng	o	2	ŋɔ2	同音字表	
 論	繁	U+8AD6	lun5	l	un	5	lun5	同音字表	
@@ -6883,20 +6883,20 @@
 诐	簡	U+8BD0	bi5	b	i	5	pi5	同音字表	
 譯	繁	U+8B6F	rhid8	rh	id	8	ʐit8	同音字表	
 译	簡	U+8BD1	rhid8	rh	id	8	ʐit8	同音字表	
-詒	繁	U+8A52	rhi2	rh	i	2	ʐʅ2	同音字表	
-诒	簡	U+8BD2	rhi2	rh	i	2	ʐʅ2	同音字表	
+詒	繁	U+8A52	rhii2	rh	ii	2	ʐʅ2	同音字表	
+诒	簡	U+8BD2	rhii2	rh	ii	2	ʐʅ2	同音字表	
 誆	繁	U+8A86	kiong1	k	iong	1	kʰiɔŋ1	同音字表	
 誆	繁	U+8A86	kong2	k	ong	2	kʰɔŋ2	同音字表	
 诓	簡	U+8BD3	kiong1	k	iong	1	kʰiɔŋ1	同音字表	
 诓	簡	U+8BD3	kong2	k	ong	2	kʰɔŋ2	同音字表	
 誄	繁	U+8A84	lui3	l	ui	3	lui3	同音字表	
 诔	簡	U+8BD4	lui3	l	ui	3	lui3	同音字表	
-試	繁	U+8A66	shi5	sh	i	5	ʂʅ5	同音字表	
-试	簡	U+8BD5	shi5	sh	i	5	ʂʅ5	同音字表	
+試	繁	U+8A66	shii5	sh	ii	5	ʂʅ5	同音字表	
+试	簡	U+8BD5	shii5	sh	ii	5	ʂʅ5	同音字表	
 詿	繁	U+8A7F	ga5	g	a	5	ka5	同音字表	
 诖	簡	U+8BD6	ga5	g	a	5	ka5	同音字表	
-詩	繁	U+8A69	shi1	sh	i	1	ʂʅ1	同音字表	
-诗	簡	U+8BD7	shi1	sh	i	1	ʂʅ1	同音字表	
+詩	繁	U+8A69	shii1	sh	ii	1	ʂʅ1	同音字表	
+诗	簡	U+8BD7	shii1	sh	ii	1	ʂʅ1	同音字表	
 詰	繁	U+8A70	gid7	g	id	7	kit7	同音字表	
 诘	簡	U+8BD8	gid7	g	id	7	kit7	同音字表	
 詼	繁	U+8A7C	foi1	f	oi	1	fɔi1	同音字表	
@@ -6919,8 +6919,8 @@
 诡	簡	U+8BE1	gui3	g	ui	3	kui3	同音字表	
 詢	繁	U+8A62	sun2	s	un	2	sun2	同音字表	
 询	簡	U+8BE2	sun2	s	un	2	sun2	同音字表	
-詣	繁	U+8A63	rhi5	rh	i	5	ʐʅ5	同音字表	
-诣	簡	U+8BE3	rhi5	rh	i	5	ʐʅ5	同音字表	
+詣	繁	U+8A63	rhii5	rh	ii	5	ʐʅ5	同音字表	
+诣	簡	U+8BE3	rhii5	rh	ii	5	ʐʅ5	同音字表	
 諍	繁	U+8ACD	zien1	z	ien	1	tsien1	同音字表	
 诤	簡	U+8BE4	zien1	z	ien	1	tsien1	同音字表	
 該	繁	U+8A72	goi1	g	oi	1	kɔi1	同音字表	
@@ -6931,8 +6931,8 @@
 诧	簡	U+8BE7	ca5	c	a	5	tsʰa5	同音字表	
 諢	繁	U+8AE2	fun2	f	un	2	fun2	同音字表	
 诨	簡	U+8BE8	fun2	f	un	2	fun2	同音字表	
-詡	繁	U+8A61	shi3	sh	i	3	ʂʅ3	同音字表	
-诩	簡	U+8BE9	shi3	sh	i	3	ʂʅ3	同音字表	
+詡	繁	U+8A61	shii3	sh	ii	3	ʂʅ3	同音字表	
+诩	簡	U+8BE9	shii3	sh	ii	3	ʂʅ3	同音字表	
 誡	繁	U+8AA1	gai5	g	ai	5	kai5	同音字表	
 诫	簡	U+8BEB	gai5	g	ai	5	kai5	同音字表	
 誣	繁	U+8AA3	mu2	m	u	2	mu2	同音字表	
@@ -6975,8 +6975,8 @@
 课	簡	U+8BFE	ko5	k	o	5	kʰɔ5	同音字表	
 諉	繁	U+8AC9	vi1	v	i	1	vi1	同音字表	
 诿	簡	U+8BFF	vi1	v	i	1	vi1	同音字表	
-諛	繁	U+8ADB	rhi2	rh	i	2	ʐʅ2	同音字表	
-谀	簡	U+8C00	rhi2	rh	i	2	ʐʅ2	同音字表	
+諛	繁	U+8ADB	rhii2	rh	ii	2	ʐʅ2	同音字表	
+谀	簡	U+8C00	rhii2	rh	ii	2	ʐʅ2	同音字表	
 誰	繁	U+8AB0	shui2	sh	ui	2	ʂui2	同音字表	
 谁	簡	U+8C01	shui2	sh	ui	2	ʂui2	同音字表	
 諗	繁	U+8AD7	shung3	sh	ung	3	ʂuŋ3	同音字表	
@@ -7009,8 +7009,8 @@
 谓	簡	U+8C13	vi5	v	i	5	vi5	同音字表	
 諤	繁	U+8AE4	ngog8	ng	og	8	ŋɔk8	同音字表	
 谔	簡	U+8C14	ngog8	ng	og	8	ŋɔk8	同音字表	
-諭	繁	U+8AED	rhi5	rh	i	5	ʐʅ5	同音字表	
-谕	簡	U+8C15	rhi5	rh	i	5	ʐʅ5	同音字表	
+諭	繁	U+8AED	rhii5	rh	ii	5	ʐʅ5	同音字表	
+谕	簡	U+8C15	rhii5	rh	ii	5	ʐʅ5	同音字表	
 諼	繁	U+8AFC	sien1	s	ien	1	sien1	同音字表	
 谖	簡	U+8C16	sien1	s	ien	1	sien1	同音字表	
 諺	繁	U+8AFA	ngan5	ng	an	5	ŋan5	同音字表	
@@ -7047,18 +7047,18 @@
 豈	繁	U+8C48	tiu5	t	iu	5	tʰiu5	同音字表	
 岂	簡	U+5C82	ki3	k	i	3	kʰi3	同音字表	
 岂	簡	U+5C82	tiu5	t	iu	5	tʰiu5	同音字表	
-豉	通	U+8C49	shi5	sh	i	5	ʂʅ5	同音字表	
+豉	通	U+8C49	shii5	sh	ii	5	ʂʅ5	同音字表	
 豌	通	U+8C4C	von3	v	on	3	vɔn3	同音字表	
 豗	通	U+8C57	fi1	f	i	1	fi1	同音字表	
 豚	通	U+8C5A	tun2	t	un	2	tʰun2	同音字表	
 豢	通	U+8C62	fon5	f	on	5	fɔn5	同音字表	
-豨	通	U+8C68	shi1	sh	i	1	ʂʅ1	同音字表	
+豨	通	U+8C68	shii1	sh	ii	1	ʂʅ1	同音字表	
 豪	通	U+8C6A	hau2	h	au	2	hau2	同音字表	
-豫	通	U+8C6B	rhi5	rh	i	5	ʐʅ5	同音字表	
+豫	通	U+8C6B	rhii5	rh	ii	5	ʐʅ5	同音字表	
 豶	繁	U+8C76	fun2	f	un	2	fun2	同音字表	
 豮	簡	U+8C6E	fun2	f	un	2	fun2	同音字表	
 豱	通	U+8C71	vun5	v	un	5	vun5	同音字表	
-豸	通	U+8C78	zhi5	zh	i	5	tʂʅ5	同音字表	
+豸	通	U+8C78	zhii5	zh	ii	5	tʂʅ5	同音字表	
 豹	通	U+8C79	bau5	b	au	5	pau5	同音字表	
 豺	通	U+8C7A	cai2	c	ai	2	tsʰai2	同音字表	
 豺	通	U+8C7A	sai2	s	ai	2	sai2	同音字表	文讀；~削、~蟲
@@ -7066,7 +7066,7 @@
 貉	通	U+8C89	log8	l	og	8	lɔk8	同音字表	俗讀
 貉	通	U+8C89	mied8	m	ied	8	miet8	同音字表	
 貌	通	U+8C8C	mau5	m	au	5	mau5	同音字表	
-貐	通	U+8C90	rhi3	rh	i	3	ʐʅ3	同音字表	
+貐	通	U+8C90	rhii3	rh	ii	3	ʐʅ3	同音字表	
 貔	通	U+8C94	pi1	p	i	1	pʰi1	同音字表	
 貘	通	U+8C98	mog8	m	og	8	mɔk8	同音字表	
 賻	繁	U+8CFB	fu5	f	u	5	fu5	同音字表	
@@ -7109,8 +7109,8 @@
 购	簡	U+8D2D	giu5	g	iu	5	kiu5	同音字表	
 貯	繁	U+8CAF	shu2	sh	u	2	ʂu2	同音字表	
 贮	簡	U+8D2E	shu2	sh	u	2	ʂu2	同音字表	
-貫	繁	U+8CAB	shi5	sh	i	5	ʂʅ5	同音字表	
-贯	簡	U+8D2F	shi5	sh	i	5	ʂʅ5	同音字表	
+貫	繁	U+8CAB	shii5	sh	ii	5	ʂʅ5	同音字表	
+贯	簡	U+8D2F	shii5	sh	ii	5	ʂʅ5	同音字表	
 貳	繁	U+8CB3	ni5	n	i	5	ni5	同音字表	
 贰	簡	U+8D30	ni5	n	i	5	ni5	同音字表	
 賤	繁	U+8CE4	cien5	c	ien	5	tsʰien5	同音字表	
@@ -7135,8 +7135,8 @@
 费	簡	U+8D39	fi5	f	i	5	fi5	同音字表	
 賀	繁	U+8CC0	fo5	f	o	5	fɔ5	同音字表	
 贺	簡	U+8D3A	fo5	f	o	5	fɔ5	同音字表	
-貽	繁	U+8CBD	rhi2	rh	i	2	ʐʅ2	同音字表	
-贻	簡	U+8D3B	rhi2	rh	i	2	ʐʅ2	同音字表	
+貽	繁	U+8CBD	rhii2	rh	ii	2	ʐʅ2	同音字表	
+贻	簡	U+8D3B	rhii2	rh	ii	2	ʐʅ2	同音字表	
 賊	繁	U+8CCA	cied8	c	ied	8	tsʰiet8	同音字表	
 贼	簡	U+8D3C	cied8	c	ied	8	tsʰiet8	同音字表	
 賈	繁	U+8CC8	ga3	g	a	3	ka3	同音字表	姓
@@ -7215,7 +7215,7 @@
 趕	繁	U+8D95	gon3	g	on	3	kɔn3	同音字表	~早、~陣
 赶	簡	U+8D76	gon1	g	on	1	kɔn1	同音字表	
 赶	簡	U+8D76	gon3	g	on	3	kɔn3	同音字表	~早、~陣
-起	通	U+8D77	shi3	sh	i	3	ʂʅ3	同音字表	白讀
+起	通	U+8D77	shii3	sh	ii	3	ʂʅ3	同音字表	白讀
 趁	通	U+8D81	shin5	sh	in	5	ʂin5	同音字表	
 趂	通	U+8D82	ciag7	c	iag	7	tsʰiak7	同音字表	盡~
 趄	通	U+8D84	cia5	c	ia	5	tsʰia5	同音字表	傾斜
@@ -7240,7 +7240,7 @@
 躉	繁	U+8E89	dun3	d	un	3	tun3	同音字表	
 趸	簡	U+8DB8	dun3	d	un	3	tun3	同音字表	
 趺	通	U+8DBA	fu1	f	u	1	fu1	同音字表	
-趾	通	U+8DBE	zhi3	zh	i	3	tʂʅ3	同音字表	
+趾	通	U+8DBE	zhii3	zh	ii	3	tʂʅ3	同音字表	
 趿	通	U+8DBF	tad8	t	ad	8	tʰat8	單字詞條	
 跂	通	U+8DC2	bai1	b	ai	1	pai1	同音字表	
 跂	通	U+8DC2	ki2	k	i	2	kʰi2	同音字表	
@@ -7300,10 +7300,10 @@
 踘	通	U+8E18	nag7	n	ag	7	nak7	單字詞條	
 踝	通	U+8E1D	ko5	k	o	5	kʰɔ5	同音字表	
 踞	通	U+8E1E	gi1	g	i	1	ki1	同音字表	
-踟	通	U+8E1F	zhi1	zh	i	1	tʂʅ1	同音字表	
+踟	通	U+8E1F	zhii1	zh	ii	1	tʂʅ1	同音字表	
 踢	通	U+8E22	tied7	t	ied	7	tʰiet7	同音字表	
 踣	通	U+8E23	pied8	p	ied	8	pʰiet8	同音字表	
-踦	通	U+8E26	rhi3	rh	i	3	ʐʅ3	同音字表	
+踦	通	U+8E26	rhii3	rh	ii	3	ʐʅ3	同音字表	
 踧	通	U+8E27	cug7	c	ug	7	tsʰuk7	同音字表	
 踩	通	U+8E29	cai3	c	ai	3	tsʰai3	同音字表	
 蹤	繁	U+8E64	ziung1	z	iung	1	tsiuŋ1	同音字表	矛影矛~
@@ -7411,8 +7411,8 @@
 載	繁	U+8F09	zoi5	z	oi	5	tsɔi5	同音字表	~飯
 载	簡	U+8F7D	zai3	z	ai	3	tsai3	同音字表	年~
 载	簡	U+8F7D	zoi5	z	oi	5	tsɔi5	同音字表	~飯
-輊	繁	U+8F0A	zhi5	zh	i	5	tʂʅ5	同音字表	
-轾	簡	U+8F7E	zhi5	zh	i	5	tʂʅ5	同音字表	
+輊	繁	U+8F0A	zhii5	zh	ii	5	tʂʅ5	同音字表	
+轾	簡	U+8F7E	zhii5	zh	ii	5	tʂʅ5	同音字表	
 轎	繁	U+8F4E	kiau5	k	iau	5	kʰiau5	同音字表	
 轿	簡	U+8F7F	kiau5	k	iau	5	kʰiau5	同音字表	
 輈	繁	U+8F08	zhu1	zh	u	1	tʂu1	同音字表	
@@ -7470,7 +7470,7 @@
 达	簡	U+8FBE	tad8	t	ad	8	tʰat8	同音字表	
 遷	繁	U+9077	cien1	c	ien	1	tsʰien1	同音字表	
 迁	簡	U+8FC1	cien1	c	ien	1	tsʰien1	同音字表	
-迂	通	U+8FC2	rhi1	rh	i	1	ʐʅ1	同音字表	
+迂	通	U+8FC2	rhii1	rh	ii	1	ʐʅ1	同音字表	
 迄	通	U+8FC4	nied7	n	ied	7	niet7	同音字表	
 過	繁	U+904E	go5	g	o	5	kɔ5	同音字表	
 过	簡	U+8FC7	go5	g	o	5	kɔ5	同音字表	
@@ -7502,7 +7502,7 @@
 連	繁	U+9023	lien2	l	ien	2	lien2	同音字表	
 连	簡	U+8FDE	lien2	l	ien	2	lien2	同音字表	
 迢	通	U+8FE2	tiau2	t	iau	2	tʰiau2	同音字表	
-迤	通	U+8FE4	rhi2	rh	i	2	ʐʅ2	同音字表	
+迤	通	U+8FE4	rhii2	rh	ii	2	ʐʅ2	同音字表	
 迦	通	U+8FE6	ga1	g	a	1	ka1	同音字表	
 邇	繁	U+9087	ni1	n	i	1	ni1	同音字表	
 迩	簡	U+8FE9	ni1	n	i	1	ni1	同音字表	
@@ -7517,7 +7517,7 @@
 跡	繁	U+8DE1	ziag7	z	iag	7	tsiak7	同音字表	白讀；尿~、影~
 迹	簡	U+8FF9	zid7	z	id	7	tsit7	同音字表	文讀
 迹	簡	U+8FF9	ziag7	z	iag	7	tsiak7	同音字表	白讀；尿~、影~
-迻	通	U+8FFB	rhi2	rh	i	2	ʐʅ2	同音字表	
+迻	通	U+8FFB	rhii2	rh	ii	2	ʐʅ2	同音字表	
 追	通	U+8FFD	zhui1	zh	ui	1	tʂui1	同音字表	
 退	通	U+9000	tui5	t	ui	5	tʰui5	同音字表	
 送	通	U+9001	cung5	c	ung	5	tsʰuŋ5	同音字表	
@@ -7542,7 +7542,7 @@
 逖	通	U+9016	tid7	t	id	7	tʰit7	同音字表	
 逗	通	U+9017	tiu5	t	iu	5	tʰiu5	同音字表	
 通	通	U+901A	tung1	t	ung	1	tʰuŋ1	同音字表	
-逝	通	U+901D	shi5	sh	i	5	ʂʅ5	同音字表	
+逝	通	U+901D	shii5	sh	ii	5	ʂʅ5	同音字表	
 逞	通	U+901E	chin3	ch	in	3	tʂʰin3	同音字表	
 速	通	U+901F	sug7	s	ug	7	suk7	同音字表	
 造	通	U+9020	cau5	c	au	5	tsʰau5	同音字表	
@@ -7558,7 +7558,7 @@
 逸	通	U+9038	rhid8	rh	id	8	ʐit8	同音字表	
 邏	繁	U+908F	lo2	l	o	2	lɔ2	同音字表	
 逻	簡	U+903B	lo2	l	o	2	lɔ2	同音字表	
-逾	通	U+903E	rhi5	rh	i	5	ʐʅ5	同音字表	
+逾	通	U+903E	rhii5	rh	ii	5	ʐʅ5	同音字表	
 遁	通	U+9041	tun3	t	un	3	tʰun3	同音字表	
 遂	通	U+9042	sui5	s	ui	5	sui5	同音字表	
 遇	通	U+9047	ni5	n	i	5	ni5	同音字表	
@@ -7617,7 +7617,7 @@
 邾	通	U+90BE	zhu1	zh	u	1	tʂu1	同音字表	
 郁	通	U+90C1	rhud7	rh	ud	7	ʐut7	同音字表	
 郁	通	U+90C1	rhug7	rh	ug	7	ʐuk7	同音字表	有文采
-郅	通	U+90C5	zhi5	zh	i	5	tʂʅ5	同音字表	
+郅	通	U+90C5	zhii5	zh	ii	5	tʂʅ5	同音字表	
 郇	通	U+90C7	sun2	s	un	2	sun2	同音字表	
 郈	通	U+90C8	hiu5	h	iu	5	hiu5	同音字表	
 郊	通	U+90CA	gau1	g	au	1	kau1	同音字表	
@@ -7628,7 +7628,7 @@
 郑	簡	U+90D1	chang5	ch	ang	5	tʂʰaŋ5	同音字表	
 鄆	繁	U+9106	rhun5	rh	un	5	ʐun5	同音字表	
 郓	簡	U+90D3	rhun5	rh	un	5	ʐun5	同音字表	
-郗	通	U+90D7	shi1	sh	i	1	ʂʅ1	同音字表	
+郗	通	U+90D7	shii1	sh	ii	1	ʂʅ1	同音字表	
 郛	通	U+90DB	fu1	f	u	1	fu1	同音字表	
 郜	通	U+90DC	gau5	g	au	5	kau5	同音字表	
 郢	通	U+90E2	rhin3	rh	in	3	ʐin3	同音字表	
@@ -7679,7 +7679,7 @@
 酥	通	U+9165	sii1	s	ii	1	sɿ1	同音字表	
 酪	通	U+916A	log8	l	og	8	lɔk8	同音字表	
 酬	通	U+916C	chu2	ch	u	2	tʂʰu2	同音字表	
-酯	通	U+916F	zhi3	zh	i	3	tʂʅ3	同音字表	
+酯	通	U+916F	zhii3	zh	ii	3	tʂʅ3	同音字表	
 酰	通	U+9170	sien1	s	ien	1	sien1	同音字表	
 醬	繁	U+91AC	giong5	g	iong	5	kiɔŋ5	同音字表	
 醬	繁	U+91AC	ziong5	z	iong	5	tsiɔŋ5	同音字表	
@@ -7715,7 +7715,7 @@
 醨	通	U+91A8	li2	l	i	2	li2	同音字表	
 醪	通	U+91AA	lau2	l	au	2	lau2	同音字表	
 醮	通	U+91AE	ziau5	z	iau	5	tsiau5	同音字表	
-醯	通	U+91AF	shi1	sh	i	1	ʂʅ1	同音字表	
+醯	通	U+91AF	shii1	sh	ii	1	ʂʅ1	同音字表	
 醴	通	U+91B4	li1	l	i	1	li1	同音字表	
 醺	通	U+91BA	shun1	sh	un	1	ʂun1	同音字表	
 醾	通	U+91BE	mi2	m	i	2	mi2	同音字表	
@@ -7868,8 +7868,8 @@
 铅	簡	U+94C5	rhen2	rh	en	2	ʐen2	同音字表	
 鉚	繁	U+925A	mau1	m	au	1	mau1	同音字表	
 铆	簡	U+94C6	mau1	m	au	1	mau1	同音字表	
-鈰	繁	U+9230	shi5	sh	i	5	ʂʅ5	同音字表	
-铈	簡	U+94C8	shi5	sh	i	5	ʂʅ5	同音字表	
+鈰	繁	U+9230	shii5	sh	ii	5	ʂʅ5	同音字表	
+铈	簡	U+94C8	shii5	sh	ii	5	ʂʅ5	同音字表	
 鉉	繁	U+9249	shen2	sh	en	2	ʂen2	同音字表	
 铉	簡	U+94C9	shen2	sh	en	2	ʂen2	同音字表	
 鉈	繁	U+9248	ta1	t	a	1	tʰa1	同音字表	金屬元素
@@ -7879,9 +7879,9 @@
 鈮	繁	U+922E	ni2	n	i	2	ni2	同音字表	
 铌	簡	U+94CC	ni2	n	i	2	ni2	同音字表	
 鐸	繁	U+9438	tog8	t	og	8	tʰɔk8	同音字表	~來~去、~菜
-鐸	繁	U+9438	zhi5	zh	i	5	tʂʅ5	同音字表	
+鐸	繁	U+9438	zhii5	zh	ii	5	tʂʅ5	同音字表	
 铎	簡	U+94CE	tog8	t	og	8	tʰɔk8	同音字表	~來~去、~菜
-铎	簡	U+94CE	zhi5	zh	i	5	tʂʅ5	同音字表	
+铎	簡	U+94CE	zhii5	zh	ii	5	tʂʅ5	同音字表	
 鉶	繁	U+9276	shin2	sh	in	2	ʂin2	同音字表	
 铏	簡	U+94CF	shin2	sh	in	2	ʂin2	同音字表	
 鉺	繁	U+927A	ni3	n	i	3	ni3	同音字表	
@@ -7928,8 +7928,8 @@
 铮	簡	U+94EE	zien1	z	ien	1	tsien1	同音字表	
 鉸	繁	U+9278	gau3	g	au	3	kau3	同音字表	
 铰	簡	U+94F0	gau3	g	au	3	kau3	同音字表	
-銥	繁	U+92A5	rhi1	rh	i	1	ʐʅ1	同音字表	
-铱	簡	U+94F1	rhi1	rh	i	1	ʐʅ1	同音字表	
+銥	繁	U+92A5	rhii1	rh	ii	1	ʐʅ1	同音字表	
+铱	簡	U+94F1	rhii1	rh	ii	1	ʐʅ1	同音字表	
 鏟	繁	U+93DF	can3	c	an	3	tsʰan3	同音字表	
 铲	簡	U+94F2	can3	c	an	3	tsʰan3	同音字表	
 銃	繁	U+9283	chung5	ch	ung	5	tʂʰuŋ5	同音字表	打飯~
@@ -7942,8 +7942,8 @@
 铵	簡	U+94F5	on1		on	1	ɔn1	同音字表	
 銀	繁	U+9280	nun2	n	un	2	nun2	同音字表	
 银	簡	U+94F6	nun2	n	un	2	nun2	同音字表	
-銣	繁	U+92A3	rhi2	rh	i	2	ʐʅ2	同音字表	
-铷	簡	U+94F7	rhi2	rh	i	2	ʐʅ2	同音字表	
+銣	繁	U+92A3	rhii2	rh	ii	2	ʐʅ2	同音字表	
+铷	簡	U+94F7	rhii2	rh	ii	2	ʐʅ2	同音字表	
 鑄	繁	U+9444	zhu5	zh	u	5	tʂu5	同音字表	
 铸	簡	U+94F8	zhu5	zh	u	5	tʂu5	同音字表	
 鐒	繁	U+9412	lau2	l	au	2	lau2	同音字表	
@@ -8291,7 +8291,7 @@
 陛	通	U+965B	bi5	b	i	5	pi5	同音字表	
 陝	繁	U+965D	shang3	sh	ang	3	ʂaŋ3	同音字表	
 陕	簡	U+9655	shang3	sh	ang	3	ʂaŋ3	同音字表	
-陟	通	U+965F	zhi5	zh	i	5	tʂʅ5	同音字表	
+陟	通	U+965F	zhii5	zh	ii	5	tʂʅ5	同音字表	
 陡	通	U+9661	diu3	d	iu	3	tiu3	同音字表	
 院	通	U+9662	rhen5	rh	en	5	ʐen5	同音字表	
 除	通	U+9664	chu2	ch	u	2	tʂʰu2	同音字表	
@@ -8342,7 +8342,7 @@
 雕	通	U+96D5	diau1	d	iau	1	tiau1	同音字表	
 讎	繁	U+8B8E	shu2	sh	u	2	ʂu2	同音字表	
 雠	簡	U+96E0	shu2	sh	u	2	ʂu2	同音字表	
-雨	通	U+96E8	rhi3	rh	i	3	ʐʅ3	同音字表	
+雨	通	U+96E8	rhii3	rh	ii	3	ʐʅ3	同音字表	
 雪	通	U+96EA	sied7	s	ied	7	siet7	同音字表	
 雯	通	U+96EF	vun2	v	un	2	vun2	同音字表	
 雰	通	U+96F0	fun1	f	un	1	fun1	同音字表	
@@ -8368,7 +8368,7 @@
 霎	通	U+970E	ciag7	c	iag	7	tsʰiak7	同音字表	
 霏	通	U+970F	fi1	f	i	1	fi1	同音字表	
 霓	通	U+9713	ni2	n	i	2	ni2	同音字表	
-霓	通	U+9713	rhi2	rh	i	2	ʐʅ2	同音字表	又讀
+霓	通	U+9713	rhii2	rh	ii	2	ʐʅ2	同音字表	又讀
 霖	通	U+9716	liung2	l	iung	2	liuŋ2	同音字表	
 霜	通	U+971C	song1	s	ong	1	sɔŋ1	同音字表	
 霞	通	U+971E	ha2	h	a	2	ha2	同音字表	
@@ -8389,7 +8389,7 @@
 非	通	U+975E	fi1	f	i	1	fi1	同音字表	
 靠	通	U+9760	kau5	k	au	5	kʰau5	同音字表	
 靡	通	U+9761	mi2	m	i	2	mi2	同音字表	
-靡	通	U+9761	rhi2	rh	i	2	ʐʅ2	同音字表	
+靡	通	U+9761	rhii2	rh	ii	2	ʐʅ2	同音字表	
 面	通	U+9762	mien5	m	ien	5	mien5	同音字表	
 靪	通	U+976A	dien1	d	ien	1	tien1	同音字表	
 靰	通	U+9770	ngud7	ng	ud	7	ŋut7	同音字表	
@@ -8431,8 +8431,8 @@
 頠	繁	U+9820	ngui3	ng	ui	3	ŋui3	同音字表	
 𬱟	簡	U+2CC5F	ngui3	ng	ui	3	ŋui3	同音字表	
 顫	繁	U+986B	zhen7	zh	en	7	tʂen7	同音字表	
-顬	繁	U+986C	rhi2	rh	i	2	ʐʅ2	同音字表	
-颥	簡	U+98A5	rhi2	rh	i	2	ʐʅ2	同音字表	
+顬	繁	U+986C	rhii2	rh	ii	2	ʐʅ2	同音字表	
+颥	簡	U+98A5	rhii2	rh	ii	2	ʐʅ2	同音字表	
 頂	繁	U+9802	dang3	d	ang	3	taŋ3	同音字表	白讀；~高、光~
 頂	繁	U+9802	din3	d	in	3	tin3	同音字表	文讀；~手、~指
 顶	簡	U+9876	dang3	d	ang	3	taŋ3	同音字表	白讀；~高、光~
@@ -8460,9 +8460,9 @@
 頒	繁	U+9812	ban1	b	an	1	pan1	同音字表	
 颁	簡	U+9881	ban1	b	an	1	pan1	同音字表	
 預	繁	U+9810	hon1	h	on	1	hɔn1	同音字表	
-預	繁	U+9810	rhi5	rh	i	5	ʐʅ5	同音字表	
+預	繁	U+9810	rhii5	rh	ii	5	ʐʅ5	同音字表	
 预	簡	U+9884	hon1	h	on	1	hɔn1	同音字表	
-预	簡	U+9884	rhi5	rh	i	5	ʐʅ5	同音字表	
+预	簡	U+9884	rhii5	rh	ii	5	ʐʅ5	同音字表	
 顱	繁	U+9871	lu2	l	u	2	lu2	同音字表	
 颅	簡	U+9885	lu2	l	u	2	lu2	同音字表	
 領	繁	U+9818	liang1	l	iang	1	liaŋ1	同音字表	衫~
@@ -8477,8 +8477,8 @@
 颌	簡	U+988C	ngan3	ng	an	3	ŋan3	單字詞條	
 頦	繁	U+9826	hoi5	h	oi	5	hɔi5	同音字表	
 颏	簡	U+988F	hoi5	h	oi	5	hɔi5	同音字表	
-頤	繁	U+9824	rhi2	rh	i	2	ʐʅ2	同音字表	
-颐	簡	U+9890	rhi2	rh	i	2	ʐʅ2	同音字表	
+頤	繁	U+9824	rhii2	rh	ii	2	ʐʅ2	同音字表	
+颐	簡	U+9890	rhii2	rh	ii	2	ʐʅ2	同音字表	
 頻	繁	U+983B	pun2	p	un	2	pʰun2	同音字表	
 频	簡	U+9891	pun2	p	un	2	pʰun2	同音字表	
 頹	繁	U+9839	tui2	t	ui	2	tʰui2	同音字表	
@@ -8558,9 +8558,9 @@
 飪	繁	U+98EA	tog7	t	og	7	tʰɔk7	同音字表	
 饪	簡	U+996A	tog7	t	og	7	tʰɔk7	同音字表	
 飫	繁	U+98EB	ad7		ad	7	at7	同音字表	生氣
-飫	繁	U+98EB	rhi5	rh	i	5	ʐʅ5	同音字表	
+飫	繁	U+98EB	rhii5	rh	ii	5	ʐʅ5	同音字表	
 饫	簡	U+996B	ad7		ad	7	at7	同音字表	生氣
-饫	簡	U+996B	rhi5	rh	i	5	ʐʅ5	同音字表	
+饫	簡	U+996B	rhii5	rh	ii	5	ʐʅ5	同音字表	
 飭	繁	U+98ED	chid7	ch	id	7	tʂʰit7	同音字表	
 饬	簡	U+996C	chid7	ch	id	7	tʂʰit7	同音字表	
 飯	繁	U+98EF	fan5	f	an	5	fan5	同音字表	
@@ -8575,9 +8575,9 @@
 饱	簡	U+9971	bau3	b	au	3	pau3	同音字表	~~裏、~呀死
 飼	繁	U+98FC	sii5	s	ii	5	sɿ5	同音字表	
 饲	簡	U+9972	sii5	s	ii	5	sɿ5	同音字表	
-飴	繁	U+98F4	rhi2	rh	i	2	ʐʅ2	同音字表	
+飴	繁	U+98F4	rhii2	rh	ii	2	ʐʅ2	同音字表	
 飴	繁	U+98F4	tai5	t	ai	5	tʰai5	同音字表	
-饴	簡	U+9974	rhi2	rh	i	2	ʐʅ2	同音字表	
+饴	簡	U+9974	rhii2	rh	ii	2	ʐʅ2	同音字表	
 饴	簡	U+9974	tai5	t	ai	5	tʰai5	同音字表	
 餌	繁	U+990C	ni3	n	i	3	ni3	同音字表	
 饵	簡	U+9975	ni3	n	i	3	ni3	同音字表	
@@ -8638,8 +8638,8 @@
 驮	簡	U+9A6E	to2	t	o	2	tʰɔ2	同音字表	
 馴	繁	U+99B4	shun2	sh	un	2	ʂun2	同音字表	
 驯	簡	U+9A6F	shun2	sh	un	2	ʂun2	同音字表	
-馳	繁	U+99B3	chi2	ch	i	2	tʂʰʅ2	同音字表	
-驰	簡	U+9A70	chi2	ch	i	2	tʂʰʅ2	同音字表	
+馳	繁	U+99B3	chii2	ch	ii	2	tʂʰʅ2	同音字表	
+驰	簡	U+9A70	chii2	ch	ii	2	tʂʰʅ2	同音字表	
 驅	繁	U+9A45	ki1	k	i	1	kʰi1	同音字表	
 驱	簡	U+9A71	ki1	k	i	1	kʰi1	同音字表	
 駁	繁	U+99C1	bog7	b	og	7	pɔk7	同音字表	
@@ -8707,8 +8707,8 @@
 騙	繁	U+9A19	shen5	sh	en	5	ʂen5	同音字表	
 骗	簡	U+9A97	pien5	p	ien	5	pʰien5	同音字表	~詫
 骗	簡	U+9A97	shen5	sh	en	5	ʂen5	同音字表	
-騭	繁	U+9A2D	zhi5	zh	i	5	tʂʅ5	同音字表	
-骘	簡	U+9A98	zhi5	zh	i	5	tʂʅ5	同音字表	
+騭	繁	U+9A2D	zhii5	zh	ii	5	tʂʅ5	同音字表	
+骘	簡	U+9A98	zhii5	zh	ii	5	tʂʅ5	同音字表	
 騤	繁	U+9A24	kui2	k	ui	2	kʰui2	同音字表	
 骙	簡	U+9A99	kui2	k	ui	2	kʰui2	同音字表	
 騷	繁	U+9A37	sau1	s	au	1	sau1	同音字表	脅~
@@ -8739,7 +8739,7 @@
 骼	通	U+9ABC	ha1	h	a	1	ha1	同音字表	
 髀	通	U+9AC0	bi3	b	i	3	pi3	同音字表	
 髁	通	U+9AC1	ko5	k	o	5	kʰɔ5	同音字表	
-髃	通	U+9AC3	rhi2	rh	i	2	ʐʅ2	同音字表	
+髃	通	U+9AC3	rhii2	rh	ii	2	ʐʅ2	同音字表	
 髏	繁	U+9ACF	liu3	l	iu	3	liu3	同音字表	
 髅	簡	U+9AC5	liu3	l	iu	3	liu3	同音字表	
 髎	通	U+9ACE	liau5	l	iau	5	liau5	同音字表	
@@ -8793,9 +8793,9 @@
 鱣	繁	U+9C63	zhen7	zh	en	7	tʂen7	同音字表	
 鳣	簡	U+9CE3	zhen7	zh	en	7	tʂen7	同音字表	
 魚	繁	U+9B5A	ng2		ng	2	ŋ̍2	同音字表	白讀；~乾、~己
-魚	繁	U+9B5A	rhi2	rh	i	2	ʐʅ2	同音字表	文讀
+魚	繁	U+9B5A	rhii2	rh	ii	2	ʐʅ2	同音字表	文讀
 鱼	簡	U+9C7C	ng2		ng	2	ŋ̍2	同音字表	白讀；~乾、~己
-鱼	簡	U+9C7C	rhi2	rh	i	2	ʐʅ2	同音字表	文讀
+鱼	簡	U+9C7C	rhii2	rh	ii	2	ʐʅ2	同音字表	文讀
 魨	繁	U+9B68	tun2	t	un	2	tʰun2	同音字表	
 鲀	簡	U+9C80	tun2	t	un	2	tʰun2	同音字表	
 魯	繁	U+9B6F	lu1	l	u	1	lu1	同音字表	
@@ -8944,10 +8944,10 @@
 鸵	簡	U+9E35	to2	t	o	2	tʰɔ2	同音字表	
 鷥	繁	U+9DE5	sii1	s	ii	1	sɿ1	同音字表	
 鸶	簡	U+9E36	sii1	s	ii	1	sɿ1	同音字表	
-鷙	繁	U+9DD9	zhi5	zh	i	5	tʂʅ5	同音字表	
-鸷	簡	U+9E37	zhi5	zh	i	5	tʂʅ5	同音字表	
-鴯	繁	U+9D2F	rhi2	rh	i	2	ʐʅ2	同音字表	
-鸸	簡	U+9E38	rhi2	rh	i	2	ʐʅ2	同音字表	
+鷙	繁	U+9DD9	zhii5	zh	ii	5	tʂʅ5	同音字表	
+鸷	簡	U+9E37	zhii5	zh	ii	5	tʂʅ5	同音字表	
+鴯	繁	U+9D2F	rhii2	rh	ii	2	ʐʅ2	同音字表	
+鸸	簡	U+9E38	rhii2	rh	ii	2	ʐʅ2	同音字表	
 鵃	繁	U+9D43	zhu1	zh	u	1	tʂu1	同音字表	
 鸼	簡	U+9E3C	zhu1	zh	u	1	tʂu1	同音字表	
 鴿	繁	U+9D3F	gag7	g	ag	7	kak7	同音字表	
@@ -9057,7 +9057,7 @@
 黩	簡	U+9EE9	tug8	t	ug	8	tʰuk8	同音字表	
 黯	通	U+9EEF	ang5		ang	5	aŋ5	同音字表	
 黵	通	U+9EF5	zhang1	zh	ang	1	tʂaŋ1	同音字表	
-黹	通	U+9EF9	zhi3	zh	i	3	tʂʅ3	同音字表	
+黹	通	U+9EF9	zhii3	zh	ii	3	tʂʅ3	同音字表	
 黻	通	U+9EFB	fud7	f	ud	7	fut7	同音字表	
 黻	通	U+9EFB	fud8	f	ud	8	fut8	同音字表	
 黼	通	U+9EFC	fu3	f	u	3	fu3	同音字表	
@@ -9083,8 +9083,8 @@
 齐	簡	U+9F50	cie2	c	ie	2	tsʰie2	同音字表	文讀
 齕	繁	U+9F55	nied7	n	ied	7	niet7	同音字表	
 龁	簡	U+9F81	nied7	n	ied	7	niet7	同音字表	
-齒	繁	U+9F52	chi3	ch	i	3	tʂʰʅ3	同音字表	
-齿	簡	U+9F7F	chi3	ch	i	3	tʂʰʅ3	同音字表	
+齒	繁	U+9F52	chii3	ch	ii	3	tʂʰʅ3	同音字表	
+齿	簡	U+9F7F	chii3	ch	ii	3	tʂʰʅ3	同音字表	
 齟	繁	U+9F5F	zii1	z	ii	1	tsɿ1	同音字表	
 龃	簡	U+9F83	zii1	z	ii	1	tsɿ1	同音字表	
 齜	繁	U+9F5C	zii1	z	ii	1	tsɿ1	同音字表	

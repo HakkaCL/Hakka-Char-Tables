@@ -1,5 +1,5 @@
 #字	字形	UCODE	客拼	聲母	韻母	聲調	音標	來源	註釋
-㓾	通	U+34FE	chi2	ch	i	2	tʃʰʅ2	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#035；~豬＝殺豬
+㓾	通	U+34FE	chii2	ch	ii	2	tʃʰʅ2	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#035；~豬＝殺豬
 㖹	通	U+35B9	pun2	p	un	2	pʰun2	詞典	附篇本字：吹氣（pun②）
 㜷	繁	U+3737	mei1	m	ei	1	mei1	詞典	附篇本字：母親（mei①）
 㫰	通	U+3AF0	lung5	l	ung	5	loŋ5	詞典	附篇本字：曬（long④）
@@ -19,12 +19,12 @@
 下	通	U+4E0B	ha1	h	a	1	ha1	詞典、母語者表	~上、~凹
 下	通	U+4E0B	ha5	h	a	5	ha5	詞典、母語者表	~一、~作
 不	通	U+4E0D	bud7	b	ud	7	put7	詞典、母語者表	原書注「同音借用，非本字」，為動詞前綴，表「發、長、起」；~疤（長瘡疤）、~夢（做夢）、~火（點燈）、~膿（化膿）、~風（起風）
-与	簡	U+4E0E	rhi2	rh	i	2	ʒʅ2	母語者表	
+与	簡	U+4E0E	rhii2	rh	ii	2	ʒʅ2	母語者表	
 丑	通	U+4E11	chiu3	ch	iu	3	tʃʰiu3	母語者表	
-专	簡	U+4E13	zhon1	zh	on	1	tʃon1	母語者表	
+专	簡	U+4E13	zhon1	zh	on	1	tʃɔn1	母語者表	
 且	通	U+4E14	cia3	c	ia	3	tsʰia3	母語者表	原表作陰平 cia1，按上聲改正
 世	通	U+4E16	shei5	sh	ei	5	ʃei5	詞典	~出
-世	通	U+4E16	shi5	sh	i	5	ʃʅ5	詞典、母語者表	~風
+世	通	U+4E16	shii5	sh	ii	5	ʃʅ5	詞典、母語者表	~風
 丘	通	U+4E18	kiu1	k	iu	1	kʰiu1	母語者表	
 丙	通	U+4E19	biang3	b	iang	3	piaŋ3	詞典、母語者表	
 业	簡	U+4E1A	ngiab8	ng	iab	8	ŋiap8	母語者表	
@@ -46,7 +46,7 @@
 中	通	U+4E2D	zhung1	zh	ung	1	tʃoŋ1	詞典、母語者表	~人、~常
 中	通	U+4E2D	zhung5	zh	ung	5	tʃoŋ5	詞典、母語者表	~選
 丰	簡	U+4E30	fung1	f	ung	1	foŋ1	母語者表	
-串	通	U+4E32	chon5	ch	on	5	tʃʰon5	詞典、母語者表	
+串	通	U+4E32	chon5	ch	on	5	tʃʰɔn5	詞典、母語者表	
 临	簡	U+4E34	lim2	l	im	2	lim2	母語者表	
 丸	通	U+4E38	vien2	v	ien	2	vien2	詞典	
 丸	通	U+4E38	rheen2	rh	een	2	ʒæn2	母語者表	
@@ -75,22 +75,22 @@
 乡	簡	U+4E61	xiong1	x	iong	1	çiɔŋ1	母語者表	
 书	簡	U+4E66	shu1	sh	u	1	ʃu1	詞典、母語者表	
 买	簡	U+4E70	mai1	m	ai	1	mai1	詞典、母語者表	
-乱	簡	U+4E71	lon5	l	on	5	lon5	詞典、母語者表	
+乱	簡	U+4E71	lon5	l	on	5	lɔn5	詞典、母語者表	
 乳	通	U+4E73	nen5	n	en	5	nen5	母語者表	
-乾	繁	U+4E7E	gon1	g	on	1	kon1	詞典、母語者表	
-亂	繁	U+4E82	lon5	l	on	5	lon5	詞典、母語者表	
+乾	繁	U+4E7E	gon1	g	on	1	kɔn1	詞典、母語者表	
+亂	繁	U+4E82	lon5	l	on	5	lɔn5	詞典、母語者表	
 了	通	U+4E86	lei1	l	ei	1	lei1	母語者表	
-予	通	U+4E88	rhi2	rh	i	2	ʒʅ2	母語者表	
+予	通	U+4E88	rhii2	rh	ii	2	ʒʅ2	母語者表	
 争	簡	U+4E89	zang1	z	ang	1	tsaŋ1	詞典、母語者表	
 争	簡	U+4E89	zen1	z	en	1	tsen1	母語者表	
 事	通	U+4E8B	sii5	s	ii	5	sɿ5	詞典、母語者表	
 事	通	U+4E8B	shei5	sh	ei	5	ʃei5	母語者表	
 二	通	U+4E8C	ngi5	ng	i	5	ŋi5	母語者表	
-于	簡	U+4E8E	rhi2	rh	i	2	ʒʅ2	母語者表	
+于	簡	U+4E8E	rhii2	rh	ii	2	ʒʅ2	母語者表	
 亏	簡	U+4E8F	kui1	k	ui	1	kʰui1	詞典、母語者表	
 云	通	U+4E91	rhun2	rh	un	2	ʒun2	母語者表	
 互	通	U+4E92	fu5	f	u	5	fu5	母語者表	
-五	通	U+4E94	ng3		ng	3	ŋ̩3	詞典、母語者表	
+五	通	U+4E94	ng3		ng	3	ŋ̍3	詞典、母語者表	
 井	通	U+4E95	ziang3	z	iang	3	tsiaŋ3	詞典、母語者表	
 亚	簡	U+4E9A	a3		a	3	a3	母語者表	
 些	通	U+4E9B	sia1	s	ia	1	sia1	詞典、母語者表	
@@ -98,7 +98,7 @@
 亡	通	U+4EA1	mong2	m	ong	2	mɔŋ2	詞典、母語者表	
 亢	通	U+4EA2	kong3	k	ong	3	kʰɔŋ3	母語者表	
 交	通	U+4EA4	gau1	g	au	1	kau1	詞典、母語者表	
-亥	通	U+4EA5	hoi5	h	oi	5	hoi5	母語者表	
+亥	通	U+4EA5	hoi5	h	oi	5	hɔi5	母語者表	
 亦	通	U+4EA6	rhid8	rh	id	8	ʒit8	母語者表	
 产	簡	U+4EA7	san3	s	an	3	san3	詞典、母語者表	
 亨	通	U+4EA8	hen1	h	en	1	hen1	母語者表	
@@ -112,7 +112,7 @@
 亲	簡	U+4EB2	cin5	c	in	5	tsʰin5	母語者表	
 人	通	U+4EBA	ngin2	ng	in	2	ŋin2	詞典、母語者表	~丁、~中
 人	通	U+4EBA	ngin3	ng	in	3	ŋin3	詞典	~工
-亿	簡	U+4EBF	rhi5	rh	i	5	ʒʅ5	母語者表	
+亿	簡	U+4EBF	rhii5	rh	ii	5	ʒʅ5	母語者表	
 仁	通	U+4EC1	rhin2	rh	in	2	ʒin2	詞典、母語者表	
 仃	通	U+4EC3	dang2	d	ang	2	taŋ2	母語者表	
 仅	簡	U+4EC5	giun3	g	iun	3	kiun3	詞典、母語者表	
@@ -136,9 +136,9 @@
 仞	通	U+4EDE	rhun5	rh	un	5	ʒun5	母語者表	
 仟	通	U+4EDF	cien1	c	ien	1	tsʰien1	母語者表	
 代	通	U+4EE3	dai5	d	ai	5	tai5	詞典、母語者表	~交
-代	通	U+4EE3	toi5	t	oi	5	tʰoi5	詞典	~傳、~絕
+代	通	U+4EE3	toi5	t	oi	5	tʰɔi5	詞典	~傳、~絕
 令	通	U+4EE4	liang5	l	iang	5	liaŋ5	母語者表	
-以	通	U+4EE5	rhi2	rh	i	2	ʒʅ2	母語者表	
+以	通	U+4EE5	rhii2	rh	ii	2	ʒʅ2	母語者表	
 仪	簡	U+4EEA	ngi2	ng	i	2	ŋi2	母語者表	
 仰	通	U+4EF0	ngiong3	ng	iong	3	ŋiɔŋ3	母語者表	
 仲	通	U+4EF2	chung5	ch	ung	5	tʃʰoŋ5	母語者表	
@@ -148,8 +148,8 @@
 份	通	U+4EFD	fun5	f	un	5	fun5	詞典、母語者表	
 仿	通	U+4EFF	fong3	f	ong	3	fɔŋ3	母語者表	
 企	通	U+4F01	ki1	k	i	1	kʰi1	母語者表	
-伊	通	U+4F0A	rhi2	rh	i	2	ʒʅ2	母語者表	
-伍	通	U+4F0D	ng3		ng	3	ŋ̩3	母語者表	
+伊	通	U+4F0A	rhii2	rh	ii	2	ʒʅ2	母語者表	
+伍	通	U+4F0D	ng3		ng	3	ŋ̍3	母語者表	
 伏	通	U+4F0F	fug8	f	ug	8	fok8	母語者表	
 伐	通	U+4F10	fad8	f	ad	8	fat8	母語者表	
 休	通	U+4F11	xiu1	x	iu	1	çiu1	母語者表	
@@ -159,7 +159,7 @@
 会	簡	U+4F1A	fui5	f	ui	5	fui5	詞典、母語者表	
 伞	簡	U+4F1E	san3	s	an	3	san3	母語者表	
 伟	簡	U+4F1F	vui3	v	ui	3	vui3	母語者表	
-传	簡	U+4F20	chon2	ch	on	2	tʃʰon2	詞典、母語者表	
+传	簡	U+4F20	chon2	ch	on	2	tʃʰɔn2	詞典、母語者表	
 伤	簡	U+4F24	shong1	sh	ong	1	ʃɔŋ1	詞典、母語者表	
 伦	簡	U+4F26	lun2	l	un	2	lun2	母語者表	
 伪	簡	U+4F2A	ngui3	ng	ui	3	ŋui3	母語者表	
@@ -185,7 +185,7 @@
 佔	繁	U+4F54	zham5	zh	am	5	tʃam5	詞典、母語者表	
 何	通	U+4F55	hou2	h	ou	2	hou2	詞典、母語者表	
 佗	通	U+4F57	tou1	t	ou	1	tʰou1	母語者表	
-余	通	U+4F59	rhi2	rh	i	2	ʒʅ2	母語者表	
+余	通	U+4F59	rhii2	rh	ii	2	ʒʅ2	母語者表	
 佛	通	U+4F5B	fud8	f	ud	8	fut8	詞典、母語者表	
 作	通	U+4F5C	zog7	z	og	7	tsɔk7	詞典、母語者表	
 佢	通	U+4F62	gi2	g	i	2	ki2	詞典	
@@ -197,12 +197,12 @@
 併	繁	U+4F75	bin5	b	in	5	pin5	母語者表	
 使	通	U+4F7F	sii3	s	ii	3	sɿ3	詞典、母語者表	
 侄	通	U+4F84	chid8	ch	id	8	tʃʰit8	詞典	
-來	繁	U+4F86	loi2	l	oi	2	loi2	詞典、母語者表	
-侈	通	U+4F88	chi2	ch	i	2	tʃʰʅ2	母語者表	
+來	繁	U+4F86	loi2	l	oi	2	lɔi2	詞典、母語者表	
+侈	通	U+4F88	chii2	ch	ii	2	tʃʰʅ2	母語者表	
 例	通	U+4F8B	li5	l	i	5	li5	母語者表	
 侍	通	U+4F8D	sii5	s	ii	5	sɿ5	詞典、母語者表	
 供	通	U+4F9B	giung5	g	iung	5	kioŋ5	母語者表	
-依	通	U+4F9D	rhi1	rh	i	1	ʒʅ1	母語者表	
+依	通	U+4F9D	rhii1	rh	ii	1	ʒʅ1	母語者表	
 侠	簡	U+4FA0	xiab8	x	iab	8	çiap8	母語者表	
 侥	簡	U+4FA5	xiau3	x	iau	3	çiau3	母語者表	
 侦	簡	U+4FA6	zhin1	zh	in	1	tʃin1	母語者表	
@@ -237,7 +237,7 @@
 倒	通	U+5012	dou3	d	ou	3	tou3	詞典、母語者表	
 倔	通	U+5014	kud7	k	ud	7	kʰut7	母語者表	
 候	通	U+5019	heu5	h	eu	5	heu5	母語者表	
-倚	通	U+501A	rhi3	rh	i	3	ʒʅ3	母語者表	
+倚	通	U+501A	rhii3	rh	ii	3	ʒʅ3	母語者表	
 借	通	U+501F	zia5	z	ia	5	tsia5	詞典、母語者表	
 倡	通	U+5021	cong5	c	ong	5	tsʰɔŋ5	母語者表	
 倦	通	U+5026	kien3	k	ien	3	kʰien3	母語者表	
@@ -272,7 +272,7 @@
 储	簡	U+50A8	chu2	ch	u	2	tʃʰu2	母語者表	
 催	通	U+50AC	cui1	c	ui	1	tsʰui1	詞典、母語者表	
 傲	通	U+50B2	ngau5	ng	au	5	ŋau5	詞典、母語者表	
-傳	繁	U+50B3	chon2	ch	on	2	tʃʰon2	詞典、母語者表	
+傳	繁	U+50B3	chon2	ch	on	2	tʃʰɔn2	詞典、母語者表	
 債	繁	U+50B5	zai5	z	ai	5	tsai5	詞典、母語者表	
 傷	繁	U+50B7	shong1	sh	ong	1	ʃɔŋ1	詞典、母語者表	
 傾	繁	U+50BE	cin3	c	in	3	tsʰin3	母語者表	
@@ -291,15 +291,15 @@
 價	繁	U+50F9	ga5	g	a	5	ka5	詞典、母語者表	
 僻	通	U+50FB	pid7	p	id	7	pʰit7	母語者表	
 儀	繁	U+5100	ngi2	ng	i	2	ŋi2	母語者表	
-億	繁	U+5104	rhi5	rh	i	5	ʒʅ5	母語者表	
+億	繁	U+5104	rhii5	rh	ii	5	ʒʅ5	母語者表	
 儉	繁	U+5109	kiam5	k	iam	5	kʰiam5	母語者表	
-儒	通	U+5112	rhi2	rh	i	2	ʒʅ2	母語者表	
+儒	通	U+5112	rhii2	rh	ii	2	ʒʅ2	母語者表	
 儕	繁	U+5115	sa2	s	a	2	sa2	詞典	
 儘	繁	U+5118	cin3	c	in	3	tsʰin3	母語者表	
 償	繁	U+511F	shong3	sh	ong	3	ʃɔŋ3	母語者表	
 優	繁	U+512A	rhiu2	rh	iu	2	ʒiu2	母語者表	
 儲	繁	U+5132	chu2	ch	u	2	tʃʰu2	母語者表	
-儿	簡	U+513F	rhi2	rh	i	2	ʒʅ2	母語者表	
+儿	簡	U+513F	rhii2	rh	ii	2	ʒʅ2	母語者表	
 允	通	U+5141	rhun3	rh	un	3	ʒun3	母語者表	
 元	通	U+5143	ngien2	ng	ien	2	ŋien2	母語者表	
 兄	通	U+5144	xiung1	x	iung	1	çioŋ1	詞典、母語者表	
@@ -312,13 +312,13 @@
 兌	繁	U+514C	dui5	d	ui	5	tui5	母語者表	
 免	通	U+514D	mien1	m	ien	1	mien1	母語者表	
 兑	簡	U+5151	dui5	d	ui	5	tui5	母語者表	
-兒	繁	U+5152	rhi2	rh	i	2	ʒʅ2	母語者表	
+兒	繁	U+5152	rhii2	rh	ii	2	ʒʅ2	母語者表	
 兔	通	U+5154	tu5	t	u	5	tʰu5	詞典、母語者表	
 党	簡	U+515A	dong3	d	ong	3	tɔŋ3	母語者表	
 兜	通	U+515C	deu1	d	eu	1	teu1	詞典、母語者表	
 入	通	U+5165	ngib8	ng	ib	8	ŋip8	詞典、母語者表	
 內	繁	U+5167	nui5	n	ui	5	nui5	詞典、母語者表	
-全	通	U+5168	cion2	c	ion	2	tsʰion2	詞典、母語者表	
+全	通	U+5168	cion2	c	ion	2	tsʰiɔn2	詞典、母語者表	
 兩	繁	U+5169	liong1	l	iong	1	liɔŋ1	詞典、母語者表	~重量單位
 兩	繁	U+5169	liong3	l	iong	3	liɔŋ3	詞典、母語者表	~儕、~頭
 八	通	U+516B	beed7	b	eed	7	pæt7	母語者表	
@@ -383,10 +383,10 @@
 凤	簡	U+51E4	fung5	f	ung	5	foŋ5	母語者表	
 凭	簡	U+51ED	pin2	p	in	2	pʰin2	母語者表	
 凯	簡	U+51EF	kai3	k	ai	3	kʰai3	母語者表	另讀（田調補）
-凯	簡	U+51EF	koi3	k	oi	3	kʰoi3	母語者表	
+凯	簡	U+51EF	koi3	k	oi	3	kʰɔi3	母語者表	
 凰	通	U+51F0	fong2	f	ong	2	fɔŋ2	母語者表	
 凱	繁	U+51F1	kai3	k	ai	3	kʰai3	母語者表	另讀（田調補）
-凱	繁	U+51F1	koi3	k	oi	3	kʰoi3	母語者表	
+凱	繁	U+51F1	koi3	k	oi	3	kʰɔi3	母語者表	
 凳	通	U+51F3	den5	d	en	5	ten5	詞典、母語者表	
 凶	通	U+51F6	xiung1	x	iung	1	çioŋ1	母語者表	
 凸	通	U+51F8	tud8	t	ud	8	tʰut8	母語者表	
@@ -422,8 +422,8 @@
 别	簡	U+522B	pied8	p	ied	8	pʰiet8	詞典、母語者表	
 刮	通	U+522E	guad7	g	uad	7	kuat7	詞典、母語者表	
 到	通	U+5230	dou5	d	ou	5	tou5	詞典、母語者表	
-制	通	U+5236	zhi5	zh	i	5	tʃʅ5	母語者表	
-刷	通	U+5237	sod7	s	od	7	sot7	詞典、母語者表	
+制	通	U+5236	zhii5	zh	ii	5	tʃʅ5	母語者表	
+刷	通	U+5237	sod7	s	od	7	sɔt7	詞典、母語者表	
 券	通	U+5238	kien3	k	ien	3	kʰien3	母語者表	
 刺	通	U+523A	ciag7	c	iag	7	tsʰiak7	母語者表	
 刺	通	U+523A	ciug7	c	iug	7	tsʰiok7	母語者表	
@@ -446,7 +446,7 @@
 剩	通	U+5269	shin5	sh	in	5	ʃin5	母語者表	
 剪	通	U+526A	zien3	z	ien	3	tsien3	詞典、母語者表	
 副	通	U+526F	fu5	f	u	5	fu5	母語者表	
-割	通	U+5272	god7	g	od	7	kot7	詞典、母語者表	
+割	通	U+5272	god7	g	od	7	kɔt7	詞典、母語者表	
 創	繁	U+5275	cong3	c	ong	3	tsʰɔŋ3	母語者表	
 剷	繁	U+5277	can3	c	an	3	tsʰan3	母語者表	
 剿	通	U+527F	ziau3	z	iau	3	tsiau3	詞典	
@@ -463,8 +463,8 @@
 功	通	U+529F	gung1	g	ung	1	koŋ1	詞典、母語者表	
 加	通	U+52A0	ga1	g	a	1	ka1	母語者表	
 务	簡	U+52A1	v5		v	5	v̩5	母語者表	
-劣	通	U+52A3	liod7	l	iod	7	liot7	母語者表	
-劣	通	U+52A3	lod7	l	od	7	lot7	詞典	
+劣	通	U+52A3	liod7	l	iod	7	liɔt7	母語者表	
+劣	通	U+52A3	lod7	l	od	7	lɔt7	詞典	
 动	簡	U+52A8	tung1	t	ung	1	tʰoŋ1	母語者表	
 动	簡	U+52A8	tung5	t	ung	5	tʰoŋ5	詞典、母語者表	
 助	通	U+52A9	cu5	c	u	5	tsʰu5	母語者表	
@@ -475,7 +475,7 @@
 劲	簡	U+52B2	gin5	g	in	5	kin5	母語者表	
 劲	簡	U+52B2	kiang5	k	iang	5	kʰiaŋ5	母語者表	
 劳	簡	U+52B3	lou2	l	ou	2	lou2	詞典、母語者表	
-势	簡	U+52BF	shi5	sh	i	5	ʃʅ5	詞典、母語者表	
+势	簡	U+52BF	shii5	sh	ii	5	ʃʅ5	詞典、母語者表	
 勁	繁	U+52C1	gin5	g	in	5	kin5	母語者表	
 勁	繁	U+52C1	kiang5	k	iang	5	kʰiaŋ5	母語者表	
 勃	通	U+52C3	pud8	p	ud	8	pʰut8	母語者表	
@@ -491,7 +491,7 @@
 勝	繁	U+52DD	shin5	sh	in	5	ʃin5	詞典、母語者表	
 勞	繁	U+52DE	lou2	l	ou	2	lou2	詞典、母語者表	
 募	通	U+52DF	mog7	m	og	7	mɔk7	母語者表	
-勢	繁	U+52E2	shi5	sh	i	5	ʃʅ5	詞典、母語者表	
+勢	繁	U+52E2	shii5	sh	ii	5	ʃʅ5	詞典、母語者表	
 勤	通	U+52E4	kiun2	k	iun	2	kʰiun2	母語者表	
 勵	繁	U+52F5	li5	l	i	5	li5	母語者表	
 勸	繁	U+52F8	kien5	k	ien	5	kʰien5	母語者表	
@@ -505,7 +505,7 @@
 匈	通	U+5308	xiung1	x	iung	1	çioŋ1	母語者表	
 化	通	U+5316	fa5	f	a	5	fa5	詞典、母語者表	
 北	通	U+5317	bed7	b	ed	7	pet7	詞典、母語者表	
-匙	通	U+5319	shi2	sh	i	2	ʃʅ2	詞典、母語者表	
+匙	通	U+5319	shii2	sh	ii	2	ʃʅ2	詞典、母語者表	
 匠	通	U+5320	ciong5	c	iong	5	tsʰiɔŋ5	詞典、母語者表	
 匡	通	U+5321	kiong1	k	iong	1	kʰiɔŋ1	詞典	
 匣	通	U+5323	hab8	h	ab	8	hap8	母語者表	
@@ -515,14 +515,14 @@
 匱	繁	U+5331	kuai2	k	uai	2	kʰuai2	母語者表	
 匹	通	U+5339	pid7	p	id	7	pʰit7	詞典、母語者表	
 区	簡	U+533A	ki1	k	i	1	kʰi1	母語者表	
-医	簡	U+533B	rhi1	rh	i	1	ʒʅ1	詞典	
+医	簡	U+533B	rhii1	rh	ii	1	ʒʅ1	詞典	
 匾	通	U+533E	bien3	b	ien	3	pien3	母語者表	
 匿	通	U+533F	nid8	n	id	8	nit8	母語者表	
 區	繁	U+5340	ki1	k	i	1	kʰi1	母語者表	
 十	通	U+5341	shib8	sh	ib	8	ʃip8	母語者表	
 千	通	U+5343	cien1	c	ien	1	tsʰien1	詞典、母語者表	
 升	通	U+5347	shin1	sh	in	1	ʃin1	母語者表	
-午	通	U+5348	ng3		ng	3	ŋ̩3	母語者表	
+午	通	U+5348	ng3		ng	3	ŋ̍3	母語者表	
 卉	通	U+5349	fui5	f	ui	5	fui5	母語者表	
 半	通	U+534A	ban5	b	an	5	pan5	詞典、母語者表	
 华	簡	U+534E	fa2	f	a	2	fa2	母語者表	
@@ -549,7 +549,7 @@
 危	通	U+5371	vui2	v	ui	2	vui2	母語者表	
 危	通	U+5371	ngui2	ng	ui	2	ŋui2	母語者表	
 即	通	U+5373	zid7	z	id	7	tsit7	母語者表	
-卵	通	U+5375	lon3	l	on	3	lon3	詞典、母語者表	
+卵	通	U+5375	lon3	l	on	3	lɔn3	詞典、母語者表	
 卷	通	U+5377	gien3	g	ien	3	kien3	母語者表	
 卸	通	U+5378	sia5	s	ia	5	sia5	詞典、母語者表	
 卿	通	U+537F	kin1	k	in	1	kʰin1	母語者表	
@@ -603,14 +603,14 @@
 叨	通	U+53E8	dou2	d	ou	2	tou2	母語者表	
 叨	通	U+53E8	tou2	t	ou	2	tʰou2	母語者表	
 叩	通	U+53E9	kieu5	k	ieu	5	kʰieu5	母語者表	
-只	通	U+53EA	zhi3	zh	i	3	tʃʅ3	母語者表	
+只	通	U+53EA	zhii3	zh	ii	3	tʃʅ3	母語者表	
 只	簡	U+53EA	zhag7	zh	ag	7	tʃak7	詞典、母語者表	
 叫	通	U+53EB	giau5	g	iau	5	kiau5	詞典、母語者表	
 召	通	U+53EC	shau5	sh	au	5	ʃau5	母語者表	效攝，應作 au；效攝，應作 au
 叭	通	U+53ED	ba1	b	a	1	pa1	母語者表	
 叮	通	U+53EE	den1	d	en	1	ten1	母語者表	
 可	通	U+53EF	kou3	k	ou	3	kʰou3	母語者表	
-台	通	U+53F0	toi2	t	oi	2	tʰoi2	母語者表	
+台	通	U+53F0	toi2	t	oi	2	tʰɔi2	母語者表	
 史	通	U+53F2	sii3	s	ii	3	sɿ3	母語者表	
 右	通	U+53F3	rhiu5	rh	iu	5	ʒiu5	母語者表	
 叶	簡	U+53F6	rhab8	rh	ab	8	ʒap8	詞典、母語者表	
@@ -641,8 +641,8 @@
 吝	通	U+541D	lin5	l	in	5	lin5	母語者表	
 吞	通	U+541E	tun1	t	un	1	tʰun1	詞典、母語者表	
 吟	通	U+541F	ngim2	ng	im	2	ŋim2	母語者表	
-吠	通	U+5420	poi5	p	oi	5	pʰoi5	母語者表	
 吠	通	U+5420	pui5	p	ui	5	pʰui5	詞典	
+吠	通	U+5420	poi5	p	oi	5	pʰɔi5	母語者表	
 否	通	U+5426	feu3	f	eu	3	feu3	母語者表	
 吨	簡	U+5428	dun3	d	un	3	tun3	母語者表	
 吩	通	U+5429	fun1	f	un	1	fun1	母語者表	
@@ -651,16 +651,16 @@
 吭	通	U+542D	hong2	h	ong	2	hɔŋ2	詞典	
 启	簡	U+542F	ki3	k	i	3	kʰi3	母語者表	
 吱	通	U+5431	zii1	z	ii	1	tsɿ1	母語者表	
-吳	繁	U+5433	ng2		ng	2	ŋ̩2	母語者表	
-吴	簡	U+5434	ng2		ng	2	ŋ̩2	母語者表	
+吳	繁	U+5433	ng2		ng	2	ŋ̍2	母語者表	
+吴	簡	U+5434	ng2		ng	2	ŋ̍2	母語者表	
 吵	通	U+5435	cau2	c	au	2	tsʰau2	詞典、母語者表	
 吸	通	U+5438	kib7	k	ib	7	kʰip7	母語者表	
 吸	通	U+5438	bog8	b	og	8	pɔk8	詞典	
-吹	通	U+5439	choi1	ch	oi	1	tʃʰoi1	詞典、母語者表	
+吹	通	U+5439	choi1	ch	oi	1	tʃʰɔi1	詞典、母語者表	
 吻	通	U+543B	vun3	v	un	3	vun3	母語者表	
-吾	通	U+543E	ng2		ng	2	ŋ̩2	母語者表	
+吾	通	U+543E	ng2		ng	2	ŋ̍2	母語者表	
 呂	繁	U+5442	li1	l	i	1	li1	母語者表	
-呆	通	U+5446	ngoi2	ng	oi	2	ŋoi2	母語者表	
+呆	通	U+5446	ngoi2	ng	oi	2	ŋɔi2	母語者表	
 呈	通	U+5448	chin2	ch	in	2	tʃʰin2	母語者表	
 告	通	U+544A	gou5	g	ou	5	kou5	母語者表	
 呕	簡	U+5455	eu3		eu	3	eu3	詞典、母語者表	
@@ -674,7 +674,7 @@
 呼	通	U+547C	fu1	f	u	1	fu1	詞典	
 呼	通	U+547C	fu2	f	u	2	fu2	母語者表	
 命	通	U+547D	miang5	m	iang	5	miaŋ5	詞典、母語者表	
-咄	通	U+5484	dod7	d	od	7	tot7	母語者表	
+咄	通	U+5484	dod7	d	od	7	tɔt7	母語者表	
 和	通	U+548C	fou2	f	ou	2	fou2	詞典、母語者表	
 咏	簡	U+548F	rhun3	rh	un	3	ʒun3	母語者表	
 咒	通	U+5492	zhiu5	zh	iu	5	tʃiu5	母語者表	
@@ -692,7 +692,7 @@
 咸	簡	U+54B8	heem2	h	eem	2	hæm2	詞典	
 咽	通	U+54BD	rheen1	rh	een	1	ʒæn1	母語者表	
 咽	通	U+54BD	rheen5	rh	een	5	ʒæn5	母語者表	
-哀	通	U+54C0	oi1		oi	1	oi1	母語者表	
+哀	通	U+54C0	oi1		oi	1	ɔi1	母語者表	
 品	通	U+54C1	pin3	p	in	3	pʰin3	母語者表	
 哇	通	U+54C7	va5	v	a	5	va5	母語者表	
 哈	通	U+54C8	ha1	h	a	1	ha1	母語者表	
@@ -727,7 +727,7 @@
 啄	通	U+5544	dug7	d	ug	7	tok7	母語者表	
 商	通	U+5546	shong1	sh	ong	1	ʃɔŋ1	詞典、母語者表	
 問	繁	U+554F	mun5	m	un	5	mun5	詞典、母語者表	
-啜	通	U+555C	cod8	c	od	8	tsʰot8	母語者表	
+啜	通	U+555C	cod8	c	od	8	tsʰɔt8	母語者表	
 啞	繁	U+555E	a3		a	3	a3	詞典、母語者表	
 啟	繁	U+555F	ki3	k	i	3	kʰi3	母語者表	
 啡	通	U+5561	bi1	b	i	1	pi1	母語者表	
@@ -746,13 +746,13 @@
 喋	通	U+558B	teeb8	t	eeb	8	tʰæp8	母語者表	
 喚	繁	U+559A	fan5	f	an	5	fan5	母語者表	
 喜	通	U+559C	xi3	x	i	3	çi3	詞典、母語者表	
-喝	通	U+559D	hod7	h	od	7	hot7	詞典、母語者表	
+喝	通	U+559D	hod7	h	od	7	hɔt7	詞典、母語者表	
 喧	通	U+55A7	sien1	s	ien	1	sien1	母語者表	
 喪	繁	U+55AA	song1	s	ong	1	sɔŋ1	詞典、母語者表	
 喬	繁	U+55AC	kiau2	k	iau	2	kʰiau2	母語者表	
 單	繁	U+55AE	dan1	d	an	1	tan1	詞典、母語者表	
 喷	簡	U+55B7	pun5	p	un	5	pʰun5	詞典、母語者表	
-喻	通	U+55BB	rhi5	rh	i	5	ʒʅ5	母語者表	
+喻	通	U+55BB	rhii5	rh	ii	5	ʒʅ5	母語者表	
 喽	簡	U+55BD	leu1	l	eu	1	leu1	詞典	
 喽	簡	U+55BD	leu5	l	eu	5	leu5	母語者表	
 嗎	繁	U+55CE	ma1	m	a	1	ma1	母語者表	
@@ -774,7 +774,7 @@
 嘰	繁	U+5630	gi5	g	i	5	ki5	母語者表	
 嘲	通	U+5632	chau2	ch	au	2	tʃʰau2	母語者表	效攝，應作 au
 嘴	通	U+5634	zui3	z	ui	3	tsui3	詞典	~禽類（雞
-嘴	通	U+5634	zhoi5	zh	oi	5	tʃoi5	詞典、母語者表	漏~風
+嘴	通	U+5634	zhoi5	zh	oi	5	tʃɔi5	詞典、母語者表	漏~風
 嘻	通	U+563B	xi1	x	i	1	çi1	母語者表	
 噎	通	U+564E	ed8		ed	8	et8	母語者表	
 噢	通	U+5662	ou3		ou	3	ou3	母語者表	
@@ -793,7 +793,7 @@
 四	通	U+56DB	si5	s	i	5	si5	母語者表	
 回	通	U+56DE	fui2	f	ui	2	fui2	詞典、母語者表	
 因	通	U+56E0	rhin1	rh	in	1	ʒin1	母語者表	
-团	簡	U+56E2	ton2	t	on	2	tʰon2	詞典、母語者表	
+团	簡	U+56E2	ton2	t	on	2	tʰɔn2	詞典、母語者表	
 囥	通	U+56E5	kung5	k	ung	5	kʰoŋ5	詞典	附篇本字：藏（kong④）
 囪	繁	U+56EA	cung1	c	ung	1	tsʰoŋ1	母語者表	
 园	簡	U+56ED	vien2	v	ien	2	vien2	母語者表	
@@ -810,17 +810,17 @@
 園	繁	U+5712	vien2	v	ien	2	vien2	母語者表	
 圓	繁	U+5713	vien2	v	ien	2	vien2	母語者表	
 圖	繁	U+5716	tu2	t	u	2	tʰu2	詞典、母語者表	
-團	繁	U+5718	ton2	t	on	2	tʰon2	詞典、母語者表	
+團	繁	U+5718	ton2	t	on	2	tʰɔn2	詞典、母語者表	
 土	通	U+571F	tu3	t	u	3	tʰu3	詞典、母語者表	
 圣	簡	U+5723	shin5	sh	in	5	ʃin5	母語者表	
 在	通	U+5728	cai5	c	ai	5	tsʰai5	詞典、母語者表	
-在	通	U+5728	coi1	c	oi	1	tsʰoi1	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#039；~哪？＝在哪裡？
+在	通	U+5728	coi1	c	oi	1	tsʰɔi1	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#039；~哪？＝在哪裡？
 地	通	U+5730	ti2	t	i	2	tʰi2	詞典	~泥
 地	通	U+5730	ti5	t	i	5	tʰi5	詞典、母語者表	~當、~秧
 圳	通	U+5733	zhun5	zh	un	5	tʃun5	詞典、母語者表	
 场	簡	U+573A	chong2	ch	ong	2	tʃʰɔŋ2	詞典、母語者表	
 圾	通	U+573E	sab7	s	ab	7	sap7	母語者表	
-址	通	U+5740	zhi3	zh	i	3	tʃʅ3	母語者表	
+址	通	U+5740	zhii3	zh	ii	3	tʃʅ3	母語者表	
 均	通	U+5747	giun1	g	iun	1	kiun1	母語者表	
 坉	通	U+5749	tun2	t	un	2	tʰun2	詞典	
 坎	通	U+574E	kam3	k	am	3	kʰam3	母語者表	
@@ -858,8 +858,8 @@
 基	通	U+57FA	gi1	g	i	1	ki1	詞典、母語者表	
 堂	通	U+5802	tong2	t	ong	2	tʰɔŋ2	詞典、母語者表	
 堅	繁	U+5805	gien1	g	ien	1	kien1	母語者表	
-堆	通	U+5806	doi1	d	oi	1	toi1	母語者表	
 堆	通	U+5806	dui1	d	ui	1	tui1	詞典	
+堆	通	U+5806	doi1	d	oi	1	tɔi1	母語者表	
 堡	通	U+5821	bou3	b	ou	3	pou3	母語者表	
 堤	通	U+5824	ti2	t	i	2	tʰi2	母語者表	
 堪	通	U+582A	kam1	k	am	1	kʰam1	母語者表	
@@ -930,10 +930,10 @@
 失	通	U+5931	shid7	sh	id	7	ʃit7	詞典、母語者表	
 头	簡	U+5934	teu2	t	eu	2	tʰeu2	詞典、母語者表	~一、~兩
 头	簡	U+5934	teu3	t	eu	3	tʰeu3	詞典	~排、~暗晡
-夷	通	U+5937	rhi2	rh	i	2	ʒʅ2	母語者表	
+夷	通	U+5937	rhii2	rh	ii	2	ʒʅ2	母語者表	
 夸	簡	U+5938	kua1	k	ua	1	kʰua1	母語者表	
 夹	簡	U+5939	giab8	g	iab	8	kiap8	母語者表	
-夺	簡	U+593A	tod8	t	od	8	tʰot8	詞典、母語者表	
+夺	簡	U+593A	tod8	t	od	8	tʰɔt8	詞典、母語者表	
 夾	繁	U+593E	giab8	g	iab	8	kiap8	母語者表	
 奂	簡	U+5942	fan5	f	an	5	fan5	母語者表	
 奇	通	U+5947	ki2	k	i	2	kʰi2	詞典、母語者表	
@@ -952,7 +952,7 @@
 奢	通	U+5962	cha1	ch	a	1	tʃʰa1	母語者表	
 奥	簡	U+5965	ou5		ou	5	ou5	母語者表	
 奧	繁	U+5967	ou5		ou	5	ou5	母語者表	
-奪	繁	U+596A	tod8	t	od	8	tʰot8	詞典、母語者表	
+奪	繁	U+596A	tod8	t	od	8	tʰɔt8	詞典、母語者表	
 奮	繁	U+596E	bin3	b	in	3	pin3	母語者表	
 女	通	U+5973	ngi3	ng	i	3	ŋi3	詞典、母語者表	
 奴	通	U+5974	nu2	n	u	2	nu2	母語者表	
@@ -975,12 +975,12 @@
 妥	通	U+59A5	tou1	t	ou	1	tʰou1	詞典	
 妥	通	U+59A5	tou5	t	ou	5	tʰou5	母語者表	
 妨	通	U+59A8	fong2	f	ong	2	fɔŋ2	母語者表	
-妹	通	U+59B9	moi5	m	oi	5	moi5	詞典、母語者表	
+妹	通	U+59B9	moi5	m	oi	5	mɔi5	詞典、母語者表	
 妻	通	U+59BB	ci1	c	i	1	tsʰi1	母語者表	
 妾	通	U+59BE	ciab7	c	iab	7	tsʰiap7	母語者表	
 姆	通	U+59C6	mei1	m	ei	1	mei1	詞典、母語者表	
 姊	通	U+59CA	zi3	z	i	3	tsi3	詞典、母語者表	
-始	通	U+59CB	chi3	ch	i	3	tʃʰʅ3	母語者表	
+始	通	U+59CB	chii3	ch	ii	3	tʃʰʅ3	母語者表	
 姐	通	U+59D0	zia3	z	ia	3	tsia3	詞典、母語者表	
 姑	通	U+59D1	gu1	g	u	1	ku1	詞典、母語者表	
 姓	通	U+59D3	siang5	s	iang	5	siaŋ5	詞典、母語者表	
@@ -988,15 +988,15 @@
 姚	通	U+59DA	rhau2	rh	au	2	ʒau2	母語者表	效攝，應作 au
 姜	簡	U+59DC	giong1	g	iong	1	kiɔŋ1	詞典、母語者表	
 姦	繁	U+59E6	gien1	g	ien	1	kien1	母語者表	
-姨	通	U+59E8	rhi2	rh	i	2	ʒʅ2	詞典、母語者表	
+姨	通	U+59E8	rhii2	rh	ii	2	ʒʅ2	詞典、母語者表	
 姪	通	U+59EA	chid8	ch	id	8	tʃʰit8	母語者表	
 姻	通	U+59FB	rhim1	rh	im	1	ʒim1	母語者表	
 姿	通	U+59FF	zii1	z	ii	1	tsɿ1	母語者表	
 威	通	U+5A01	vui1	v	ui	1	vui1	詞典、母語者表	
 娃	通	U+5A03	va1	v	a	1	va1	母語者表	
 娇	簡	U+5A07	giau1	g	iau	1	kiau1	詞典、母語者表	
-娘	通	U+5A18	oi1		oi	1	oi1	詞典	~後、~爺
 娘	通	U+5A18	ngiong2	ng	iong	2	ŋiɔŋ2	詞典、母語者表	~嬸、~搞新
+娘	通	U+5A18	oi1		oi	1	ɔi1	詞典	~後、~爺
 娛	繁	U+5A1B	ngu5	ng	u	5	ŋu5	母語者表	
 娟	通	U+5A1F	gien1	g	ien	1	kien1	母語者表	
 娱	簡	U+5A31	ngu5	ng	u	5	ŋu5	母語者表	
@@ -1008,7 +1008,7 @@
 婴	簡	U+5A74	ou2		ou	2	ou2	母語者表	
 婶	簡	U+5A76	bu1	b	u	1	pu1	詞典	
 婿	通	U+5A7F	sei5	s	ei	5	sei5	母語者表	
-媒	通	U+5A92	moi2	m	oi	2	moi2	母語者表	
+媒	通	U+5A92	moi2	m	oi	2	mɔi2	母語者表	
 媚	通	U+5A9A	mi2	m	i	2	mi2	母語者表	
 媳	通	U+5AB3	sid7	s	id	7	sit7	母語者表	
 媽	繁	U+5ABD	ma1	m	a	1	ma1	母語者表	
@@ -1044,13 +1044,13 @@
 孰	通	U+5B70	shug8	sh	ug	8	ʃok8	母語者表	
 孵	通	U+5B75	pu5	p	u	5	pʰu5	母語者表	
 學	繁	U+5B78	hog8	h	og	8	hɔk8	詞典、母語者表	
-孺	通	U+5B7A	rhi2	rh	i	2	ʒʅ2	母語者表	
+孺	通	U+5B7A	rhii2	rh	ii	2	ʒʅ2	母語者表	
 孽	通	U+5B7D	ngied7	ng	ied	7	ŋiet7	詞典	
 宁	簡	U+5B81	nen2	n	en	2	nen2	母語者表	
 宅	通	U+5B85	ced8	c	ed	8	tsʰet8	母語者表	
-宇	通	U+5B87	rhi3	rh	i	3	ʒʅ3	母語者表	
+宇	通	U+5B87	rhii3	rh	ii	3	ʒʅ3	母語者表	
 守	通	U+5B88	shiu3	sh	iu	3	ʃiu3	母語者表	
-安	通	U+5B89	on1		on	1	on1	詞典、母語者表	
+安	通	U+5B89	on1		on	1	ɔn1	詞典、母語者表	
 宋	通	U+5B8B	sung5	s	ung	5	soŋ5	母語者表	
 完	通	U+5B8C	van2	v	an	2	van2	詞典、母語者表	~墳、~工
 完	通	U+5B8C	van3	v	an	3	van3	詞典	~完
@@ -1071,7 +1071,7 @@
 宫	簡	U+5BAB	giung1	g	iung	1	kioŋ1	母語者表	
 宮	繁	U+5BAE	giung1	g	iung	1	kioŋ1	母語者表	
 宰	通	U+5BB0	zai3	z	ai	3	tsai3	母語者表	
-害	通	U+5BB3	hoi5	h	oi	5	hoi5	詞典、母語者表	
+害	通	U+5BB3	hoi5	h	oi	5	hɔi5	詞典、母語者表	
 宴	通	U+5BB4	rheen5	rh	een	5	ʒæn5	母語者表	
 宵	通	U+5BB5	siau1	s	iau	1	siau1	母語者表	
 家	通	U+5BB6	ga1	g	a	1	ka1	詞典、母語者表	
@@ -1082,14 +1082,14 @@
 宿	通	U+5BBF	siu5	s	iu	5	siu5	母語者表	
 寂	通	U+5BC2	sid7	s	id	7	sit7	母語者表	
 寄	通	U+5BC4	gi5	g	i	5	ki5	母語者表	
-寅	通	U+5BC5	rhi2	rh	i	2	ʒʅ2	母語者表	
+寅	通	U+5BC5	rhii2	rh	ii	2	ʒʅ2	母語者表	
 密	通	U+5BC6	med8	m	ed	8	met8	詞典、母語者表	
 寇	通	U+5BC7	kieu5	k	ieu	5	kʰieu5	母語者表	
 富	通	U+5BCC	fu5	f	u	5	fu5	母語者表	
 寐	通	U+5BD0	mi5	m	i	5	mi5	母語者表	
-寒	通	U+5BD2	hon2	h	on	2	hon2	詞典、母語者表	~頭、~心
+寒	通	U+5BD2	hon2	h	on	2	hɔn2	詞典、母語者表	~頭、~心
 寒	通	U+5BD2	hong2	h	ong	2	hɔŋ2	詞典	~耐
-寓	通	U+5BD3	rhi5	rh	i	5	ʒʅ5	母語者表	
+寓	通	U+5BD3	rhii5	rh	ii	5	ʒʅ5	母語者表	
 寝	簡	U+5BDD	cin3	c	in	3	tsʰin3	母語者表	
 寞	通	U+5BDE	mog7	m	og	7	mɔk7	母語者表	
 察	通	U+5BDF	cad7	c	ad	7	tsʰat7	母語者表	
@@ -1114,7 +1114,7 @@
 射	通	U+5C04	sha5	sh	a	5	ʃa5	詞典、母語者表	
 将	簡	U+5C06	ziong1	z	iong	1	tsiɔŋ1	詞典、母語者表	
 將	繁	U+5C07	ziong1	z	iong	1	tsiɔŋ1	詞典、母語者表	
-專	繁	U+5C08	zhon1	zh	on	1	tʃon1	母語者表	
+專	繁	U+5C08	zhon1	zh	on	1	tʃɔn1	母語者表	
 尉	通	U+5C09	vui3	v	ui	3	vui3	母語者表	
 尊	通	U+5C0A	zun1	z	un	1	tsun1	詞典、母語者表	
 尋	繁	U+5C0B	cim2	c	im	2	tsʰim2	詞典、母語者表	
@@ -1133,8 +1133,8 @@
 就	通	U+5C31	ciu5	c	iu	5	tsʰiu5	詞典、母語者表	
 尴	簡	U+5C34	gam1	g	am	1	kam1	母語者表	
 尷	繁	U+5C37	gam1	g	am	1	kam1	母語者表	
-尸	簡	U+5C38	shi1	sh	i	1	ʃʅ1	詞典、母語者表	
-尹	通	U+5C39	rhi3	rh	i	3	ʒʅ3	母語者表	
+尸	簡	U+5C38	shii1	sh	ii	1	ʃʅ1	詞典、母語者表	
+尹	通	U+5C39	rhii3	rh	ii	3	ʒʅ3	母語者表	
 尺	通	U+5C3A	chag7	ch	ag	7	tʃʰak7	詞典、母語者表	
 尼	通	U+5C3C	ni2	n	i	2	ni2	母語者表	
 尽	簡	U+5C3D	cin3	c	in	3	tsʰin3	母語者表	
@@ -1151,8 +1151,8 @@
 屈	通	U+5C48	kiud8	k	iud	8	kʰiut8	母語者表	
 届	簡	U+5C4A	gai5	g	ai	5	kai5	母語者表	
 屋	通	U+5C4B	vug7	v	ug	7	vok7	詞典、母語者表	
-屍	繁	U+5C4D	shi1	sh	i	1	ʃʅ1	詞典、母語者表	
-屎	通	U+5C4E	shi3	sh	i	3	ʃʅ3	詞典、母語者表	
+屍	繁	U+5C4D	shii1	sh	ii	1	ʃʅ1	詞典、母語者表	
+屎	通	U+5C4E	shii3	sh	ii	3	ʃʅ3	詞典、母語者表	
 屏	通	U+5C4F	pin2	p	in	2	pʰin2	詞典、母語者表	
 屐	通	U+5C50	kiag8	k	iag	8	kʰiak8	詞典	
 屑	通	U+5C51	seb7	s	eb	7	sep7	母語者表	
@@ -1205,7 +1205,7 @@
 巅	簡	U+5DC5	deen1	d	een	1	tæn1	母語者表	
 巔	繁	U+5DD4	deen1	d	een	1	tæn1	母語者表	
 巖	繁	U+5DD6	ngam2	ng	am	2	ŋam2	詞典	
-川	通	U+5DDD	chon1	ch	on	1	tʃʰon1	母語者表	
+川	通	U+5DDD	chon1	ch	on	1	tʃʰɔn1	母語者表	
 州	通	U+5DDE	zhiu1	zh	iu	1	tʃiu1	母語者表	
 巡	通	U+5DE1	sun2	s	un	2	sun2	詞典、母語者表	
 巢	通	U+5DE2	sau2	s	au	2	sau2	母語者表	
@@ -1224,9 +1224,9 @@
 巷	通	U+5DF7	hong5	h	ong	5	hɔŋ5	母語者表	
 巾	通	U+5DFE	gin1	g	in	1	kin1	母語者表	
 币	簡	U+5E01	bi5	b	i	5	pi5	母語者表	
-市	通	U+5E02	shi5	sh	i	5	ʃʅ5	詞典、母語者表	
+市	通	U+5E02	shii5	sh	ii	5	ʃʅ5	詞典、母語者表	
 布	通	U+5E03	bu5	b	u	5	pu5	詞典、母語者表	
-帅	簡	U+5E05	soi5	s	oi	5	soi5	母語者表	
+帅	簡	U+5E05	soi5	s	oi	5	sɔi5	母語者表	
 帆	通	U+5E06	fam2	f	am	2	fam2	母語者表	
 师	簡	U+5E08	sii1	s	ii	1	sɿ1	母語者表	
 希	通	U+5E0C	xi1	x	i	1	çi1	母語者表	
@@ -1237,7 +1237,7 @@
 帛	通	U+5E1B	ped8	p	ed	8	pʰet8	母語者表	
 帜	簡	U+5E1C	zhid7	zh	id	7	tʃit7	母語者表	
 帝	通	U+5E1D	di5	d	i	5	ti5	母語者表	
-帥	繁	U+5E25	soi5	s	oi	5	soi5	母語者表	
+帥	繁	U+5E25	soi5	s	oi	5	sɔi5	母語者表	
 带	簡	U+5E26	dai5	d	ai	5	tai5	詞典、母語者表	
 師	繁	U+5E2B	sii1	s	ii	1	sɿ1	母語者表	
 席	通	U+5E2D	sid8	s	id	8	sit8	母語者表	
@@ -1253,13 +1253,13 @@
 幟	繁	U+5E5F	zhid7	zh	id	7	tʃit7	母語者表	
 幣	繁	U+5E63	bi5	b	i	5	pi5	母語者表	
 幫	繁	U+5E6B	bong1	b	ong	1	pɔŋ1	詞典、母語者表	
-干	通	U+5E72	gon1	g	on	1	kon1	母語者表	
-干	簡	U+5E72	gon5	g	on	5	kon5	母語者表	
+干	通	U+5E72	gon1	g	on	1	kɔn1	母語者表	
+干	簡	U+5E72	gon5	g	on	5	kɔn5	母語者表	
 平	通	U+5E73	piang2	p	iang	2	pʰiaŋ2	詞典、母語者表	
 年	通	U+5E74	neen2	n	een	2	næn2	詞典、母語者表	
 并	簡	U+5E76	bin5	b	in	5	pin5	母語者表	
 幸	通	U+5E78	hen5	h	en	5	hen5	母語者表	
-幹	繁	U+5E79	gon5	g	on	5	kon5	母語者表	
+幹	繁	U+5E79	gon5	g	on	5	kɔn5	母語者表	
 幻	通	U+5E7B	fan5	f	an	5	fan5	母語者表	
 幼	通	U+5E7C	rhiu5	rh	iu	5	ʒiu5	詞典、母語者表	
 幽	通	U+5E7D	rhiu1	rh	iu	1	ʒiu1	母語者表	
@@ -1308,8 +1308,8 @@
 廷	通	U+5EF7	tin2	t	in	2	tʰin2	母語者表	
 建	通	U+5EFA	gien3	g	ien	3	kien3	母語者表	
 建	通	U+5EFA	gien5	g	ien	5	kien5	母語者表	
-开	簡	U+5F00	koi1	k	oi	1	kʰoi1	詞典、母語者表	
-异	簡	U+5F02	rhi5	rh	i	5	ʒʅ5	母語者表	
+开	簡	U+5F00	koi1	k	oi	1	kʰɔi1	詞典、母語者表	
+异	簡	U+5F02	rhii5	rh	ii	5	ʒʅ5	母語者表	
 弃	簡	U+5F03	ki5	k	i	5	kʰi5	母語者表	
 弄	通	U+5F04	lung3	l	ung	3	loŋ3	詞典、母語者表	
 弄	通	U+5F04	nung5	n	ung	5	noŋ5	母語者表	
@@ -1320,7 +1320,7 @@
 弔	繁	U+5F14	diau5	d	iau	5	tiau5	母語者表	
 引	通	U+5F15	rhin3	rh	in	3	ʒin3	詞典、母語者表	
 弘	通	U+5F18	fen2	f	en	2	fen2	母語者表	
-弛	通	U+5F1B	chi2	ch	i	2	tʃʰʅ2	母語者表	
+弛	通	U+5F1B	chii2	ch	ii	2	tʃʰʅ2	母語者表	
 弟	通	U+5F1F	tei1	t	ei	1	tʰei1	母語者表	
 弟	通	U+5F1F	ti5	t	i	5	tʰi5	詞典	
 张	簡	U+5F20	zhong1	zh	ong	1	tʃɔŋ1	詞典、母語者表	
@@ -1373,7 +1373,7 @@
 得	通	U+5F97	deed7	d	eed	7	tæt7	詞典	~辦
 徙	通	U+5F99	sai3	s	ai	3	sai3	母語者表	
 從	繁	U+5F9E	ciung2	c	iung	2	tsʰioŋ2	母語者表	
-御	通	U+5FA1	rhi5	rh	i	5	ʒʅ5	母語者表	
+御	通	U+5FA1	rhii5	rh	ii	5	ʒʅ5	母語者表	
 復	繁	U+5FA9	fug8	f	ug	8	fok8	母語者表	
 循	通	U+5FAA	sun2	s	un	2	sun2	母語者表	
 微	通	U+5FAE	mi2	m	i	2	mi2	母語者表	
@@ -1383,10 +1383,10 @@
 徽	通	U+5FBD	fui1	f	ui	1	fui1	母語者表	
 心	通	U+5FC3	sim1	s	im	1	sim1	詞典、母語者表	
 必	通	U+5FC5	bid7	b	id	7	pit7	母語者表	
-忆	簡	U+5FC6	rhi5	rh	i	5	ʒʅ5	母語者表	
+忆	簡	U+5FC6	rhii5	rh	ii	5	ʒʅ5	母語者表	
 忌	通	U+5FCC	ki5	k	i	5	kʰi5	母語者表	
 忍	通	U+5FCD	ngiun1	ng	iun	1	ŋiun1	詞典、母語者表	
-志	通	U+5FD7	zhi5	zh	i	5	tʃʅ5	母語者表	
+志	通	U+5FD7	zhii5	zh	ii	5	tʃʅ5	母語者表	
 忘	通	U+5FD8	mong2	m	ong	2	mɔŋ2	母語者表	
 忙	通	U+5FD9	mong2	m	ong	2	mɔŋ2	母語者表	
 忠	通	U+5FE0	zhung1	zh	ung	1	tʃoŋ1	母語者表	
@@ -1399,7 +1399,7 @@
 念	簡	U+5FF5	teen5	t	een	5	tʰæn5	母語者表	
 忽	通	U+5FFD	fud7	f	ud	7	fut7	母語者表	
 忿	通	U+5FFF	fun3	f	un	3	fun3	母語者表	
-怀	簡	U+6000	foi2	f	oi	2	foi2	母語者表	
+怀	簡	U+6000	foi2	f	oi	2	fɔi2	母語者表	
 态	簡	U+6001	tai3	t	ai	3	tʰai3	母語者表	
 怂	簡	U+6002	sung3	s	ung	3	soŋ3	母語者表	
 怅	簡	U+6005	zhong5	zh	ong	5	tʃɔŋ5	母語者表	
@@ -1417,14 +1417,14 @@
 怨	通	U+6028	rheen5	rh	een	5	ʒæn5	母語者表	
 怪	通	U+602A	guai5	g	uai	5	kuai5	詞典、母語者表	
 总	簡	U+603B	zung3	z	ung	3	tsoŋ3	詞典、母語者表	
-恃	通	U+6043	shi5	sh	i	5	ʃʅ5	母語者表	
+恃	通	U+6043	shii5	sh	ii	5	ʃʅ5	母語者表	
 恆	繁	U+6046	hen2	h	en	2	hen2	母語者表	
 恐	通	U+6050	kiung3	k	iung	3	kʰioŋ3	母語者表	
 恒	簡	U+6052	hen2	h	en	2	hen2	母語者表	
 恕	通	U+6055	shu5	sh	u	5	ʃu5	母語者表	
 恢	通	U+6062	fui1	f	ui	1	fui1	母語者表	
 恤	通	U+6064	sid7	s	id	7	sit7	母語者表	
-恥	繁	U+6065	chi3	ch	i	3	tʃʰʅ3	母語者表	
+恥	繁	U+6065	chii3	ch	ii	3	tʃʰʅ3	母語者表	
 恨	通	U+6068	hen5	h	en	5	hen5	母語者表	
 恩	通	U+6069	en1		en	1	en1	詞典、母語者表	
 恬	通	U+606C	diam1	d	iam	1	tiam1	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#058；~靜＝寂靜
@@ -1438,7 +1438,7 @@
 恼	簡	U+607C	nau1	n	au	1	nau1	母語者表	
 悅	繁	U+6085	rheed8	rh	eed	8	ʒæt8	母語者表	入聲，翹舌只接 ee
 悉	通	U+6089	sid7	s	id	7	sit7	母語者表	
-悍	通	U+608D	hon5	h	on	5	hon5	詞典	
+悍	通	U+608D	hon5	h	on	5	hɔn5	詞典	
 悔	通	U+6094	fui3	f	ui	3	fui3	母語者表	
 悔	通	U+6094	fui5	f	ui	5	fui5	詞典	
 悟	通	U+609F	ngu5	ng	u	5	ŋu5	母語者表	
@@ -1467,11 +1467,11 @@
 想	通	U+60F3	siong3	s	iong	3	siɔŋ3	詞典、母語者表	
 惹	通	U+60F9	ngia1	ng	ia	1	ŋia1	詞典、母語者表	
 愁	通	U+6101	seu2	s	eu	2	seu2	詞典、母語者表	
-愈	通	U+6108	rhi5	rh	i	5	ʒʅ5	母語者表	
-愉	通	U+6109	rhi2	rh	i	2	ʒʅ2	母語者表	
-意	通	U+610F	rhi5	rh	i	5	ʒʅ5	詞典、母語者表	
-愚	通	U+611A	rhi2	rh	i	2	ʒʅ2	母語者表	
-愛	繁	U+611B	oi5		oi	5	oi5	詞典、母語者表	
+愈	通	U+6108	rhii5	rh	ii	5	ʒʅ5	母語者表	
+愉	通	U+6109	rhii2	rh	ii	2	ʒʅ2	母語者表	
+意	通	U+610F	rhii5	rh	ii	5	ʒʅ5	詞典、母語者表	
+愚	通	U+611A	rhii2	rh	ii	2	ʒʅ2	母語者表	
+愛	繁	U+611B	oi5		oi	5	ɔi5	詞典、母語者表	
 感	通	U+611F	gam3	g	am	3	kam3	母語者表	
 愤	簡	U+6124	fun5	f	un	5	fun5	母語者表	
 愧	通	U+6127	kui3	k	ui	3	kʰui3	詞典	
@@ -1487,7 +1487,7 @@
 慢	通	U+6162	meen5	m	een	5	mæn5	詞典、母語者表	
 慣	繁	U+6163	guan5	g	uan	5	kuan5	詞典、母語者表	
 慧	通	U+6167	fui5	f	ui	5	fui5	母語者表	
-慨	通	U+6168	koi3	k	oi	3	kʰoi3	母語者表	
+慨	通	U+6168	koi3	k	oi	3	kʰɔi3	母語者表	
 慫	繁	U+616B	sung3	s	ung	3	soŋ3	母語者表	
 慮	繁	U+616E	li5	l	i	5	li5	母語者表	
 慰	通	U+6170	vui3	v	ui	3	vui3	母語者表	
@@ -1503,7 +1503,7 @@
 憧	通	U+61A7	chung1	ch	ung	1	tʃʰoŋ1	母語者表	
 憫	繁	U+61AB	men2	m	en	2	men2	母語者表	
 憲	繁	U+61B2	xien3	x	ien	3	çien3	母語者表	
-憶	繁	U+61B6	rhi5	rh	i	5	ʒʅ5	母語者表	
+憶	繁	U+61B6	rhii5	rh	ii	5	ʒʅ5	母語者表	
 憾	通	U+61BE	ham5	h	am	5	ham5	母語者表	
 懂	通	U+61C2	dung3	d	ung	3	toŋ3	母語者表	
 懇	繁	U+61C7	kien3	k	ien	3	kʰien3	母語者表	
@@ -1513,7 +1513,7 @@
 懒	簡	U+61D2	nan1	n	an	1	nan1	詞典、母語者表	
 懵	通	U+61F5	mung3	m	ung	3	moŋ3	母語者表	
 懶	繁	U+61F6	nan1	n	an	1	nan1	詞典、母語者表	
-懷	繁	U+61F7	foi2	f	oi	2	foi2	母語者表	
+懷	繁	U+61F7	foi2	f	oi	2	fɔi2	母語者表	
 懸	繁	U+61F8	xien2	x	ien	2	çien2	母語者表	
 戈	通	U+6208	kou1	k	ou	1	kʰou1	母語者表	
 戊	通	U+620A	v5		v	5	v̩5	母語者表	
@@ -1547,7 +1547,7 @@
 打	通	U+6253	da3	d	a	3	ta3	詞典、母語者表	
 扔	通	U+6254	cou2	c	ou	2	tsʰou2	詞典	~落地泥下（
 扔	通	U+6254	vang5	v	ang	5	vaŋ5	詞典	~石頭
-扔	通	U+6254	voi1	v	oi	1	voi1	詞典	~石頭
+扔	通	U+6254	voi1	v	oi	1	vɔi1	詞典	~石頭
 托	通	U+6258	tog7	t	og	7	tʰɔk7	詞典、母語者表	
 扛	通	U+625B	gong1	g	ong	1	kɔŋ1	詞典、母語者表	
 扣	通	U+6263	keu5	k	eu	5	kʰeu5	詞典	
@@ -1584,7 +1584,7 @@
 抢	簡	U+62A2	ciong3	c	iong	3	tsʰiɔŋ3	詞典、母語者表	
 报	簡	U+62A5	bou5	b	ou	5	pou5	詞典、母語者表	
 披	通	U+62AB	pai1	p	ai	1	pʰai1	母語者表	
-抬	通	U+62AC	toi2	t	oi	2	tʰoi2	母語者表	
+抬	通	U+62AC	toi2	t	oi	2	tʰɔi2	母語者表	
 抱	通	U+62B1	pou3	p	ou	3	pʰou3	母語者表	
 抵	通	U+62B5	dei3	d	ei	3	tei3	母語者表	
 抵	通	U+62B5	di3	d	i	3	ti3	詞典	
@@ -1610,7 +1610,7 @@
 拗	通	U+62D7	au3		au	3	au3	詞典	~敲、~弄彎使斷
 拗	通	U+62D7	au5		au	5	au5	詞典	~性、~暴
 拘	通	U+62D8	gi1	g	i	1	ki1	詞典、母語者表	
-拙	通	U+62D9	zod7	z	od	7	tsot7	母語者表	
+拙	通	U+62D9	zod7	z	od	7	tsɔt7	母語者表	
 拚	通	U+62DA	biang5	b	iang	5	piaŋ5	母語者表	
 招	通	U+62DB	zhau1	zh	au	1	tʃau1	詞典、母語者表	效攝，應作 au
 拜	通	U+62DC	bai5	b	ai	5	pai5	詞典、母語者表	
@@ -1629,15 +1629,15 @@
 拱	通	U+62F1	giung3	g	iung	3	kioŋ3	詞典、母語者表	~彎曲成弧形
 拱	通	U+62F1	gung3	g	ung	3	koŋ3	詞典	~身體彎曲成弧形
 拳	通	U+62F3	kien2	k	ien	2	kʰien2	詞典、母語者表	
-拴	通	U+62F4	son1	s	on	1	son1	母語者表	
+拴	通	U+62F4	son1	s	on	1	sɔn1	母語者表	
 拷	通	U+62F7	kau3	k	au	3	kʰau3	母語者表	
 拼	通	U+62FC	pin1	p	in	1	pʰin1	詞典、母語者表	
 拾	通	U+62FE	shib8	sh	ib	8	ʃip8	母語者表	
 拿	通	U+62FF	na1	n	a	1	na1	詞典、母語者表	~準、~硬
-持	通	U+6301	chi2	ch	i	2	tʃʰʅ2	母語者表	
+持	通	U+6301	chii2	ch	ii	2	tʃʰʅ2	母語者表	
 挂	簡	U+6302	gua5	g	ua	5	kua5	詞典、母語者表	
-指	通	U+6307	zhi3	zh	i	3	tʃʅ3	詞典、母語者表	
-按	通	U+6309	on5		on	5	on5	詞典、母語者表	
+指	通	U+6307	zhii3	zh	ii	3	tʃʅ3	詞典、母語者表	
+按	通	U+6309	on5		on	5	ɔn5	詞典、母語者表	
 挑	通	U+6311	tiau1	t	iau	1	tʰiau1	母語者表	
 挖	通	U+6316	va1	v	a	1	va1	母語者表	
 挖	通	U+6316	vied7	v	ied	7	viet7	詞典	
@@ -1657,7 +1657,7 @@
 捅	通	U+6345	tung5	t	ung	5	tʰoŋ5	詞典	
 捆	通	U+6346	kun3	k	un	3	kʰun3	詞典、母語者表	
 捉	通	U+6349	zog7	z	og	7	tsɔk7	詞典、母語者表	
-捋	通	U+634B	lod8	l	od	8	lot8	詞典	
+捋	通	U+634B	lod8	l	od	8	lɔt8	詞典	
 捏	通	U+634F	ned7	n	ed	7	net7	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#212；~斷
 捏	通	U+634F	need7	n	eed	7	næt7	母語者表	
 捐	通	U+6350	gien1	g	ien	1	kien1	母語者表	
@@ -1692,8 +1692,8 @@
 掣	通	U+63A3	cheed7	ch	eed	7	tʃʰæt7	母語者表	入聲，翹舌只接 ee
 接	通	U+63A5	ziab7	z	iab	7	tsiap7	詞典、母語者表	
 控	通	U+63A7	kung3	k	ung	3	kʰoŋ3	母語者表	
-推	通	U+63A8	toi1	t	oi	1	tʰoi1	母語者表	
 推	通	U+63A8	tui1	t	ui	1	tʰui1	詞典	
+推	通	U+63A8	toi1	t	oi	1	tʰɔi1	母語者表	
 掩	通	U+63A9	am1		am	1	am1	母語者表	
 掬	通	U+63AC	kiug7	k	iug	7	kʰiok7	母語者表	
 掷	簡	U+63B7	deb8	d	eb	8	tep8	母語者表	
@@ -1708,7 +1708,7 @@
 換	繁	U+63DB	van5	v	an	5	van5	母語者表	
 握	通	U+63E1	vog7	v	og	7	vɔk7	母語者表	
 揢	通	U+63E2	kag8	k	ag	8	kʰak8	詞典	附篇本字：緊握（kak②）
-揣	通	U+63E3	ton2	t	on	2	tʰon2	母語者表	
+揣	通	U+63E3	ton2	t	on	2	tʰɔn2	母語者表	
 揩	通	U+63E9	kai1	k	ai	1	kʰai1	詞典	~擔、~挑
 揩	通	U+63E9	ngi2	ng	i	2	ŋi2	詞典	~桌\
 揪	通	U+63EA	kiu3	k	iu	3	kʰiu3	母語者表	
@@ -1760,8 +1760,8 @@
 撩	通	U+64A9	liau1	l	iau	1	liau1	母語者表	
 撫	繁	U+64AB	fu3	f	u	3	fu3	母語者表	
 播	通	U+64AD	bou1	b	ou	1	pou1	母語者表	
-撮	通	U+64AE	cod7	c	od	7	tsʰot7	母語者表	
-撰	通	U+64B0	chon5	ch	on	5	tʃʰon5	母語者表	
+撮	通	U+64AE	cod7	c	od	7	tsʰɔt7	母語者表	
+撰	通	U+64B0	chon5	ch	on	5	tʃʰɔn5	母語者表	
 撼	通	U+64BC	ham5	h	am	5	ham5	母語者表	
 撿	繁	U+64BF	giam3	g	iam	3	kiam3	詞典、母語者表	
 擁	繁	U+64C1	rhung1	rh	ung	1	ʒoŋ1	詞典	
@@ -1795,9 +1795,9 @@
 攬	繁	U+652C	lam3	l	am	3	lam3	詞典、母語者表	附篇本字：摟抱（lam③）
 攬	繁	U+652C	lam5	l	am	5	lam5	詞典	~包
 支	通	U+652F	gi1	g	i	1	ki1	母語者表	
-支	通	U+652F	zhi1	zh	i	1	tʃʅ1	詞典	
+支	通	U+652F	zhii1	zh	ii	1	tʃʅ1	詞典	
 收	通	U+6536	shiu1	sh	iu	1	ʃiu1	詞典、母語者表	
-改	通	U+6539	goi3	g	oi	3	koi3	詞典、母語者表	
+改	通	U+6539	goi3	g	oi	3	kɔi3	詞典、母語者表	
 攻	通	U+653B	gung1	g	ung	1	koŋ1	母語者表	
 放	通	U+653E	fong5	f	ong	5	fɔŋ5	母語者表	
 放	通	U+653E	biong5	b	iong	5	piɔŋ5	詞典、母語者表	
@@ -1847,18 +1847,18 @@
 斧	通	U+65A7	bu3	b	u	3	pu3	詞典、母語者表	
 斩	簡	U+65A9	zam3	z	am	3	tsam3	詞典、母語者表	
 斬	繁	U+65AC	zam3	z	am	3	tsam3	詞典、母語者表	
-断	簡	U+65AD	don5	d	on	5	ton5	詞典、母語者表	
-断	簡	U+65AD	ton1	t	on	1	tʰon1	母語者表	
+断	簡	U+65AD	don5	d	on	5	tɔn5	詞典、母語者表	
+断	簡	U+65AD	ton1	t	on	1	tʰɔn1	母語者表	
 斯	通	U+65AF	sii1	s	ii	1	sɿ1	母語者表	
 新	通	U+65B0	sin1	s	in	1	sin1	詞典、母語者表	
-斷	繁	U+65B7	don5	d	on	5	ton5	詞典、母語者表	
-斷	繁	U+65B7	ton1	t	on	1	tʰon1	母語者表	
+斷	繁	U+65B7	don5	d	on	5	tɔn5	詞典、母語者表	
+斷	繁	U+65B7	ton1	t	on	1	tʰɔn1	母語者表	
 方	通	U+65B9	fong1	f	ong	1	fɔŋ1	詞典、母語者表	
-於	繁	U+65BC	rhi2	rh	i	2	ʒʅ2	母語者表	
-施	通	U+65BD	shi1	sh	i	1	ʃʅ1	母語者表	
+於	繁	U+65BC	rhii2	rh	ii	2	ʒʅ2	母語者表	
+施	通	U+65BD	shii1	sh	ii	1	ʃʅ1	母語者表	
 旁	通	U+65C1	pong2	p	ong	2	pʰɔŋ2	詞典、母語者表	
 旅	通	U+65C5	li3	l	i	3	li3	母語者表	
-旋	通	U+65CB	cion5	c	ion	5	tsʰion5	母語者表	
+旋	通	U+65CB	cion5	c	ion	5	tsʰiɔn5	母語者表	
 族	通	U+65CF	cug8	c	ug	8	tsʰok8	母語者表	
 旗	通	U+65D7	ki2	k	i	2	kʰi2	母語者表	
 无	簡	U+65E0	mou2	m	ou	2	mou2	詞典、母語者表	
@@ -1866,13 +1866,13 @@
 日	通	U+65E5	ngid7	ng	id	7	ŋit7	詞典、母語者表	
 旦	通	U+65E6	dan3	d	an	3	tan3	母語者表	
 旧	簡	U+65E7	kiu5	k	iu	5	kʰiu5	詞典、母語者表	
-旨	通	U+65E8	zhi3	zh	i	3	tʃʅ3	母語者表	
+旨	通	U+65E8	zhii3	zh	ii	3	tʃʅ3	母語者表	
 早	通	U+65E9	zou3	z	ou	3	tsou3	詞典、母語者表	
 旬	通	U+65EC	sun2	s	un	2	sun2	母語者表	
 旭	通	U+65ED	kiug7	k	iug	7	kʰiok7	母語者表	
-旱	通	U+65F1	hon1	h	on	1	hon1	詞典、母語者表	~長時間不下雨
+旱	通	U+65F1	hon1	h	on	1	hɔn1	詞典、母語者表	~長時間不下雨
 旱	通	U+65F1	hong1	h	ong	1	hɔŋ1	詞典	~耐
-时	簡	U+65F6	shi2	sh	i	2	ʃʅ2	詞典、母語者表	
+时	簡	U+65F6	shii2	sh	ii	2	ʃʅ2	詞典、母語者表	
 旺	通	U+65FA	vong5	v	ong	5	vɔŋ5	詞典、母語者表	
 昂	通	U+6602	ngong2	ng	ong	2	ŋɔŋ2	母語者表	
 昆	通	U+6606	kun1	k	un	1	kʰun1	母語者表	
@@ -1881,7 +1881,7 @@
 明	通	U+660E	min2	m	in	2	min2	詞典、母語者表	
 昏	通	U+660F	fun1	f	un	1	fun1	母語者表	
 易	通	U+6613	rhid8	rh	id	8	ʒit8	母語者表	
-易	通	U+6613	rhi5	rh	i	5	ʒʅ5	母語者表	
+易	通	U+6613	rhii5	rh	ii	5	ʒʅ5	母語者表	
 昔	通	U+6614	sid7	s	id	7	sit7	母語者表	
 星	通	U+661F	sen1	s	en	1	sen1	詞典、母語者表	
 映	通	U+6620	rhang3	rh	ang	3	ʒaŋ3	母語者表	
@@ -1889,12 +1889,12 @@
 昧	通	U+6627	mui5	m	ui	5	mui5	母語者表	
 昨	通	U+6628	ca2	c	a	2	tsʰa2	母語者表	
 昭	通	U+662D	zhau1	zh	au	1	tʃau1	母語者表	效攝，應作 au
-是	通	U+662F	shi5	sh	i	5	ʃʅ5	母語者表	
+是	通	U+662F	shii5	sh	ii	5	ʃʅ5	母語者表	
 昱	通	U+6631	rhug8	rh	ug	8	ʒok8	母語者表	
 昼	簡	U+663C	zhiu5	zh	iu	5	tʃiu5	詞典、母語者表	
 显	簡	U+663E	xien3	x	ien	3	çien3	詞典、母語者表	
 晁	通	U+6641	shau5	sh	au	5	ʃau5	母語者表	效攝，應作 au
-時	繁	U+6642	shi2	sh	i	2	ʃʅ2	詞典、母語者表	
+時	繁	U+6642	shii2	sh	ii	2	ʃʅ2	詞典、母語者表	
 晃	通	U+6643	gong2	g	ong	2	kɔŋ2	母語者表	
 晉	繁	U+6649	zin5	z	in	5	tsin5	母語者表	
 晋	簡	U+664B	zin5	z	in	5	tsin5	母語者表	
@@ -1914,14 +1914,14 @@
 景	通	U+666F	gin3	g	in	3	kin3	母語者表	
 晴	通	U+6674	ciang2	c	iang	2	tsʰiaŋ2	詞典、母語者表	
 晶	通	U+6676	zin1	z	in	1	tsin1	母語者表	
-智	通	U+667A	zhi5	zh	i	5	tʃʅ5	母語者表	
+智	通	U+667A	zhii5	zh	ii	5	tʃʅ5	母語者表	
 晾	通	U+667E	lang2	l	ang	2	laŋ2	母語者表	
 晾	通	U+667E	liong5	l	iong	5	liɔŋ5	詞典	
 暂	簡	U+6682	ciam5	c	iam	5	tsʰiam5	母語者表	
 暇	通	U+6687	ha2	h	a	2	ha2	母語者表	
 暈	繁	U+6688	xin2	x	in	2	çin2	母語者表	
 暑	通	U+6691	chu3	ch	u	3	tʃʰu3	母語者表	
-暖	通	U+6696	non1	n	on	1	non1	詞典、母語者表	
+暖	通	U+6696	non1	n	on	1	nɔn1	詞典、母語者表	
 暗	通	U+6697	am5		am	5	am5	詞典、母語者表	
 暢	繁	U+66A2	cong3	c	ong	3	tsʰɔŋ3	母語者表	
 暨	通	U+66A8	gi5	g	i	5	ki5	母語者表	
@@ -1950,7 +1950,7 @@
 服	通	U+670D	fug8	f	ug	8	fok8	詞典、母語者表	
 朔	通	U+6714	sog7	s	og	7	sɔk7	母語者表	
 朗	通	U+6717	long3	l	ong	3	lɔŋ3	母語者表	
-朘	通	U+6718	zoi1	z	oi	1	tsoi1	詞典	
+朘	通	U+6718	zoi1	z	oi	1	tsɔi1	詞典	
 望	通	U+671B	mong5	m	ong	5	mɔŋ5	詞典、母語者表	有~頭
 望	通	U+671B	vong5	v	ong	5	vɔŋ5	詞典	~名
 朝	通	U+671D	zhau1	zh	au	1	tʃau1	詞典、母語者表	
@@ -1971,7 +1971,7 @@
 杂	簡	U+6742	zab8	z	ab	8	tsap8	母語者表	
 杂	簡	U+6742	cab8	c	ab	8	tsʰap8	詞典	
 权	簡	U+6743	kien2	k	ien	2	kʰien2	母語者表	
-杆	通	U+6746	gon1	g	on	1	kon1	詞典、母語者表	
+杆	通	U+6746	gon1	g	on	1	kɔn1	詞典、母語者表	
 杈	通	U+6748	ca1	c	a	1	tsʰa1	詞典	原書作「权」，本字；椏~（樹枝分出的地方）
 杉	通	U+6749	cam5	c	am	5	tsʰam5	母語者表	
 李	通	U+674E	li3	l	i	3	li3	母語者表	
@@ -1985,7 +1985,7 @@
 束	通	U+675F	sog7	s	og	7	sɔk7	母語者表	
 杠	簡	U+6760	gong5	g	ong	5	kɔŋ5	母語者表	
 条	簡	U+6761	teeu2	t	eeu	2	tʰæu2	詞典、母語者表	
-来	簡	U+6765	loi2	l	oi	2	loi2	詞典、母語者表	
+来	簡	U+6765	loi2	l	oi	2	lɔi2	詞典、母語者表	
 杨	簡	U+6768	rhong2	rh	ong	2	ʒɔŋ2	母語者表	
 杭	通	U+676D	hong2	h	ong	2	hɔŋ2	母語者表	
 杯	通	U+676F	bui1	b	ui	1	pui1	詞典、母語者表	
@@ -2054,7 +2054,7 @@
 桂	通	U+6842	gui5	g	ui	5	kui5	母語者表	
 桃	通	U+6843	tou2	t	ou	2	tʰou2	詞典、母語者表	
 框	通	U+6846	kiong1	k	iong	1	kʰiɔŋ1	母語者表	
-案	通	U+6848	on5		on	5	on5	詞典、母語者表	
+案	通	U+6848	on5		on	5	ɔn5	詞典、母語者表	
 桌	通	U+684C	zog7	z	og	7	tsɔk7	詞典、母語者表	
 桐	通	U+6850	tung2	t	ung	2	tʰoŋ2	母語者表	
 桑	通	U+6851	song1	s	ong	1	sɔŋ1	詞典、母語者表	
@@ -2075,10 +2075,10 @@
 梘	繁	U+6898	gien3	g	ien	3	kien3	詞典	
 條	繁	U+689D	teeu2	t	eeu	2	tʰæu2	詞典、母語者表	
 梦	簡	U+68A6	mung5	m	ung	5	moŋ5	詞典、母語者表	
-梧	通	U+68A7	ng2		ng	2	ŋ̩2	母語者表	
+梧	通	U+68A7	ng2		ng	2	ŋ̍2	母語者表	
 梨	通	U+68A8	li2	l	i	2	li2	詞典、母語者表	
 梭	通	U+68AD	sou1	s	ou	1	sou1	母語者表	
-梯	通	U+68AF	toi1	t	oi	1	tʰoi1	母語者表	
+梯	通	U+68AF	toi1	t	oi	1	tʰɔi1	母語者表	
 械	通	U+68B0	hai2	h	ai	2	hai2	母語者表	
 梳	通	U+68B3	sii1	s	ii	1	sɿ1	詞典、母語者表	
 梵	通	U+68B5	fam2	f	am	2	fam2	母語者表	
@@ -2099,7 +2099,7 @@
 森	通	U+68EE	sem1	s	em	1	sem1	母語者表	
 棲	繁	U+68F2	ci1	c	i	1	tsʰi1	母語者表	
 棺	通	U+68FA	guan1	g	uan	1	kuan1	詞典、母語者表	
-椅	通	U+6905	rhi3	rh	i	3	ʒʅ3	詞典、母語者表	
+椅	通	U+6905	rhii3	rh	ii	3	ʒʅ3	詞典、母語者表	
 植	通	U+690D	chid8	ch	id	8	tʃʰit8	母語者表	
 椏	繁	U+690F	a1		a	1	a1	詞典	
 椏	繁	U+690F	va1	v	a	1	va1	母語者表	
@@ -2114,10 +2114,10 @@
 楣	通	U+6963	mi2	m	i	2	mi2	詞典、母語者表	
 業	繁	U+696D	ngiab8	ng	iab	8	ŋiap8	母語者表	
 極	繁	U+6975	kid8	k	id	8	kʰit8	詞典、母語者表	
-楷	通	U+6977	koi3	k	oi	3	kʰoi3	母語者表	
+楷	通	U+6977	koi3	k	oi	3	kʰɔi3	母語者表	
 楼	簡	U+697C	leu2	l	eu	2	leu2	詞典、母語者表	
-概	通	U+6982	koi3	k	oi	3	kʰoi3	詞典、母語者表	
-榆	通	U+6986	rhi2	rh	i	2	ʒʅ2	母語者表	
+概	通	U+6982	koi3	k	oi	3	kʰɔi3	詞典、母語者表	
+榆	通	U+6986	rhii2	rh	ii	2	ʒʅ2	母語者表	
 榔	通	U+6994	long2	l	ong	2	lɔŋ2	母語者表	
 榕	通	U+6995	rhung2	rh	ung	2	ʒoŋ2	母語者表	
 榜	通	U+699C	bong3	b	ong	3	pɔŋ3	詞典、母語者表	
@@ -2181,7 +2181,7 @@
 歌	通	U+6B4C	gou1	g	ou	1	kou1	母語者表	
 歐	繁	U+6B50	eu1		eu	1	eu1	母語者表	
 歡	繁	U+6B61	fan1	f	an	1	fan1	詞典、母語者表	
-止	通	U+6B62	zhi3	zh	i	3	tʃʅ3	詞典、母語者表	
+止	通	U+6B62	zhii3	zh	ii	3	tʃʅ3	詞典、母語者表	
 正	通	U+6B63	zhang1	zh	ang	1	tʃaŋ1	詞典、母語者表	~月
 正	通	U+6B63	zhang5	zh	ang	5	tʃaŋ5	詞典、母語者表	~來（要站端
 正	通	U+6B63	zhin5	zh	in	5	tʃin5	詞典、母語者表	~南方
@@ -2203,7 +2203,7 @@
 殘	繁	U+6B98	can2	c	an	2	tsʰan2	母語者表	
 殮	繁	U+6BAE	liam5	l	iam	5	liam5	詞典、母語者表	
 殴	簡	U+6BB4	eu2		eu	2	eu2	詞典	
-段	通	U+6BB5	ton5	t	on	5	tʰon5	詞典、母語者表	
+段	通	U+6BB5	ton5	t	on	5	tʰɔn5	詞典、母語者表	
 殷	通	U+6BB7	rhin1	rh	in	1	ʒin1	母語者表	
 殷	通	U+6BB7	rheen1	rh	een	1	ʒæn1	母語者表	
 殺	繁	U+6BBA	sad7	s	ad	7	sat7	詞典、母語者表	
@@ -2227,7 +2227,7 @@
 毫	通	U+6BEB	hou2	h	ou	2	hou2	母語者表	
 毯	通	U+6BEF	tan3	t	an	3	tʰan3	母語者表	
 氈	繁	U+6C08	zham1	zh	am	1	tʃam1	母語者表	
-氏	通	U+6C0F	shi5	sh	i	5	ʃʅ5	母語者表	
+氏	通	U+6C0F	shii5	sh	ii	5	ʃʅ5	母語者表	
 民	通	U+6C11	min2	m	in	2	min2	母語者表	
 气	簡	U+6C14	ki5	k	i	5	kʰi5	詞典、母語者表	
 氛	通	U+6C1B	fun1	f	un	1	fun1	母語者表	
@@ -2242,11 +2242,11 @@
 汁	通	U+6C41	zhib7	zh	ib	7	tʃip7	詞典、母語者表	
 求	通	U+6C42	kiu2	k	iu	2	kʰiu2	詞典、母語者表	
 汇	簡	U+6C47	fui5	f	ui	5	fui5	母語者表	
-汉	簡	U+6C49	hon5	h	on	5	hon5	詞典、母語者表	
-汗	通	U+6C57	hon5	h	on	5	hon5	詞典、母語者表	
+汉	簡	U+6C49	hon5	h	on	5	hɔn5	詞典、母語者表	
+汗	通	U+6C57	hon5	h	on	5	hɔn5	詞典、母語者表	
 汙	繁	U+6C59	v1		v	1	v̩1	母語者表	
 江	通	U+6C5F	gong1	g	ong	1	kɔŋ1	詞典、母語者表	
-池	通	U+6C60	chi2	ch	i	2	tʃʰʅ2	詞典、母語者表	
+池	通	U+6C60	chii2	ch	ii	2	tʃʰʅ2	詞典、母語者表	
 污	簡	U+6C61	v1		v	1	v̩1	母語者表	
 汤	簡	U+6C64	tong1	t	ong	1	tʰɔŋ1	詞典、母語者表	
 汪	通	U+6C6A	vong1	v	ong	1	vɔŋ1	母語者表	
@@ -2272,7 +2272,7 @@
 沫	通	U+6CAB	mad8	m	ad	8	mat8	母語者表	
 河	通	U+6CB3	hou2	h	ou	2	hou2	詞典、母語者表	
 油	通	U+6CB9	rhiu2	rh	iu	2	ʒiu2	詞典、母語者表	
-治	通	U+6CBB	chi5	ch	i	5	tʃʰʅ5	母語者表	
+治	通	U+6CBB	chii5	ch	ii	5	tʃʰʅ5	母語者表	
 沼	通	U+6CBC	zau3	z	au	3	tsau3	母語者表	
 沽	通	U+6CBD	gu3	g	u	3	ku3	母語者表	
 沾	通	U+6CBE	deb7	d	eb	7	tep7	母語者表	
@@ -2328,7 +2328,7 @@
 浪	通	U+6D6A	long5	l	ong	5	lɔŋ5	詞典、母語者表	
 浮	通	U+6D6E	feu2	f	eu	2	feu2	母語者表	
 浴	通	U+6D74	rhug8	rh	ug	8	ʒok8	詞典、母語者表	
-海	通	U+6D77	hoi3	h	oi	3	hoi3	詞典、母語者表	
+海	通	U+6D77	hoi3	h	oi	3	hɔi3	詞典、母語者表	
 浸	通	U+6D78	zim5	z	im	5	tsim5	詞典、母語者表	
 浹	繁	U+6D79	giab7	g	iab	7	kiap7	母語者表	
 涂	簡	U+6D82	tu2	t	u	2	tʰu2	母語者表	
@@ -2372,7 +2372,7 @@
 渊	簡	U+6E0A	rheen1	rh	een	1	ʒæn1	母語者表	
 渍	簡	U+6E0D	zid7	z	id	7	tsit7	母語者表	
 渐	簡	U+6E10	ciam5	c	iam	5	tsʰiam5	母語者表	
-渔	簡	U+6E14	ng2		ng	2	ŋ̩2	母語者表	
+渔	簡	U+6E14	ng2		ng	2	ŋ̍2	母語者表	
 渗	簡	U+6E17	sem5	s	em	5	sem5	詞典	
 減	繁	U+6E1B	giam3	g	iam	3	kiam3	母語者表	
 渠	通	U+6E20	ki2	k	i	2	kʰi2	母語者表	
@@ -2382,7 +2382,7 @@
 温	簡	U+6E29	vun1	v	un	1	vun1	母語者表	
 測	繁	U+6E2C	ced7	c	ed	7	tsʰet7	詞典、母語者表	
 港	通	U+6E2F	gong3	g	ong	3	kɔŋ3	母語者表	
-渴	通	U+6E34	kod7	k	od	7	kʰot7	詞典、母語者表	
+渴	通	U+6E34	kod7	k	od	7	kʰɔt7	詞典、母語者表	
 游	通	U+6E38	rhiu2	rh	iu	2	ʒiu2	母語者表	
 渺	通	U+6E3A	miau3	m	iau	3	miau3	母語者表	
 渾	繁	U+6E3E	vun2	v	un	2	vun2	母語者表	
@@ -2395,7 +2395,7 @@
 湿	簡	U+6E7F	shib7	sh	ib	7	ʃip7	詞典、母語者表	
 溃	簡	U+6E83	kui5	k	ui	5	kʰui5	母語者表	
 溅	簡	U+6E85	zien1	z	ien	1	tsien1	母語者表	
-溉	通	U+6E89	koi3	k	oi	3	kʰoi3	母語者表	
+溉	通	U+6E89	koi3	k	oi	3	kʰɔi3	母語者表	
 源	通	U+6E90	ngien2	ng	ien	2	ŋien2	詞典、母語者表	
 準	繁	U+6E96	zhun3	zh	un	3	tʃun3	詞典、母語者表	
 溜	通	U+6E9C	liu3	l	iu	3	liu3	詞典	
@@ -2426,14 +2426,14 @@
 滷	繁	U+6EF7	lu1	l	u	1	lu1	詞典	
 滾	繁	U+6EFE	gun3	g	un	3	kun3	詞典、母語者表	
 滿	繁	U+6EFF	man1	m	an	1	man1	詞典、母語者表	
-漁	繁	U+6F01	ng2		ng	2	ŋ̩2	母語者表	
+漁	繁	U+6F01	ng2		ng	2	ŋ̍2	母語者表	
 漂	通	U+6F02	piau1	p	iau	1	pʰiau1	母語者表	
 漂	通	U+6F02	piau3	p	iau	3	pʰiau3	詞典	
 漆	通	U+6F06	cid7	c	id	7	tsʰit7	詞典、母語者表	
 漏	通	U+6F0F	leu5	l	eu	5	leu5	詞典、母語者表	
 演	通	U+6F14	rheen5	rh	een	5	ʒæn5	母語者表	
 漚	繁	U+6F1A	eu5		eu	5	eu5	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#074；~熟：使果實成熟
-漢	繁	U+6F22	hon5	h	on	5	hon5	詞典、母語者表	
+漢	繁	U+6F22	hon5	h	on	5	hɔn5	詞典、母語者表	
 漫	通	U+6F2B	man5	m	an	5	man5	母語者表	
 漬	繁	U+6F2C	zid7	z	id	7	tsit7	母語者表	
 漲	繁	U+6F32	zhong5	zh	ong	5	tʃɔŋ5	詞典、母語者表	
@@ -2472,13 +2472,13 @@
 火	通	U+706B	fou3	f	ou	3	fou3	詞典、母語者表	~不、~開
 灭	簡	U+706D	mied8	m	ied	8	miet8	母語者表	
 灯	簡	U+706F	den1	d	en	1	ten1	詞典、母語者表	
-灰	通	U+7070	foi1	f	oi	1	foi1	詞典、母語者表	
+灰	通	U+7070	foi1	f	oi	1	fɔi1	詞典、母語者表	
 灶	簡	U+7076	zou5	z	ou	5	tsou5	母語者表	
 灸	通	U+7078	giu3	g	iu	3	kiu3	母語者表	
 災	繁	U+707D	zai1	z	ai	1	tsai1	詞典、母語者表	
 灾	簡	U+707E	zai1	z	ai	1	tsai1	詞典、母語者表	
 灿	簡	U+707F	can5	c	an	5	tsʰan5	母語者表	
-炊	通	U+708A	choi1	ch	oi	1	tʃʰoi1	詞典、母語者表	附篇本字：蒸食物；~粄（蒸糕）
+炊	通	U+708A	choi1	ch	oi	1	tʃʰɔi1	詞典、母語者表	附篇本字：蒸食物；~粄（蒸糕）
 炎	通	U+708E	rham2	rh	am	2	ʒam2	母語者表	
 炒	通	U+7092	cau3	c	au	3	tsʰau3	詞典、母語者表	
 炕	通	U+7095	hang1	h	ang	1	haŋ1	母語者表	
@@ -2510,11 +2510,11 @@
 热	簡	U+70ED	ngied8	ng	ied	8	ŋiet8	詞典、母語者表	
 烹	通	U+70F9	pen1	p	en	1	pʰen1	母語者表	
 烽	通	U+70FD	fung1	f	ung	1	foŋ1	母語者表	
-焊	通	U+710A	hon5	h	on	5	hon5	詞典	
+焊	通	U+710A	hon5	h	on	5	hɔn5	詞典	
 焕	簡	U+7115	fan5	f	an	5	fan5	母語者表	
 焖	簡	U+7116	mun1	m	un	1	mun1	母語者表	
 焖	簡	U+7116	mun3	m	un	3	mun3	詞典	
-焙	通	U+7119	poi5	p	oi	5	pʰoi5	母語者表	
+焙	通	U+7119	poi5	p	oi	5	pʰɔi5	母語者表	
 焚	通	U+711A	fun2	f	un	2	fun2	母語者表	
 無	繁	U+7121	mou2	m	ou	2	mou2	詞典、母語者表	
 焦	通	U+7126	ziau1	z	iau	1	tsiau1	母語者表	
@@ -2567,7 +2567,7 @@
 爬	通	U+722C	pa2	p	a	2	pʰa2	詞典、母語者表	
 爭	繁	U+722D	zang1	z	ang	1	tsaŋ1	詞典、母語者表	
 爭	繁	U+722D	zen1	z	en	1	tsen1	母語者表	
-爱	簡	U+7231	oi5		oi	5	oi5	詞典、母語者表	
+爱	簡	U+7231	oi5		oi	5	ɔi5	詞典、母語者表	
 爲	繁	U+7232	vui2	v	ui	2	vui2	詞典	
 爵	通	U+7235	ziog7	z	iog	7	tsiɔk7	母語者表	
 父	通	U+7236	fu5	f	u	5	fu5	母語者表	
@@ -2713,7 +2713,7 @@
 略	通	U+7565	liog8	l	iog	8	liɔk8	母語者表	
 番	通	U+756A	fan1	f	an	1	fan1	詞典、母語者表	
 畫	繁	U+756B	fa5	f	a	5	fa5	母語者表	
-異	繁	U+7570	rhi5	rh	i	5	ʒʅ5	母語者表	
+異	繁	U+7570	rhii5	rh	ii	5	ʒʅ5	母語者表	
 當	繁	U+7576	dong1	d	ong	1	tɔŋ1	詞典、母語者表	~地、~場
 當	繁	U+7576	dong5	d	ong	5	tɔŋ5	詞典	~上、~妥
 疊	繁	U+758A	teeb8	t	eeb	8	tʰæp8	詞典、母語者表	
@@ -2738,17 +2738,17 @@
 病	通	U+75C5	piang5	p	iang	5	pʰiaŋ5	詞典、母語者表	
 症	通	U+75C7	zhin3	zh	in	3	tʃin3	詞典	
 症	通	U+75C7	zhin5	zh	in	5	tʃin5	母語者表	
-痊	通	U+75CA	cion2	c	ion	2	tsʰion2	母語者表	
+痊	通	U+75CA	cion2	c	ion	2	tsʰiɔn2	母語者表	
 痒	簡	U+75D2	rhong1	rh	ong	1	ʒɔŋ1	母語者表	
 痕	通	U+75D5	fin2	f	in	2	fin2	母語者表	
 痛	通	U+75DB	tung5	t	ung	5	tʰoŋ5	母語者表	
-痠	繁	U+75E0	son1	s	on	1	son1	母語者表	
+痠	繁	U+75E0	son1	s	on	1	sɔn1	母語者表	
 痢	通	U+75E2	li2	l	i	2	li2	詞典	
 痢	通	U+75E2	li5	l	i	5	li5	母語者表	
-痣	通	U+75E3	zhi5	zh	i	5	tʃʅ5	詞典	
+痣	通	U+75E3	zhii5	zh	ii	5	tʃʅ5	詞典	
 痰	通	U+75F0	tam2	t	am	2	tʰam2	詞典、母語者表	
 痴	簡	U+75F4	chei1	ch	ei	1	tʃʰei1	母語者表	
-痴	簡	U+75F4	chi1	ch	i	1	tʃʰʅ1	詞典	
+痴	簡	U+75F4	chii1	ch	ii	1	tʃʰʅ1	詞典	
 痹	通	U+75F9	bi5	b	i	5	pi5	詞典	
 痺	通	U+75FA	bi5	b	i	5	pi5	母語者表	
 瘋	繁	U+760B	fung1	f	ung	1	foŋ1	母語者表	
@@ -2760,7 +2760,7 @@
 瘧	繁	U+7627	ngiog7	ng	iog	7	ŋiɔk7	母語者表	
 療	繁	U+7642	liau2	l	iau	2	liau2	母語者表	
 癞	簡	U+765E	lad7	l	ad	7	lat7	詞典	
-癡	繁	U+7661	chi1	ch	i	1	tʃʰʅ1	詞典	
+癡	繁	U+7661	chii1	ch	ii	1	tʃʰʅ1	詞典	
 癡	繁	U+7661	chei1	ch	ei	1	tʃʰei1	母語者表	
 癢	繁	U+7662	rhong1	rh	ong	1	ʒɔŋ1	母語者表	
 癣	簡	U+7663	sien3	s	ien	3	sien3	詞典	
@@ -2796,7 +2796,7 @@
 监	簡	U+76D1	gam5	g	am	5	kam5	母語者表	
 盒	通	U+76D2	hab8	h	ab	8	hap8	母語者表	
 盔	通	U+76D4	kui1	k	ui	1	kʰui1	母語者表	
-盖	簡	U+76D6	goi5	g	oi	5	koi5	詞典、母語者表	附篇本字：勝過（音待考）、~子
+盖	簡	U+76D6	goi5	g	oi	5	kɔi5	詞典、母語者表	附篇本字：勝過（音待考）、~子
 盗	簡	U+76D7	tou5	t	ou	5	tʰou5	母語者表	
 盘	簡	U+76D8	pan2	p	an	2	pʰan2	詞典、母語者表	
 盛	通	U+76DB	shin5	sh	in	5	ʃin5	母語者表	
@@ -2816,7 +2816,7 @@
 盲	通	U+76F2	mang3	m	ang	3	maŋ3	詞典	~知
 盲	通	U+76F2	mou1	m	ou	1	mou1	母語者表	
 直	通	U+76F4	chid8	ch	id	8	tʃʰit8	詞典、母語者表	
-相	通	U+76F8	sion5	s	ion	5	sion5	詞典	~扮
+相	通	U+76F8	sion5	s	ion	5	siɔn5	詞典	~扮
 相	通	U+76F8	siong1	s	iong	1	siɔŋ1	詞典、母語者表	~爭、~信
 相	通	U+76F8	siong5	s	iong	5	siɔŋ5	詞典	~內、~變
 盼	通	U+76FC	pan5	p	an	5	pʰan5	母語者表	
@@ -2824,7 +2824,7 @@
 省	通	U+7701	sang3	s	ang	3	saŋ3	詞典、母語者表	~頭、~算
 省	通	U+7701	sen3	s	en	3	sen3	詞典、母語者表	~廣東
 眉	通	U+7709	mi2	m	i	2	mi2	母語者表	
-看	通	U+770B	kon5	k	on	5	kʰon5	詞典、母語者表	
+看	通	U+770B	kon5	k	on	5	kʰɔn5	詞典、母語者表	
 真	通	U+771F	zhin1	zh	in	1	tʃin1	詞典、母語者表	
 眠	通	U+7720	min2	m	in	2	min2	詞典、母語者表	
 眨	通	U+7728	shab7	sh	ab	7	ʃap7	母語者表	
@@ -2839,7 +2839,7 @@
 睁	簡	U+7741	zang1	z	ang	1	tsaŋ1	詞典	
 睏	繁	U+774F	kun5	k	un	5	kʰun5	詞典、母語者表	
 睜	繁	U+775C	zang1	z	ang	1	tsaŋ1	詞典	
-睡	通	U+7761	shoi5	sh	oi	5	ʃoi5	詞典、母語者表	
+睡	通	U+7761	shoi5	sh	oi	5	ʃɔi5	詞典、母語者表	
 督	通	U+7763	dug7	d	ug	7	tok7	詞典、母語者表	
 睦	通	U+7766	mug8	m	ug	8	mok8	母語者表	
 睫	通	U+776B	ci5	c	i	5	tsʰi5	母語者表	
@@ -2853,11 +2853,11 @@
 瞭	通	U+77AD	liau2	l	iau	2	liau2	母語者表	
 矇	繁	U+77C7	mung2	m	ung	2	moŋ2	母語者表	
 矛	通	U+77DB	mau2	m	au	2	mau2	母語者表	
-矣	通	U+77E3	rhi3	rh	i	3	ʒʅ3	母語者表	
+矣	通	U+77E3	rhii3	rh	ii	3	ʒʅ3	母語者表	
 知	通	U+77E5	di1	d	i	1	ti1	詞典、母語者表	
 矩	通	U+77E9	gi3	g	i	3	ki3	母語者表	
 矫	簡	U+77EB	giau3	g	iau	3	kiau3	母語者表	
-短	通	U+77ED	don3	d	on	3	ton3	詞典、母語者表	
+短	通	U+77ED	don3	d	on	3	tɔn3	詞典、母語者表	
 矮	通	U+77EE	ei3		ei	3	ei3	詞典、母語者表	
 矯	繁	U+77EF	giau3	g	iau	3	kiau3	母語者表	
 石	通	U+77F3	shag8	sh	ag	8	ʃak8	詞典、母語者表	
@@ -2868,7 +2868,7 @@
 砍	通	U+780D	kam3	k	am	3	kʰam3	詞典	
 研	通	U+7814	ngien1	ng	ien	1	ŋien1	詞典	
 研	通	U+7814	ngien2	ng	ien	2	ŋien2	母語者表	
-砖	簡	U+7816	zhon1	zh	on	1	tʃon1	詞典、母語者表	
+砖	簡	U+7816	zhon1	zh	on	1	tʃɔn1	詞典、母語者表	
 砚	簡	U+781A	rheen5	rh	een	5	ʒæn5	母語者表	
 砰	通	U+7830	bang3	b	ang	3	paŋ3	母語者表	
 砲	通	U+7832	pau5	p	au	5	pʰau5	母語者表	
@@ -2883,10 +2883,10 @@
 硯	繁	U+786F	rheen5	rh	een	5	ʒæn5	母語者表	
 硼	通	U+787C	pin2	p	in	2	pʰin2	母語者表	
 碌	通	U+788C	lug7	l	ug	7	lok7	母語者表	
-碍	簡	U+788D	ngoi5	ng	oi	5	ŋoi5	詞典	
+碍	簡	U+788D	ngoi5	ng	oi	5	ŋɔi5	詞典	
 碎	通	U+788E	sui5	s	ui	5	sui5	詞典、母語者表	
 碑	通	U+7891	bi1	b	i	1	pi1	詞典、母語者表	
-碓	通	U+7893	doi5	d	oi	5	toi5	詞典	
+碓	通	U+7893	doi5	d	oi	5	tɔi5	詞典	
 碗	通	U+7897	van3	v	an	3	van3	詞典、母語者表	
 碘	通	U+7898	dien3	d	ien	3	tien3	母語者表	
 碟	通	U+789F	teeb8	t	eeb	8	tʰæp8	母語者表	
@@ -2900,19 +2900,19 @@
 磁	通	U+78C1	cii2	c	ii	2	tsʰɿ2	母語者表	
 磅	通	U+78C5	bong2	b	ong	2	pɔŋ2	母語者表	
 磕	通	U+78D5	kab8	k	ab	8	kʰap8	母語者表	
-磚	繁	U+78DA	zhon1	zh	on	1	tʃon1	詞典、母語者表	
+磚	繁	U+78DA	zhon1	zh	on	1	tʃɔn1	詞典、母語者表	
 磨	通	U+78E8	mou2	m	ou	2	mou2	母語者表	
 磨	通	U+78E8	mou5	m	ou	5	mou5	詞典、母語者表	
 磺	通	U+78FA	vong2	v	ong	2	vɔŋ2	母語者表	
-礙	繁	U+7919	ngoi5	ng	oi	5	ŋoi5	詞典	
+礙	繁	U+7919	ngoi5	ng	oi	5	ŋɔi5	詞典	
 礤	通	U+7924	zai5	z	ai	5	tsai5	詞典	
 礫	繁	U+792B	lid8	l	id	8	lit8	母語者表	
-示	通	U+793A	shi5	sh	i	5	ʃʅ5	母語者表	
+示	通	U+793A	shii5	sh	ii	5	ʃʅ5	母語者表	
 礼	簡	U+793C	li1	l	i	1	li1	詞典	
 社	通	U+793E	sha1	sh	a	1	ʃa1	母語者表	
 祀	通	U+7940	sii5	s	ii	5	sɿ5	母語者表	
 祈	通	U+7948	ki2	k	i	2	kʰi2	母語者表	
-祉	通	U+7949	zhi3	zh	i	3	tʃʅ3	母語者表	
+祉	通	U+7949	zhii3	zh	ii	3	tʃʅ3	母語者表	
 祐	通	U+7950	rhiu5	rh	iu	5	ʒiu5	母語者表	
 祕	繁	U+7955	bi5	b	i	5	pi5	母語者表	
 祖	通	U+7956	zu3	z	u	3	tsu3	母語者表	
@@ -2935,14 +2935,14 @@
 福	通	U+798F	fug7	f	ug	7	fok7	詞典、母語者表	
 禪	繁	U+79AA	sham2	sh	am	2	ʃam2	母語者表	
 禮	繁	U+79AE	li1	l	i	1	li1	詞典	
-禹	通	U+79B9	rhi2	rh	i	2	ʒʅ2	母語者表	
+禹	通	U+79B9	rhii2	rh	ii	2	ʒʅ2	母語者表	
 禽	通	U+79BD	kim2	k	im	2	kʰim2	母語者表	
 禾	通	U+79BE	vou2	v	ou	2	vou2	詞典、母語者表	
 禿	繁	U+79BF	tud8	t	ud	8	tʰut8	母語者表	
 秀	通	U+79C0	siu5	s	iu	5	siu5	詞典、母語者表	
 私	通	U+79C1	sii1	s	ii	1	sɿ1	詞典、母語者表	
 秃	簡	U+79C3	tud8	t	ud	8	tʰut8	母語者表	
-秆	簡	U+79C6	gon3	g	on	3	kon3	母語者表	
+秆	簡	U+79C6	gon3	g	on	3	kɔn3	母語者表	
 秉	通	U+79C9	bin3	b	in	3	pin3	母語者表	
 秋	通	U+79CB	ciu1	c	iu	1	tsʰiu1	詞典、母語者表	
 种	簡	U+79CD	zhung3	zh	ung	3	tʃoŋ3	詞典、母語者表	
@@ -2957,14 +2957,14 @@
 秩	通	U+79E9	zhid7	zh	id	7	tʃit7	母語者表	
 积	簡	U+79EF	zid7	z	id	7	tsit7	詞典、母語者表	
 称	簡	U+79F0	chin1	ch	in	1	tʃʰin1	母語者表	
-移	通	U+79FB	rhi2	rh	i	2	ʒʅ2	母語者表	
+移	通	U+79FB	rhii2	rh	ii	2	ʒʅ2	母語者表	
 稀	通	U+7A00	xi1	x	i	1	çi1	母語者表	
-稅	繁	U+7A05	shoi5	sh	oi	5	ʃoi5	詞典、母語者表	
-稈	繁	U+7A08	gon3	g	on	3	kon3	母語者表	
+稅	繁	U+7A05	shoi5	sh	oi	5	ʃɔi5	詞典、母語者表	
+稈	繁	U+7A08	gon3	g	on	3	kɔn3	母語者表	
 程	通	U+7A0B	chin2	ch	in	2	tʃʰin2	母語者表	
 稍	通	U+7A0D	sau1	s	au	1	sau1	母語者表	
-税	簡	U+7A0E	shoi5	sh	oi	5	ʃoi5	詞典、母語者表	
-稚	通	U+7A1A	zhi5	zh	i	5	tʃʅ5	母語者表	
+税	簡	U+7A0E	shoi5	sh	oi	5	ʃɔi5	詞典、母語者表	
+稚	通	U+7A1A	zhii5	zh	ii	5	tʃʅ5	母語者表	
 稟	繁	U+7A1F	bin3	b	in	3	pin3	母語者表	
 稠	通	U+7A20	chu2	ch	u	2	tʃʰu2	母語者表	
 稣	簡	U+7A23	su1	s	u	1	su1	母語者表	
@@ -2989,7 +2989,7 @@
 穹	通	U+7A79	kiung2	k	iung	2	kʰioŋ2	母語者表	
 空	通	U+7A7A	gung1	g	ung	1	koŋ1	詞典	打~手
 空	通	U+7A7A	kung1	k	ung	1	kʰoŋ1	詞典、母語者表	~虧、~名
-穿	通	U+7A7F	chon1	ch	on	1	tʃʰon1	詞典、母語者表	~破
+穿	通	U+7A7F	chon1	ch	on	1	tʃʰɔn1	詞典、母語者表	~破
 突	通	U+7A81	tud8	t	ud	8	tʰut8	詞典、母語者表	
 窃	簡	U+7A83	ciab7	c	iab	7	tsʰiap7	母語者表	
 窄	通	U+7A84	zag7	z	ag	7	tsak7	母語者表	
@@ -3018,9 +3018,9 @@
 章	通	U+7AE0	zhong1	zh	ong	1	tʃɔŋ1	母語者表	
 竣	通	U+7AE3	zun5	z	un	5	tsun5	母語者表	
 童	通	U+7AE5	tung2	t	ung	2	tʰoŋ2	母語者表	
-端	通	U+7AEF	don1	d	on	1	ton1	母語者表	
+端	通	U+7AEF	don1	d	on	1	tɔn1	母語者表	
 竹	通	U+7AF9	zhug7	zh	ug	7	tʃok7	詞典、母語者表	
-竿	通	U+7AFF	gon1	g	on	1	kon1	母語者表	
+竿	通	U+7AFF	gon1	g	on	1	kɔn1	母語者表	
 笃	簡	U+7B03	dug7	d	ug	7	tok7	母語者表	
 笆	通	U+7B06	ba1	b	a	1	pa1	母語者表	
 笋	簡	U+7B0B	sun3	s	un	3	sun3	詞典、母語者表	
@@ -3059,7 +3059,7 @@
 箋	繁	U+7B8B	zien1	z	ien	1	tsien1	母語者表	
 箍	通	U+7B8D	gu1	g	u	1	ku1	母語者表	
 箏	繁	U+7B8F	zen1	z	en	1	tsen1	母語者表	
-算	通	U+7B97	son5	s	on	5	son5	詞典、母語者表	
+算	通	U+7B97	son5	s	on	5	sɔn5	詞典、母語者表	
 管	通	U+7BA1	guan3	g	uan	3	kuan3	詞典、母語者表	
 箩	簡	U+7BA9	lou2	l	ou	2	lou2	詞典、母語者表	
 箫	簡	U+7BAB	siau1	s	iau	1	siau1	母語者表	
@@ -3136,7 +3136,7 @@
 純	繁	U+7D14	chun2	ch	un	2	tʃʰun2	母語者表	
 純	繁	U+7D14	shun2	sh	un	2	ʃun2	詞典、母語者表	
 紗	繁	U+7D17	sa1	s	a	1	sa1	母語者表	
-紙	繁	U+7D19	zhi3	zh	i	3	tʃʅ3	詞典、母語者表	
+紙	繁	U+7D19	zhii3	zh	ii	3	tʃʅ3	詞典、母語者表	
 級	繁	U+7D1A	kib7	k	ib	7	kʰip7	詞典、母語者表	
 紛	繁	U+7D1B	fun1	f	un	1	fun1	母語者表	
 素	通	U+7D20	su5	s	u	5	su5	母語者表	
@@ -3185,7 +3185,7 @@
 緒	繁	U+7DD2	si5	s	i	5	si5	母語者表	
 線	繁	U+7DDA	sien5	s	ien	5	sien5	詞典、母語者表	
 緝	繁	U+7DDD	sib8	s	ib	8	sip8	母語者表	
-緞	繁	U+7DDE	ton5	t	on	5	tʰon5	母語者表	
+緞	繁	U+7DDE	ton5	t	on	5	tʰɔn5	母語者表	
 締	繁	U+7DE0	ti5	t	i	5	tʰi5	母語者表	
 緣	繁	U+7DE3	vien2	v	ien	2	vien2	詞典	
 緣	繁	U+7DE3	rheen2	rh	een	2	ʒæn2	母語者表	
@@ -3238,7 +3238,7 @@
 纶	簡	U+7EB6	guan1	g	uan	1	kuan1	母語者表	
 纶	簡	U+7EB6	lun2	l	un	2	lun2	母語者表	
 纷	簡	U+7EB7	fun1	f	un	1	fun1	母語者表	
-纸	簡	U+7EB8	zhi3	zh	i	3	tʃʅ3	詞典、母語者表	
+纸	簡	U+7EB8	zhii3	zh	ii	3	tʃʅ3	詞典、母語者表	
 纹	簡	U+7EB9	vun2	v	un	2	vun2	母語者表	
 纺	簡	U+7EBA	fong3	f	ong	3	fɔŋ3	母語者表	
 纺	簡	U+7EBA	piong3	p	iong	3	pʰiɔŋ3	母語者表	
@@ -3280,7 +3280,7 @@
 缅	簡	U+7F05	mien3	m	ien	3	mien3	母語者表	
 缆	簡	U+7F06	lam5	l	am	5	lam5	詞典	
 缉	簡	U+7F09	sib8	s	ib	8	sip8	母語者表	
-缎	簡	U+7F0E	ton5	t	on	5	tʰon5	母語者表	
+缎	簡	U+7F0E	ton5	t	on	5	tʰɔn5	母語者表	
 缓	簡	U+7F13	fan3	f	an	3	fan3	母語者表	
 缔	簡	U+7F14	ti5	t	i	5	tʰi5	母語者表	
 缕	簡	U+7F15	leu2	l	eu	2	leu2	母語者表	
@@ -3307,7 +3307,7 @@
 罢	簡	U+7F62	pa5	p	a	5	pʰa5	母語者表	
 罩	通	U+7F69	zau5	z	au	5	tsau5	詞典、母語者表	
 罪	通	U+7F6A	cui5	c	ui	5	tsʰui5	詞典、母語者表	
-置	通	U+7F6E	zhi5	zh	i	5	tʃʅ5	母語者表	
+置	通	U+7F6E	zhii5	zh	ii	5	tʃʅ5	母語者表	
 罰	繁	U+7F70	fad8	f	ad	8	fat8	詞典、母語者表	
 署	通	U+7F72	chu5	ch	u	5	tʃʰu5	母語者表	
 罵	繁	U+7F75	ma5	m	a	5	ma5	詞典、母語者表	~盡、~相
@@ -3324,19 +3324,19 @@
 羨	繁	U+7FA8	sien5	s	ien	5	sien5	母語者表	
 義	繁	U+7FA9	ngi5	ng	i	5	ŋi5	母語者表	
 羹	通	U+7FB9	gang1	g	ang	1	kaŋ1	詞典	
-羽	通	U+7FBD	rhi3	rh	i	3	ʒʅ3	母語者表	
+羽	通	U+7FBD	rhii3	rh	ii	3	ʒʅ3	母語者表	
 翁	通	U+7FC1	vung1	v	ung	1	voŋ1	母語者表	
 習	繁	U+7FD2	sib8	s	ib	8	sip8	母語者表	
 翘	簡	U+7FD8	xiau5	x	iau	5	çiau5	母語者表	
 翠	通	U+7FE0	cui5	c	ui	5	tsʰui5	母語者表	
 翡	通	U+7FE1	fui3	f	ui	3	fui3	母語者表	
-翰	通	U+7FF0	hon5	h	on	5	hon5	母語者表	
+翰	通	U+7FF0	hon5	h	on	5	hɔn5	母語者表	
 翹	繁	U+7FF9	xiau5	x	iau	5	çiau5	母語者表	
 翻	通	U+7FFB	fan1	f	an	1	fan1	詞典、母語者表	
 翼	通	U+7FFC	rhid8	rh	id	8	ʒit8	詞典、母語者表	
 老	通	U+8001	lou3	l	ou	3	lou3	詞典、母語者表	
 考	通	U+8003	kau3	k	au	3	kʰau3	詞典、母語者表	
-而	通	U+800C	rhi2	rh	i	2	ʒʅ2	母語者表	
+而	通	U+800C	rhii2	rh	ii	2	ʒʅ2	母語者表	
 耐	通	U+8010	nai5	n	ai	5	nai5	詞典、母語者表	
 耕	通	U+8015	gang1	g	ang	1	kaŋ1	母語者表	
 耗	通	U+8017	hou1	h	ou	1	hou1	母語者表	
@@ -3344,7 +3344,7 @@
 耙	通	U+8019	pa2	p	a	2	pʰa2	詞典、母語者表	
 耳	通	U+8033	ngi3	ng	i	3	ŋi3	詞典、母語者表	
 耶	通	U+8036	rha1	rh	a	1	ʒa1	母語者表	
-耻	簡	U+803B	chi3	ch	i	3	tʃʰʅ3	母語者表	
+耻	簡	U+803B	chii3	ch	ii	3	tʃʰʅ3	母語者表	
 耽	通	U+803D	dam1	d	am	1	tam1	母語者表	
 耿	通	U+803F	guen3	g	uen	3	kuen3	母語者表	
 聆	通	U+8046	lin2	l	in	2	lin2	母語者表	
@@ -3368,7 +3368,7 @@
 肉	通	U+8089	ngiug7	ng	iug	7	ŋiok7	詞典、母語者表	
 肖	通	U+8096	siau5	s	iau	5	siau5	母語者表	
 肚	通	U+809A	du3	d	u	3	tu3	詞典、母語者表	
-肝	通	U+809D	gon1	g	on	1	kon1	詞典、母語者表	
+肝	通	U+809D	gon1	g	on	1	kɔn1	詞典、母語者表	
 肠	簡	U+80A0	chong2	ch	ong	2	tʃʰɔŋ2	詞典、母語者表	
 股	通	U+80A1	gu3	g	u	3	ku3	母語者表	
 肢	通	U+80A2	gi1	g	i	1	ki1	母語者表	
@@ -3391,36 +3391,36 @@
 胃	通	U+80C3	vui3	v	ui	3	vui3	詞典、母語者表	
 胆	簡	U+80C6	dam3	d	am	3	tam3	詞典、母語者表	
 背	通	U+80CC	ba2	b	a	2	pa2	母語者表	
-背	通	U+80CC	boi5	b	oi	5	poi5	詞典、母語者表	
-背	通	U+80CC	poi5	p	oi	5	pʰoi5	母語者表	
-胎	通	U+80CE	toi1	t	oi	1	tʰoi1	詞典、母語者表	
+背	通	U+80CC	boi5	b	oi	5	pɔi5	詞典、母語者表	
+背	通	U+80CC	poi5	p	oi	5	pʰɔi5	母語者表	
+胎	通	U+80CE	toi1	t	oi	1	tʰɔi1	詞典、母語者表	
 胖	通	U+80D6	bang5	b	ang	5	paŋ5	母語者表	
-胚	通	U+80DA	poi1	p	oi	1	pʰoi1	詞典、母語者表	
+胚	通	U+80DA	poi1	p	oi	1	pʰɔi1	詞典、母語者表	
 胛	通	U+80DB	gab7	g	ab	7	kap7	詞典	
 胜	簡	U+80DC	shin5	sh	in	5	ʃin5	詞典、母語者表	
 胞	通	U+80DE	bau1	b	au	1	pau1	母語者表	
 胡	通	U+80E1	fu2	f	u	2	fu2	母語者表	
 胧	簡	U+80E7	lung2	l	ung	2	loŋ2	母語者表	
-胰	通	U+80F0	rhi2	rh	i	2	ʒʅ2	母語者表	
+胰	通	U+80F0	rhii2	rh	ii	2	ʒʅ2	母語者表	
 胱	通	U+80F1	gong1	g	ong	1	kɔŋ1	母語者表	
 胳	通	U+80F3	gied7	g	ied	7	kiet7	母語者表	
 胶	簡	U+80F6	gau1	g	au	1	kau1	母語者表	
 胸	通	U+80F8	xiung1	x	iung	1	çioŋ1	詞典、母語者表	
 能	通	U+80FD	nen2	n	en	2	nen2	母語者表	
-脂	通	U+8102	zhi1	zh	i	1	tʃʅ1	母語者表	
+脂	通	U+8102	zhii1	zh	ii	1	tʃʅ1	母語者表	
 脅	繁	U+8105	xiab7	x	iab	7	çiap7	母語者表	
 脅	繁	U+8105	xiab8	x	iab	8	çiap8	詞典	
 脆	通	U+8106	cei5	c	ei	5	tsʰei5	母語者表	
-脆	通	U+8106	cioi5	c	ioi	5	tsʰioi5	詞典	
+脆	通	U+8106	cioi5	c	ioi	5	tsʰiɔi5	詞典	
 脈	繁	U+8108	mag7	m	ag	7	mak7	詞典、母語者表	
 脉	簡	U+8109	mag7	m	ag	7	mak7	詞典、母語者表	
 脑	簡	U+8111	nou3	n	ou	3	nou3	詞典、母語者表	
 脓	簡	U+8113	nung2	n	ung	2	noŋ2	詞典、母語者表	
 脚	簡	U+811A	giog7	g	iog	7	kiɔk7	詞典、母語者表	
 脣	繁	U+8123	shun2	sh	un	2	ʃun2	母語者表	
-脫	繁	U+812B	tod7	t	od	7	tʰot7	詞典、母語者表	
+脫	繁	U+812B	tod7	t	od	7	tʰɔt7	詞典、母語者表	
 脯	通	U+812F	pu2	p	u	2	pʰu2	詞典、母語者表	
-脱	簡	U+8131	tod7	t	od	7	tʰot7	詞典、母語者表	
+脱	簡	U+8131	tod7	t	od	7	tʰɔt7	詞典、母語者表	
 脹	繁	U+8139	zhong5	zh	ong	5	tʃɔŋ5	詞典、母語者表	
 脾	通	U+813E	bi2	b	i	2	pi2	母語者表	
 腆	通	U+8146	teem1	t	eem	1	tʰæm1	母語者表	
@@ -3434,7 +3434,7 @@
 腥	通	U+8165	ciang5	c	iang	5	tsʰiaŋ5	母語者表	
 腦	繁	U+8166	nou3	n	ou	3	nou3	詞典、母語者表	
 腫	繁	U+816B	zhung3	zh	ung	3	tʃoŋ3	詞典、母語者表	
-腮	通	U+816E	soi1	s	oi	1	soi1	詞典、母語者表	
+腮	通	U+816E	soi1	s	oi	1	sɔi1	詞典、母語者表	
 腰	通	U+8170	rhau1	rh	au	1	ʒau1	詞典、母語者表	
 腳	繁	U+8173	giog7	g	iog	7	kiɔk7	詞典、母語者表	
 腸	繁	U+8178	chong2	ch	ong	2	tʃʰɔŋ2	詞典、母語者表	
@@ -3465,14 +3465,14 @@
 自	通	U+81EA	cid7	c	id	7	tsʰit7	母語者表	
 自	通	U+81EA	cii5	c	ii	5	tsʰɿ5	詞典	
 臭	通	U+81ED	chiu5	ch	iu	5	tʃʰiu5	詞典、母語者表	
-至	通	U+81F3	zhi5	zh	i	5	tʃʅ5	母語者表	
-致	通	U+81F4	zhi5	zh	i	5	tʃʅ5	母語者表	
-臺	繁	U+81FA	toi2	t	oi	2	tʰoi2	詞典、母語者表	
+至	通	U+81F3	zhii5	zh	ii	5	tʃʅ5	母語者表	
+致	通	U+81F4	zhii5	zh	ii	5	tʃʅ5	母語者表	
+臺	繁	U+81FA	toi2	t	oi	2	tʰɔi2	詞典、母語者表	
 臼	通	U+81FC	kiu1	k	iu	1	kʰiu1	母語者表	
 舀	通	U+8200	rhau3	rh	au	3	ʒau3	詞典、母語者表	效攝，應作 au
 舂	通	U+8202	zhung1	zh	ung	1	tʃoŋ1	母語者表	
 舅	通	U+8205	kiu1	k	iu	1	kʰiu1	詞典、母語者表	
-與	繁	U+8207	rhi2	rh	i	2	ʒʅ2	母語者表	
+與	繁	U+8207	rhii2	rh	ii	2	ʒʅ2	母語者表	
 興	繁	U+8208	xin1	x	in	1	çin1	詞典、母語者表	~時、~頭時
 興	繁	U+8208	xin3	x	in	3	çin3	詞典	~頭、~不肉
 舉	繁	U+8209	gi3	g	i	3	ki3	母語者表	
@@ -3490,7 +3490,7 @@
 般	通	U+822C	ban1	b	an	1	pan1	母語者表	
 舱	簡	U+8231	cong1	c	ong	1	tsʰɔŋ1	母語者表	
 舵	通	U+8235	tou5	t	ou	5	tʰou5	母語者表	
-船	通	U+8239	shon2	sh	on	2	ʃon2	詞典、母語者表	
+船	通	U+8239	shon2	sh	on	2	ʃɔn2	詞典、母語者表	
 艇	通	U+8247	tin2	t	in	2	tʰin2	母語者表	
 艙	繁	U+8259	cong1	c	ong	1	tsʰɔŋ1	母語者表	
 良	通	U+826F	liong2	l	iong	2	liɔŋ2	母語者表	
@@ -3515,7 +3515,7 @@
 芹	通	U+82B9	kiun2	k	iun	2	kʰiun2	母語者表	
 芽	通	U+82BD	nga2	ng	a	2	ŋa2	母語者表	
 苍	簡	U+82CD	cong1	c	ong	1	tsʰɔŋ1	母語者表	
-苔	通	U+82D4	toi2	t	oi	2	tʰoi2	母語者表	
+苔	通	U+82D4	toi2	t	oi	2	tʰɔi2	母語者表	
 苗	通	U+82D7	miau2	m	iau	2	miau2	詞典、母語者表	
 苛	通	U+82DB	kou1	k	ou	1	kʰou1	母語者表	
 苟	通	U+82DF	gieu3	g	ieu	3	kieu3	母語者表	
@@ -3562,7 +3562,7 @@
 菇	通	U+83C7	gu1	g	u	1	ku1	詞典	
 菊	通	U+83CA	kiug7	k	iug	7	kʰiok7	母語者表	
 菌	通	U+83CC	kiun2	k	iun	2	kʰiun2	母語者表	
-菜	通	U+83DC	coi5	c	oi	5	tsʰoi5	詞典、母語者表	
+菜	通	U+83DC	coi5	c	oi	5	tsʰɔi5	詞典、母語者表	
 菩	通	U+83E9	pu2	p	u	2	pʰu2	母語者表	
 華	繁	U+83EF	fa2	f	a	2	fa2	母語者表	
 菱	通	U+83F1	lin2	l	in	2	lin2	母語者表	
@@ -3585,7 +3585,7 @@
 著	通	U+8457	zhu5	zh	u	5	tʃu5	母語者表	
 著	通	U+8457	zhog7	zh	og	7	tʃɔk7	母語者表	
 著	通	U+8457	chog8	ch	og	8	tʃʰɔk8	母語者表	
-葛	通	U+845B	god7	g	od	7	kot7	母語者表	
+葛	通	U+845B	god7	g	od	7	kɔt7	母語者表	
 葡	通	U+8461	pu2	p	u	2	pʰu2	母語者表	
 董	通	U+8463	dung3	d	ung	3	toŋ3	母語者表	
 葫	通	U+846B	fu2	f	u	2	fu2	母語者表	
@@ -3595,7 +3595,7 @@
 蒂	通	U+8482	di5	d	i	5	ti5	詞典、母語者表	
 蒋	簡	U+848B	ziong3	z	iong	3	tsiɔŋ3	母語者表	
 蒙	通	U+8499	mung2	m	ung	2	moŋ2	詞典、母語者表	
-蒜	通	U+849C	son5	s	on	5	son5	詞典、母語者表	
+蒜	通	U+849C	son5	s	on	5	sɔn5	詞典、母語者表	
 蒲	通	U+84B2	pu2	p	u	2	pʰu2	詞典、母語者表	
 蒸	通	U+84B8	zhin1	zh	in	1	tʃin1	詞典、母語者表	
 蒼	繁	U+84BC	cong1	c	ong	1	tsʰɔŋ1	母語者表	
@@ -3606,7 +3606,7 @@
 蓆	繁	U+84C6	ciag8	c	iag	8	tsʰiak8	詞典、母語者表	
 蓉	通	U+84C9	rhung2	rh	ung	2	ʒoŋ2	母語者表	
 蓊	通	U+84CA	vung1	v	ung	1	voŋ1	母語者表	
-蓋	繁	U+84CB	goi5	g	oi	5	koi5	詞典、母語者表	附篇本字：勝過（音待考）、~子
+蓋	繁	U+84CB	goi5	g	oi	5	kɔi5	詞典、母語者表	附篇本字：勝過（音待考）、~子
 蓑	通	U+84D1	sou1	s	ou	1	sou1	母語者表	
 蓝	簡	U+84DD	lam2	l	am	2	lam2	詞典、母語者表	
 蓬	通	U+84EC	pang2	p	ang	2	pʰaŋ2	母語者表	
@@ -3687,7 +3687,7 @@
 蛻	繁	U+86FB	tui5	t	ui	5	tʰui5	母語者表	
 蛾	通	U+86FE	ngou2	ng	ou	2	ŋou2	母語者表	
 蜂	通	U+8702	pung1	p	ung	1	pʰoŋ1	詞典、母語者表	
-蜈	通	U+8708	ng3		ng	3	ŋ̩3	母語者表	
+蜈	通	U+8708	ng3		ng	3	ŋ̍3	母語者表	
 蜒	通	U+8712	rheen2	rh	een	2	ʒæn2	母語者表	
 蜕	簡	U+8715	tui5	t	ui	5	tʰui5	母語者表	
 蜘	通	U+8718	di1	d	i	1	ti1	母語者表	
@@ -3737,18 +3737,18 @@
 衝	繁	U+885D	cung1	c	ung	1	tsʰoŋ1	母語者表	
 衝	繁	U+885D	chung1	ch	ung	1	tʃʰoŋ1	詞典	~快速朝某一方
 衝	繁	U+885D	chung5	ch	ung	5	tʃʰoŋ5	詞典	一~氣
-衣	通	U+8863	rhi1	rh	i	1	ʒʅ1	母語者表	
+衣	通	U+8863	rhii1	rh	ii	1	ʒʅ1	母語者表	
 补	簡	U+8865	bu3	b	u	3	pu3	詞典、母語者表	
 表	通	U+8868	biau3	b	iau	3	piau3	詞典、母語者表	
 衫	通	U+886B	sam1	s	am	1	sam1	詞典、母語者表	
 衬	簡	U+886C	cen5	c	en	5	tsʰen5	詞典	
 衬	簡	U+886C	chin5	ch	in	5	tʃʰin5	母語者表	
 衰	通	U+8870	sui1	s	ui	1	sui1	詞典	
-衰	通	U+8870	coi1	c	oi	1	tsʰoi1	母語者表	
+衰	通	U+8870	coi1	c	oi	1	tsʰɔi1	母語者表	
 衷	通	U+8877	zhung1	zh	ung	1	tʃoŋ1	母語者表	
 袁	通	U+8881	rheen2	rh	een	2	ʒæn2	母語者表	
 袄	簡	U+8884	ou3		ou	3	ou3	詞典	
-袋	通	U+888B	toi5	t	oi	5	tʰoi5	詞典、母語者表	
+袋	通	U+888B	toi5	t	oi	5	tʰɔi5	詞典、母語者表	
 袍	通	U+888D	pau2	p	au	2	pʰau2	母語者表	
 袖	通	U+8896	ciu5	c	iu	5	tsʰiu5	詞典、母語者表	
 袜	簡	U+889C	mad7	m	ad	7	mat7	詞典、母語者表	
@@ -3768,7 +3768,7 @@
 裳	通	U+88F3	shong2	sh	ong	2	ʃɔŋ2	母語者表	
 裸	通	U+88F8	la3	l	a	3	la3	母語者表	
 裹	通	U+88F9	gou3	g	ou	3	kou3	母語者表	
-製	繁	U+88FD	zhi5	zh	i	5	tʃʅ5	母語者表	
+製	繁	U+88FD	zhii5	zh	ii	5	tʃʅ5	母語者表	
 褂	通	U+8902	gua5	g	ua	5	kua5	母語者表	
 複	繁	U+8907	fug8	f	ug	8	fok8	母語者表	
 褒	通	U+8912	bou1	b	ou	1	pou1	母語者表	
@@ -3792,7 +3792,7 @@
 規	繁	U+898F	gui1	g	ui	1	kui1	母語者表	
 覓	繁	U+8993	med7	m	ed	7	met7	詞典	
 覓	繁	U+8993	mi5	m	i	5	mi5	母語者表、推薦用字第1批	台灣客家語書寫推薦用字（第1批）#202；~蜆（仔）＝摸取河蜆
-視	繁	U+8996	shi5	sh	i	5	ʃʅ5	詞典、母語者表	
+視	繁	U+8996	shii5	sh	ii	5	ʃʅ5	詞典、母語者表	
 親	繁	U+89AA	cin1	c	in	1	tsʰin1	詞典、母語者表	
 親	繁	U+89AA	cin5	c	in	5	tsʰin5	母語者表	
 覺	繁	U+89BA	gog7	g	og	7	kɔk7	詞典	
@@ -3800,7 +3800,7 @@
 规	簡	U+89C4	gui1	g	ui	1	kui1	母語者表	
 觅	簡	U+89C5	med7	m	ed	7	met7	詞典	
 觅	簡	U+89C5	mi5	m	i	5	mi5	母語者表、推薦用字第1批	台灣客家語書寫推薦用字（第1批）#202；~蜆（仔）＝摸取河蜆
-视	簡	U+89C6	shi5	sh	i	5	ʃʅ5	詞典、母語者表	
+视	簡	U+89C6	shii5	sh	ii	5	ʃʅ5	詞典、母語者表	
 觉	簡	U+89C9	gog7	g	og	7	kɔk7	詞典	
 角	通	U+89D2	gog7	g	og	7	kɔk7	詞典、母語者表	
 解	通	U+89E3	gai3	g	ai	3	kai3	詞典、母語者表	~分開
@@ -3829,19 +3829,19 @@
 詞	繁	U+8A5E	cii2	c	ii	2	tsʰɿ2	母語者表	
 詠	繁	U+8A60	rhun3	rh	un	3	ʒun3	母語者表	
 詢	繁	U+8A62	sun2	s	un	2	sun2	母語者表	
-試	繁	U+8A66	chi5	ch	i	5	tʃʰʅ5	母語者表	
-詩	繁	U+8A69	shi1	sh	i	1	ʃʅ1	詞典、母語者表	
+試	繁	U+8A66	chii5	ch	ii	5	tʃʰʅ5	母語者表	
+詩	繁	U+8A69	shii1	sh	ii	1	ʃʅ1	詞典、母語者表	
 詭	繁	U+8A6D	gui3	g	ui	3	kui3	母語者表	
-詮	繁	U+8A6E	cion2	c	ion	2	tsʰion2	母語者表	
+詮	繁	U+8A6E	cion2	c	ion	2	tsʰiɔn2	母語者表	
 話	繁	U+8A71	fa5	f	a	5	fa5	詞典、母語者表	
 話	繁	U+8A71	va5	v	a	5	va5	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#283；勸~＝勸說
 該	繁	U+8A72	gai1	g	ai	1	kai1	詞典、母語者表	
 詳	繁	U+8A73	siong2	s	iong	2	siɔŋ2	母語者表	
 詹	通	U+8A79	zham1	zh	am	1	tʃam1	母語者表	
 誇	繁	U+8A87	kua1	k	ua	1	kʰua1	母語者表	
-誌	繁	U+8A8C	zhi5	zh	i	5	tʃʅ5	母語者表	
+誌	繁	U+8A8C	zhii5	zh	ii	5	tʃʅ5	母語者表	
 認	繁	U+8A8D	ngin5	ng	in	5	ŋin5	詞典、母語者表	
-誓	通	U+8A93	shi5	sh	i	5	ʃʅ5	母語者表	
+誓	通	U+8A93	shii5	sh	ii	5	ʃʅ5	母語者表	
 誕	繁	U+8A95	dan5	d	an	5	tan5	母語者表	
 語	繁	U+8A9E	ngi1	ng	i	1	ŋi1	母語者表	
 誠	繁	U+8AA0	shin2	sh	in	2	ʃin2	母語者表	
@@ -3850,7 +3850,7 @@
 誤	繁	U+8AA4	ngu5	ng	u	5	ŋu5	詞典、母語者表	
 誦	繁	U+8AA6	siung5	s	iung	5	sioŋ5	母語者表	
 誨	繁	U+8AA8	fui5	f	ui	5	fui5	母語者表	
-說	繁	U+8AAA	shod7	sh	od	7	ʃot7	母語者表	
+說	繁	U+8AAA	shod7	sh	od	7	ʃɔt7	母語者表	
 課	繁	U+8AB2	kou5	k	ou	5	kʰou5	母語者表	
 誼	繁	U+8ABC	ni2	n	i	2	ni2	母語者表	
 調	繁	U+8ABF	diau5	d	iau	5	tiau5	母語者表	
@@ -3912,13 +3912,13 @@
 诉	簡	U+8BC9	su5	s	u	5	su5	母語者表	
 诊	簡	U+8BCA	zhin1	zh	in	1	tʃin1	母語者表	
 词	簡	U+8BCD	cii2	c	ii	2	tsʰɿ2	母語者表	
-试	簡	U+8BD5	chi5	ch	i	5	tʃʰʅ5	母語者表	
-诗	簡	U+8BD7	shi1	sh	i	1	ʃʅ1	詞典、母語者表	
+试	簡	U+8BD5	chii5	ch	ii	5	tʃʰʅ5	母語者表	
+诗	簡	U+8BD7	shii1	sh	ii	1	ʃʅ1	詞典、母語者表	
 诚	簡	U+8BDA	shin2	sh	in	2	ʃin2	母語者表	
 话	簡	U+8BDD	fa5	f	a	5	fa5	詞典、母語者表	
 话	簡	U+8BDD	va5	v	a	5	va5	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#283；勸~＝勸說
 诞	簡	U+8BDE	dan5	d	an	5	tan5	母語者表	
-诠	簡	U+8BE0	cion2	c	ion	2	tsʰion2	母語者表	
+诠	簡	U+8BE0	cion2	c	ion	2	tsʰiɔn2	母語者表	
 诡	簡	U+8BE1	gui3	g	ui	3	kui3	母語者表	
 询	簡	U+8BE2	sun2	s	un	2	sun2	母語者表	
 该	簡	U+8BE5	gai1	g	ai	1	kai1	詞典、母語者表	
@@ -3928,7 +3928,7 @@
 语	簡	U+8BED	ngi1	ng	i	1	ŋi1	母語者表	
 误	簡	U+8BEF	ngu5	ng	u	5	ŋu5	詞典、母語者表	
 诲	簡	U+8BF2	fui5	f	ui	5	fui5	母語者表	
-说	簡	U+8BF4	shod7	sh	od	7	ʃot7	母語者表	
+说	簡	U+8BF4	shod7	sh	od	7	ʃɔt7	母語者表	
 诵	簡	U+8BF5	siung5	s	iung	5	sioŋ5	母語者表	
 请	簡	U+8BF7	ciang3	c	iang	3	tsʰiaŋ3	詞典、母語者表	
 诸	簡	U+8BF8	zhu1	zh	u	1	tʃu1	母語者表	
@@ -3966,7 +3966,7 @@
 豚	通	U+8C5A	tun2	t	un	2	tʰun2	母語者表	
 象	通	U+8C61	siong5	s	iong	5	siɔŋ5	母語者表	
 豪	通	U+8C6A	hou2	h	ou	2	hou2	母語者表	
-豫	通	U+8C6B	rhi5	rh	i	5	ʒʅ5	母語者表	
+豫	通	U+8C6B	rhii5	rh	ii	5	ʒʅ5	母語者表	
 豬	繁	U+8C6C	zhu1	zh	u	1	tʃu1	詞典、母語者表	
 豹	通	U+8C79	bau5	b	au	5	pau5	母語者表	
 貂	通	U+8C82	diau1	d	iau	1	tiau1	母語者表	
@@ -3989,7 +3989,7 @@
 貴	繁	U+8CB4	gui5	g	ui	5	kui5	詞典、母語者表	
 貶	繁	U+8CB6	bien3	b	ien	3	pien3	母語者表	
 買	繁	U+8CB7	mai1	m	ai	1	mai1	詞典、母語者表	
-貸	繁	U+8CB8	toi5	t	oi	5	tʰoi5	母語者表	
+貸	繁	U+8CB8	toi5	t	oi	5	tʰɔi5	母語者表	
 費	繁	U+8CBB	fui5	f	ui	5	fui5	詞典、母語者表	
 貼	繁	U+8CBC	deeb7	d	eeb	7	tæp7	詞典	~對聯
 貼	繁	U+8CBC	teeb7	t	eeb	7	tʰæp7	詞典、母語者表	~（1）補
@@ -4004,7 +4004,7 @@
 賓	繁	U+8CD3	bin1	b	in	1	pin1	母語者表	
 賜	繁	U+8CDC	su5	s	u	5	su5	母語者表	
 賞	繁	U+8CDE	shong3	sh	ong	3	ʃɔŋ3	詞典、母語者表	
-賠	繁	U+8CE0	poi2	p	oi	2	pʰoi2	詞典、母語者表	
+賠	繁	U+8CE0	poi2	p	oi	2	pʰɔi2	詞典、母語者表	
 賢	繁	U+8CE2	xien2	x	ien	2	çien2	詞典、母語者表	
 賣	繁	U+8CE3	mai5	m	ai	5	mai5	詞典、母語者表	
 賤	繁	U+8CE4	cien5	c	ien	5	tsʰien5	詞典、母語者表	
@@ -4013,10 +4013,10 @@
 賬	繁	U+8CEC	zhong5	zh	ong	5	tʃɔŋ5	詞典、母語者表	
 賭	繁	U+8CED	du3	d	u	3	tu3	詞典、母語者表	
 賴	繁	U+8CF4	lai5	l	ai	5	lai5	詞典、母語者表	
-賺	繁	U+8CFA	con5	c	on	5	tsʰon5	詞典、母語者表	
+賺	繁	U+8CFA	con5	c	on	5	tsʰɔn5	詞典、母語者表	
 購	繁	U+8CFC	gieu1	g	ieu	1	kieu1	母語者表	
-賽	繁	U+8CFD	soi3	s	oi	3	soi3	詞典	
-賽	繁	U+8CFD	coi5	c	oi	5	tsʰoi5	母語者表	
+賽	繁	U+8CFD	soi3	s	oi	3	sɔi3	詞典	
+賽	繁	U+8CFD	coi5	c	oi	5	tsʰɔi5	母語者表	
 贊	繁	U+8D0A	zan5	z	an	5	tsan5	母語者表	
 贏	繁	U+8D0F	rhang2	rh	ang	2	ʒaŋ2	詞典、母語者表	
 贖	繁	U+8D16	shug8	sh	ug	8	ʃok8	母語者表	
@@ -4043,7 +4043,7 @@
 贴	簡	U+8D34	deeb7	d	eeb	7	tæp7	詞典	~對聯
 贴	簡	U+8D34	teeb7	t	eeb	7	tʰæp7	詞典、母語者表	~（1）補
 贵	簡	U+8D35	gui5	g	ui	5	kui5	詞典、母語者表	
-贷	簡	U+8D37	toi5	t	oi	5	tʰoi5	母語者表	
+贷	簡	U+8D37	toi5	t	oi	5	tʰɔi5	母語者表	
 贸	簡	U+8D38	miau3	m	iau	3	miau3	母語者表	
 费	簡	U+8D39	fui5	f	ui	5	fui5	詞典、母語者表	
 贺	簡	U+8D3A	hou5	h	ou	5	hou5	母語者表	
@@ -4058,11 +4058,11 @@
 赎	簡	U+8D4E	shug8	sh	ug	8	ʃok8	母語者表	
 赏	簡	U+8D4F	shong3	sh	ong	3	ʃɔŋ3	詞典、母語者表	
 赐	簡	U+8D50	su5	s	u	5	su5	母語者表	
-赔	簡	U+8D54	poi2	p	oi	2	pʰoi2	詞典、母語者表	
+赔	簡	U+8D54	poi2	p	oi	2	pʰɔi2	詞典、母語者表	
 赖	簡	U+8D56	lai5	l	ai	5	lai5	詞典、母語者表	
-赚	簡	U+8D5A	con5	c	on	5	tsʰon5	詞典、母語者表	
-赛	簡	U+8D5B	soi3	s	oi	3	soi3	詞典	
-赛	簡	U+8D5B	coi5	c	oi	5	tsʰoi5	母語者表	
+赚	簡	U+8D5A	con5	c	on	5	tsʰɔn5	詞典、母語者表	
+赛	簡	U+8D5B	soi3	s	oi	3	sɔi3	詞典	
+赛	簡	U+8D5B	coi5	c	oi	5	tsʰɔi5	母語者表	
 赞	簡	U+8D5E	zan5	z	an	5	tsan5	母語者表	
 赢	簡	U+8D62	rhang2	rh	ang	2	ʒaŋ2	詞典、母語者表	
 赤	通	U+8D64	chag7	ch	ag	7	tʃʰak7	詞典、母語者表	
@@ -4071,20 +4071,20 @@
 走	通	U+8D70	zeu3	z	eu	3	tseu3	詞典、母語者表	~味、~樣
 赴	通	U+8D74	fu5	f	u	5	fu5	母語者表	
 赵	簡	U+8D75	chau5	ch	au	5	tʃʰau5	母語者表	效攝，應作 au
-赶	簡	U+8D76	gon3	g	on	3	kon3	詞典	
 赶	簡	U+8D76	guan3	g	uan	3	kuan3	母語者表	
+赶	簡	U+8D76	gon3	g	on	3	kɔn3	詞典	
 起	通	U+8D77	ki3	k	i	3	kʰi3	詞典、母語者表	
 趁	通	U+8D81	chin3	ch	in	3	tʃʰin3	母語者表	
 超	通	U+8D85	chau1	ch	au	1	tʃʰau1	詞典、母語者表	效攝，應作 au
 越	通	U+8D8A	rheed7	rh	eed	7	ʒæt7	母語者表	
 趋	簡	U+8D8B	ci1	c	i	1	tsʰi1	母語者表	
-趕	繁	U+8D95	gon3	g	on	3	kon3	詞典	
 趕	繁	U+8D95	guan3	g	uan	3	kuan3	母語者表	
+趕	繁	U+8D95	gon3	g	on	3	kɔn3	詞典	
 趙	繁	U+8D99	chau5	ch	au	5	tʃʰau5	母語者表	效攝，應作 au
 趣	通	U+8DA3	ci5	c	i	5	tsʰi5	詞典、母語者表	
 趨	繁	U+8DA8	ci1	c	i	1	tsʰi1	母語者表	
 足	通	U+8DB3	ziug7	z	iug	7	tsiok7	詞典、母語者表	
-趾	通	U+8DBE	zhi3	zh	i	3	tʃʅ3	母語者表	
+趾	通	U+8DBE	zhii3	zh	ii	3	tʃʅ3	母語者表	
 跃	簡	U+8DC3	ciog7	c	iog	7	tsʰiɔk7	母語者表	
 跋	通	U+8DCB	bag7	b	ag	7	pak7	母語者表	
 跌	通	U+8DCC	deed7	d	eed	7	tæt7	詞典、母語者表	
@@ -4131,12 +4131,12 @@
 軍	繁	U+8ECD	giun1	g	iun	1	kiun1	母語者表	
 軒	繁	U+8ED2	xien1	x	ien	1	çien1	母語者表	
 軛	繁	U+8EDB	ag7		ag	7	ak7	詞典	
-軟	繁	U+8EDF	ngion1	ng	ion	1	ŋion1	詞典、母語者表	~教、~門
+軟	繁	U+8EDF	ngion1	ng	ion	1	ŋiɔn1	詞典、母語者表	~教、~門
 軟	繁	U+8EDF	ngiong1	ng	iong	1	ŋiɔŋ1	詞典	~靠
 軸	繁	U+8EF8	chug8	ch	ug	8	tʃʰok8	詞典、母語者表	
 較	繁	U+8F03	gau3	g	au	3	kau3	母語者表	
 載	繁	U+8F09	zai3	z	ai	3	tsai3	母語者表	
-載	繁	U+8F09	zoi5	z	oi	5	tsoi5	詞典	
+載	繁	U+8F09	zoi5	z	oi	5	tsɔi5	詞典	
 輋	繁	U+8F0B	cia2	c	ia	2	tsʰia2	詞典	
 輒	繁	U+8F12	ziab8	z	iab	8	tsiap8	母語者表	
 輓	繁	U+8F13	van3	v	an	3	van3	母語者表	
@@ -4151,23 +4151,23 @@
 輸	繁	U+8F38	shu1	sh	u	1	ʃu1	詞典、母語者表	
 輻	繁	U+8F3B	fug7	f	ug	7	fok7	母語者表	
 輾	繁	U+8F3E	ngien1	ng	ien	1	ŋien1	母語者表	
-轄	繁	U+8F44	hod7	h	od	7	hot7	母語者表	
-轉	繁	U+8F49	zhon3	zh	on	3	tʃon3	詞典、母語者表	
+轄	繁	U+8F44	hod7	h	od	7	hɔt7	母語者表	
+轉	繁	U+8F49	zhon3	zh	on	3	tʃɔn3	詞典、母語者表	
 轎	繁	U+8F4E	kiau5	k	iau	5	kʰiau5	詞典、母語者表	
 车	簡	U+8F66	cha1	ch	a	1	tʃʰa1	詞典、母語者表	
 轧	簡	U+8F67	ngad8	ng	ad	8	ŋat8	母語者表	
 轨	簡	U+8F68	gui3	g	ui	3	kui3	母語者表	
 轩	簡	U+8F69	xien1	x	ien	1	çien1	母語者表	
-转	簡	U+8F6C	zhon3	zh	on	3	tʃon3	詞典、母語者表	
+转	簡	U+8F6C	zhon3	zh	on	3	tʃɔn3	詞典、母語者表	
 轭	簡	U+8F6D	ag7		ag	7	ak7	詞典	
 轮	簡	U+8F6E	liun2	l	iun	2	liun2	詞典	~照
 轮	簡	U+8F6E	lun2	l	un	2	lun2	詞典、母語者表	~子
-软	簡	U+8F6F	ngion1	ng	ion	1	ŋion1	詞典、母語者表	~教、~門
+软	簡	U+8F6F	ngion1	ng	ion	1	ŋiɔn1	詞典、母語者表	~教、~門
 软	簡	U+8F6F	ngiong1	ng	iong	1	ŋiɔŋ1	詞典	~靠
 轴	簡	U+8F74	chug8	ch	ug	8	tʃʰok8	詞典、母語者表	
 轻	簡	U+8F7B	kiang1	k	iang	1	kʰiaŋ1	詞典、母語者表	
 载	簡	U+8F7D	zai3	z	ai	3	tsai3	母語者表	
-载	簡	U+8F7D	zoi5	z	oi	5	tsoi5	詞典	
+载	簡	U+8F7D	zoi5	z	oi	5	tsɔi5	詞典	
 轿	簡	U+8F7F	kiau5	k	iau	5	kʰiau5	詞典、母語者表	
 较	簡	U+8F83	gau3	g	au	3	kau3	母語者表	
 辄	簡	U+8F84	ziab8	z	iab	8	tsiap8	母語者表	
@@ -4178,7 +4178,7 @@
 辐	簡	U+8F90	fug7	f	ug	7	fok7	母語者表	
 辑	簡	U+8F91	sib8	s	ib	8	sip8	母語者表	
 输	簡	U+8F93	shu1	sh	u	1	ʃu1	詞典、母語者表	
-辖	簡	U+8F96	hod7	h	od	7	hot7	母語者表	
+辖	簡	U+8F96	hod7	h	od	7	hɔt7	母語者表	
 辗	簡	U+8F97	ngien1	ng	ien	1	ŋien1	母語者表	
 辛	通	U+8F9B	sin1	s	in	1	sin1	母語者表	
 辜	通	U+8F9C	gu1	g	u	1	ku1	母語者表	
@@ -4212,7 +4212,7 @@
 远	簡	U+8FDC	vien3	v	ien	3	vien3	詞典、母語者表	
 违	簡	U+8FDD	vui2	v	ui	2	vui2	母語者表	
 连	簡	U+8FDE	lien2	l	ien	2	lien2	詞典、母語者表	
-迟	簡	U+8FDF	chi2	ch	i	2	tʃʰʅ2	詞典、母語者表	
+迟	簡	U+8FDF	chii2	ch	ii	2	tʃʰʅ2	詞典、母語者表	
 迦	通	U+8FE6	ga1	g	a	1	ka1	母語者表	
 迪	通	U+8FEA	tid8	t	id	8	tʰit8	母語者表	
 迫	通	U+8FEB	bed7	b	ed	7	pet7	母語者表	
@@ -4229,7 +4229,7 @@
 适	簡	U+9002	shid7	sh	id	7	ʃit7	詞典	
 逃	通	U+9003	tou2	t	ou	2	tʰou2	詞典、母語者表	
 逆	通	U+9006	ngiag8	ng	iag	8	ŋiak8	詞典、母語者表	
-选	簡	U+9009	sion3	s	ion	3	sion3	詞典、母語者表	
+选	簡	U+9009	sion3	s	ion	3	siɔn3	詞典、母語者表	
 逍	通	U+900D	siau1	s	iau	1	siau1	母語者表	
 透	通	U+900F	teu5	t	eu	5	tʰeu5	詞典、母語者表	
 逐	通	U+9010	dag7	d	ag	7	tak7	母語者表	
@@ -4248,7 +4248,7 @@
 逵	通	U+9035	kui2	k	ui	2	kʰui2	母語者表	
 逸	通	U+9038	rhid8	rh	id	8	ʒit8	母語者表	
 逼	通	U+903C	bid7	b	id	7	pit7	母語者表	
-逾	通	U+903E	rhi2	rh	i	2	ʒʅ2	母語者表	
+逾	通	U+903E	rhii2	rh	ii	2	ʒʅ2	母語者表	
 遁	通	U+9041	tun3	t	un	3	tʰun3	母語者表	
 遂	通	U+9042	sui5	s	ui	5	sui5	詞典	
 遇	通	U+9047	ngi5	ng	i	5	ŋi5	詞典、母語者表	
@@ -4256,7 +4256,7 @@
 運	繁	U+904B	rhun5	rh	un	5	ʒun5	詞典、母語者表	
 遍	通	U+904D	bien5	b	ien	5	pien5	母語者表	
 過	繁	U+904E	gou5	g	ou	5	kou5	詞典、母語者表	
-遏	通	U+904F	od7		od	7	ot7	母語者表	
+遏	通	U+904F	od7		od	7	ɔt7	母語者表	
 道	通	U+9053	tou5	t	ou	5	tʰou5	詞典、母語者表	
 達	繁	U+9054	tad8	t	ad	8	tʰat8	母語者表	
 違	繁	U+9055	vui2	v	ui	2	vui2	母語者表	
@@ -4270,11 +4270,11 @@
 適	繁	U+9069	shid7	sh	id	7	ʃit7	詞典	
 遭	通	U+906D	zou1	z	ou	1	tsou1	母語者表	
 遮	通	U+906E	zha1	zh	a	1	tʃa1	詞典、母語者表	
-遲	繁	U+9072	chi2	ch	i	2	tʃʰʅ2	詞典、母語者表	
+遲	繁	U+9072	chii2	ch	ii	2	tʃʰʅ2	詞典、母語者表	
 遴	通	U+9074	lin2	l	in	2	lin2	母語者表	
 遵	通	U+9075	zun1	z	un	1	tsun1	母語者表	
 遷	繁	U+9077	cien1	c	ien	1	tsʰien1	母語者表	
-選	繁	U+9078	sion3	s	ion	3	sion3	詞典、母語者表	
+選	繁	U+9078	sion3	s	ion	3	siɔn3	詞典、母語者表	
 遺	繁	U+907A	vui2	v	ui	2	vui2	母語者表	
 遼	繁	U+907C	liau2	l	iau	2	liau2	母語者表	
 遽	通	U+907D	giag7	g	iag	7	kiak7	母語者表	
@@ -4321,7 +4321,7 @@
 酱	簡	U+9171	ziong5	z	iong	5	tsiɔŋ5	母語者表	
 酵	通	U+9175	gau5	g	au	5	kau5	母語者表	
 酷	通	U+9177	kug8	k	ug	8	kʰok8	母語者表	
-酸	通	U+9178	son1	s	on	1	son1	詞典、母語者表	
+酸	通	U+9178	son1	s	on	1	sɔn1	詞典、母語者表	
 醃	繁	U+9183	am1		am	1	am1	母語者表	
 醇	通	U+9187	shun2	sh	un	2	ʃun2	母語者表	
 醉	通	U+9189	zui5	z	ui	5	tsui5	詞典、母語者表	
@@ -4330,7 +4330,7 @@
 醒	通	U+9192	siang3	s	iang	3	siaŋ3	詞典	~分、~看
 醒	通	U+9192	ciang3	c	iang	3	tsʰiaŋ3	母語者表	
 醜	繁	U+919C	chiu3	ch	iu	3	tʃʰiu3	詞典、母語者表	
-醫	繁	U+91AB	rhi1	rh	i	1	ʒʅ1	詞典	
+醫	繁	U+91AB	rhii1	rh	ii	1	ʒʅ1	詞典	
 醬	繁	U+91AC	ziong5	z	iong	5	tsiɔŋ5	母語者表	
 采	通	U+91C7	cai3	c	ai	3	tsʰai3	母語者表	
 里	通	U+91CC	li1	l	i	1	li1	母語者表	
@@ -4359,10 +4359,10 @@
 銀	繁	U+9280	ngiun2	ng	iun	2	ŋiun2	詞典、母語者表	
 銃	繁	U+9283	chung5	ch	ung	5	tʃʰoŋ5	詞典	
 銅	繁	U+9285	tung2	t	ung	2	tʰoŋ2	詞典、母語者表	
-銓	繁	U+9293	cion2	c	ion	2	tsʰion2	母語者表	
+銓	繁	U+9293	cion2	c	ion	2	tsʰiɔn2	母語者表	
 銘	繁	U+9298	men2	m	en	2	men2	母語者表	
 銜	繁	U+929C	ham2	h	am	2	ham2	母語者表	
-銲	通	U+92B2	hon5	h	on	5	hon5	母語者表	
+銲	通	U+92B2	hon5	h	on	5	hɔn5	母語者表	
 銳	繁	U+92B3	rhui5	rh	ui	5	ʒui5	母語者表	
 銷	繁	U+92B7	siau1	s	iau	1	siau1	詞典、母語者表	
 鋒	繁	U+92D2	fung1	f	ung	1	foŋ1	詞典、母語者表	
@@ -4398,7 +4398,7 @@
 鐵	繁	U+9435	teed7	t	eed	7	tʰæt7	詞典、母語者表	
 鑊	繁	U+944A	vog8	v	og	8	vɔk8	詞典	
 鑼	繁	U+947C	lou2	l	ou	2	lou2	母語者表	
-鑽	繁	U+947D	zon5	z	on	5	tson5	詞典	
+鑽	繁	U+947D	zon5	z	on	5	tsɔn5	詞典	
 鑿	繁	U+947F	cam5	c	am	5	tsʰam5	詞典	~有字
 鑿	繁	U+947F	cog8	c	og	8	tsʰɔk8	詞典	~lung①
 针	簡	U+9488	zhim1	zh	im	1	tʃim1	詞典、母語者表	
@@ -4415,12 +4415,12 @@
 钱	簡	U+94B1	cien2	c	ien	2	tsʰien2	詞典、母語者表	
 钳	簡	U+94B3	kiam2	k	iam	2	kʰiam2	詞典、母語者表	
 钵	簡	U+94B5	bad7	b	ad	7	pat7	母語者表	
-钻	簡	U+94BB	zon5	z	on	5	tson5	詞典	
+钻	簡	U+94BB	zon5	z	on	5	tsɔn5	詞典	
 铁	簡	U+94C1	teed7	t	eed	7	tʰæt7	詞典、母語者表	
 铃	簡	U+94C3	liang1	l	iang	1	liaŋ1	母語者表	
 铅	簡	U+94C5	kien1	k	ien	1	kʰien1	母語者表	
 铜	簡	U+94DC	tung2	t	ung	2	tʰoŋ2	詞典、母語者表	
-铨	簡	U+94E8	cion2	c	ion	2	tsʰion2	母語者表	
+铨	簡	U+94E8	cion2	c	ion	2	tsʰiɔn2	母語者表	
 铭	簡	U+94ED	men2	m	en	2	men2	母語者表	
 铲	簡	U+94F2	can3	c	an	3	tsʰan3	母語者表	
 铳	簡	U+94F3	chung5	ch	ung	5	tʃʰoŋ5	詞典	
@@ -4457,10 +4457,10 @@
 长	簡	U+957F	chong2	ch	ong	2	tʃʰɔŋ2	詞典、母語者表	~命、~頭
 門	繁	U+9580	mun2	m	un	2	mun2	詞典、母語者表	~入、~斷
 門	繁	U+9580	mun3	m	un	3	mun3	詞典	擺~面
-閂	繁	U+9582	con1	c	on	1	tsʰon1	詞典	
+閂	繁	U+9582	con1	c	on	1	tsʰɔn1	詞典	
 閃	繁	U+9583	sham3	sh	am	3	ʃam3	詞典、母語者表	
 閉	繁	U+9589	bi5	b	i	5	pi5	詞典、母語者表	
-開	繁	U+958B	koi1	k	oi	1	kʰoi1	詞典、母語者表	
+開	繁	U+958B	koi1	k	oi	1	kʰɔi1	詞典、母語者表	
 閏	繁	U+958F	rhun5	rh	un	5	ʒun5	母語者表	
 閒	繁	U+9592	han2	h	an	2	han2	母語者表	
 閒	繁	U+9592	heen2	h	een	2	hæn2	詞典	
@@ -4479,7 +4479,7 @@
 關	繁	U+95DC	guan1	g	uan	1	kuan1	詞典、母語者表	
 门	簡	U+95E8	mun2	m	un	2	mun2	詞典、母語者表	~入、~斷
 门	簡	U+95E8	mun3	m	un	3	mun3	詞典	擺~面
-闩	簡	U+95E9	con1	c	on	1	tsʰon1	詞典	
+闩	簡	U+95E9	con1	c	on	1	tsʰɔn1	詞典	
 闪	簡	U+95EA	sham3	sh	am	3	ʃam3	詞典、母語者表	
 闭	簡	U+95ED	bi5	b	i	5	pi5	詞典、母語者表	
 问	簡	U+95EE	mun5	m	un	5	mun5	詞典、母語者表	
@@ -4504,7 +4504,7 @@
 队	簡	U+961F	chui5	ch	ui	5	tʃʰui5	母語者表	
 队	簡	U+961F	tui3	t	ui	3	tʰui3	詞典	
 阡	通	U+9621	cien1	c	ien	1	tsʰien1	母語者表	
-阮	通	U+962E	ngion1	ng	ion	1	ŋion1	母語者表	
+阮	通	U+962E	ngion1	ng	ion	1	ŋiɔn1	母語者表	
 防	通	U+9632	fong2	f	ong	2	fɔŋ2	詞典、母語者表	
 阳	簡	U+9633	rhong2	rh	ong	2	ʒɔŋ2	母語者表	
 阴	簡	U+9634	rhim1	rh	im	1	ʒim1	詞典、母語者表	
@@ -4568,7 +4568,7 @@
 雅	通	U+96C5	nga3	ng	a	3	ŋa3	母語者表	
 集	通	U+96C6	sib8	s	ib	8	sip8	母語者表	
 雇	簡	U+96C7	gu5	g	u	5	ku5	母語者表	
-雉	通	U+96C9	chi1	ch	i	1	tʃʰʅ1	詞典	
+雉	通	U+96C9	chii1	ch	ii	1	tʃʰʅ1	詞典	
 雌	通	U+96CC	cii2	c	ii	2	tsʰɿ2	母語者表	
 雍	通	U+96CD	rhung1	rh	ung	1	ʒoŋ1	母語者表	
 雕	通	U+96D5	diau1	d	iau	1	tiau1	母語者表	
@@ -4615,7 +4615,7 @@
 靴	通	U+9774	xiau1	x	iau	1	çiau1	母語者表	
 靶	通	U+9776	ba3	b	a	3	pa3	詞典、母語者表	
 鞋	通	U+978B	hei2	h	ei	2	hei2	詞典、母語者表	
-鞍	通	U+978D	on1		on	1	on1	母語者表	
+鞍	通	U+978D	on1		on	1	ɔn1	母語者表	
 鞏	繁	U+978F	gung3	g	ung	3	koŋ3	母語者表	
 鞠	通	U+97A0	kiug7	k	iug	7	kʰiok7	詞典、母語者表	附篇本字：飼養（kiuk①）
 韌	繁	U+97CC	ngiun5	ng	iun	5	ŋiun5	詞典、母語者表	
@@ -4632,7 +4632,7 @@
 須	繁	U+9808	si1	s	i	1	si1	母語者表	
 頌	繁	U+980C	siung5	s	iung	5	sioŋ5	母語者表	
 預	繁	U+9810	rhu5	rh	u	5	ʒu5	詞典	
-預	繁	U+9810	rhi5	rh	i	5	ʒʅ5	母語者表	
+預	繁	U+9810	rhii5	rh	ii	5	ʒʅ5	母語者表	
 頑	繁	U+9811	nguan2	ng	uan	2	ŋuan2	詞典、母語者表	
 頒	繁	U+9812	ban1	b	an	1	pan1	母語者表	
 頓	繁	U+9813	dun3	d	un	3	tun3	詞典、母語者表	
@@ -4662,7 +4662,7 @@
 颁	簡	U+9881	ban1	b	an	1	pan1	母語者表	
 颂	簡	U+9882	siung5	s	iung	5	sioŋ5	母語者表	
 预	簡	U+9884	rhu5	rh	u	5	ʒu5	詞典	
-预	簡	U+9884	rhi5	rh	i	5	ʒʅ5	母語者表	
+预	簡	U+9884	rhii5	rh	ii	5	ʒʅ5	母語者表	
 领	簡	U+9886	liang1	l	iang	1	liaŋ1	詞典、母語者表	
 颈	簡	U+9888	giang3	g	iang	3	kiaŋ3	詞典、母語者表	
 频	簡	U+9891	pin2	p	in	2	pʰin2	母語者表	
@@ -4673,7 +4673,7 @@
 颠	簡	U+98A0	deen1	d	een	1	tæn1	母語者表	
 颤	簡	U+98A4	zhun1	zh	un	1	tʃun1	母語者表	
 風	繁	U+98A8	fung1	f	ung	1	foŋ1	詞典、母語者表	
-颱	繁	U+98B1	toi2	t	oi	2	tʰoi2	母語者表	
+颱	繁	U+98B1	toi2	t	oi	2	tʰɔi2	母語者表	
 颳	繁	U+98B3	guad7	g	uad	7	kuat7	母語者表	
 飄	繁	U+98C4	piau1	p	iau	1	pʰiau1	詞典	
 飆	繁	U+98C6	biau1	b	iau	1	piau1	母語者表	
@@ -4686,9 +4686,9 @@
 飞	簡	U+98DE	bui1	b	ui	1	pui1	詞典、母語者表	
 食	通	U+98DF	shid8	sh	id	8	ʃit8	詞典、母語者表	
 飢	繁	U+98E2	gi1	g	i	1	ki1	母語者表	
-飯	繁	U+98EF	pon5	p	on	5	pʰon5	詞典、母語者表	
+飯	繁	U+98EF	pon5	p	on	5	pʰɔn5	詞典、母語者表	
 飲	繁	U+98F2	rhim3	rh	im	3	ʒim3	詞典、母語者表	
-飴	繁	U+98F4	rhi2	rh	i	2	ʒʅ2	母語者表	
+飴	繁	U+98F4	rhii2	rh	ii	2	ʒʅ2	母語者表	
 飼	繁	U+98FC	cii5	c	ii	5	tsʰɿ5	母語者表	
 飽	繁	U+98FD	bau3	b	au	3	pau3	詞典、母語者表	
 飾	繁	U+98FE	shid7	sh	id	7	ʃit7	母語者表	
@@ -4696,9 +4696,9 @@
 餅	繁	U+9905	biang3	b	iang	3	piaŋ3	詞典、母語者表	
 養	繁	U+990A	rhong1	rh	ong	1	ʒɔŋ1	母語者表	
 餌	繁	U+990C	ngi3	ng	i	3	ŋi3	母語者表	
-餐	通	U+9910	con1	c	on	1	tsʰon1	詞典、母語者表	
+餐	通	U+9910	con1	c	on	1	tsʰɔn1	詞典、母語者表	
 餓	繁	U+9913	ngou5	ng	ou	5	ŋou5	詞典、母語者表	
-餘	繁	U+9918	rhi2	rh	i	2	ʒʅ2	母語者表	
+餘	繁	U+9918	rhii2	rh	ii	2	ʒʅ2	母語者表	
 餚	繁	U+991A	hau2	h	au	2	hau2	母語者表	
 餞	繁	U+991E	zien5	z	ien	5	tsien5	母語者表	
 館	繁	U+9928	guan3	g	uan	3	kuan3	母語者表	
@@ -4708,13 +4708,13 @@
 饒	繁	U+9952	ngiau2	ng	iau	2	ŋiau2	詞典	
 饕	通	U+9955	tau1	t	au	1	tʰau1	詞典	附篇本字：貪吃（tao①）、~食量大
 饥	簡	U+9965	gi1	g	i	1	ki1	母語者表	
-饭	簡	U+996D	pon5	p	on	5	pʰon5	詞典、母語者表	
+饭	簡	U+996D	pon5	p	on	5	pʰɔn5	詞典、母語者表	
 饮	簡	U+996E	rhim3	rh	im	3	ʒim3	詞典、母語者表	
 饯	簡	U+996F	zien5	z	ien	5	tsien5	母語者表	
 饰	簡	U+9970	shid7	sh	id	7	ʃit7	母語者表	
 饱	簡	U+9971	bau3	b	au	3	pau3	詞典、母語者表	
 饲	簡	U+9972	cii5	c	ii	5	tsʰɿ5	母語者表	
-饴	簡	U+9974	rhi2	rh	i	2	ʒʅ2	母語者表	
+饴	簡	U+9974	rhii2	rh	ii	2	ʒʅ2	母語者表	
 饵	簡	U+9975	ngi3	ng	i	3	ŋi3	母語者表	
 饶	簡	U+9976	ngiau2	ng	iau	2	ŋiau2	詞典	
 饺	簡	U+997A	giau3	g	iau	3	kiau3	母語者表	
@@ -4735,7 +4735,7 @@
 駛	繁	U+99DB	sii3	s	ii	3	sɿ3	母語者表	
 駝	繁	U+99DD	dou2	d	ou	2	tou2	詞典	
 駝	繁	U+99DD	tou2	t	ou	2	tʰou2	母語者表	
-駭	繁	U+99ED	hoi5	h	oi	5	hoi5	母語者表	
+駭	繁	U+99ED	hoi5	h	oi	5	hɔi5	母語者表	
 駱	繁	U+99F1	log8	l	og	8	lɔk8	母語者表	
 駿	繁	U+99FF	zun5	z	un	5	tsun5	母語者表	
 騎	繁	U+9A0E	ki2	k	i	2	kʰi2	母語者表	
@@ -4755,7 +4755,7 @@
 骂	簡	U+9A82	ma5	m	a	5	ma5	詞典、母語者表	~盡、~相
 骂	簡	U+9A82	tu1	t	u	1	tʰu1	詞典	~了（被他訓
 骆	簡	U+9A86	log8	l	og	8	lɔk8	母語者表	
-骇	簡	U+9A87	hoi5	h	oi	5	hoi5	母語者表	
+骇	簡	U+9A87	hoi5	h	oi	5	hɔi5	母語者表	
 验	簡	U+9A8C	nem5	n	em	5	nem5	母語者表	
 骏	簡	U+9A8F	zun5	z	un	5	tsun5	母語者表	
 骑	簡	U+9A91	ki2	k	i	2	kʰi2	母語者表	
@@ -4777,7 +4777,7 @@
 魂	通	U+9B42	fun2	f	un	2	fun2	母語者表	
 魄	通	U+9B44	pag7	p	ag	7	pʰak7	詞典、母語者表	原書作「魅」，誤；~力（魄力）
 魚	繁	U+9B5A	ngi2	ng	i	2	ŋi2	詞典	
-魚	繁	U+9B5A	ng2		ng	2	ŋ̩2	母語者表	
+魚	繁	U+9B5A	ng2		ng	2	ŋ̍2	母語者表	
 魯	繁	U+9B6F	lu1	l	u	1	lu1	詞典、母語者表	
 魷	繁	U+9B77	rhiu2	rh	iu	2	ʒiu2	母語者表	
 鮑	繁	U+9B91	bau1	b	au	1	pau1	母語者表	
@@ -4787,7 +4787,7 @@
 鱗	繁	U+9C57	lin1	l	in	1	lin1	詞典	
 鱗	繁	U+9C57	lin2	l	in	2	lin2	母語者表	
 鱼	簡	U+9C7C	ngi2	ng	i	2	ŋi2	詞典	
-鱼	簡	U+9C7C	ng2		ng	2	ŋ̩2	母語者表	
+鱼	簡	U+9C7C	ng2		ng	2	ŋ̍2	母語者表	
 鱿	簡	U+9C7F	rhiu2	rh	iu	2	ʒiu2	母語者表	
 鲁	簡	U+9C81	lu1	l	u	1	lu1	詞典、母語者表	
 鲍	簡	U+9C8D	bau1	b	au	1	pau1	母語者表	
@@ -4857,12 +4857,12 @@
 齋	繁	U+9F4B	zai1	z	ai	1	tsai1	詞典	
 齐	簡	U+9F50	cei2	c	ei	2	tsʰei2	詞典、母語者表	~一個不差
 齐	簡	U+9F50	ci2	c	i	2	tsʰi2	詞典	馬~蔥
-齒	繁	U+9F52	chi3	ch	i	3	tʃʰʅ3	詞典、母語者表	
+齒	繁	U+9F52	chii3	ch	ii	3	tʃʰʅ3	詞典、母語者表	
 齡	繁	U+9F61	lin2	l	in	2	lin2	詞典	
 齣	繁	U+9F63	chud7	ch	ud	7	tʃʰut7	母語者表	
 齦	繁	U+9F66	ngien2	ng	ien	2	ŋien2	詞典	
 齦	繁	U+9F66	ngiun2	ng	iun	2	ŋiun2	母語者表	
-齿	簡	U+9F7F	chi3	ch	i	3	tʃʰʅ3	詞典、母語者表	
+齿	簡	U+9F7F	chii3	ch	ii	3	tʃʰʅ3	詞典、母語者表	
 龄	簡	U+9F84	lin2	l	in	2	lin2	詞典	
 龈	簡	U+9F88	ngien2	ng	ien	2	ŋien2	詞典	
 龈	簡	U+9F88	ngiun2	ng	iun	2	ŋiun2	母語者表	
@@ -4877,7 +4877,7 @@
 𢰊	通	U+22C0A	sung3	s	ung	3	soŋ3	詞典	附篇考證本字（《集韻·董韻》損動切，推也）；通~
 𤌍	通	U+2430D	kog7	k	og	7	kʰɔk7	推薦用字第1批	台灣客家語書寫推薦用字（第1批）#160；~窯（仔）＝燜烤（番薯）
 𤙓	通	U+24653	tung1	t	ung	1	tʰoŋ1	詞典	
-𤶗	通	U+24D97	ngoi2	ng	oi	2	ŋoi2	詞典	附篇本字：癡（ngoi②）
+𤶗	通	U+24D97	ngoi2	ng	oi	2	ŋɔi2	詞典	附篇本字：癡（ngoi②）
 𥅴	簡	U+25174	shab7	sh	ab	7	ʃap7	詞典	
 𨀣	通	U+28023	ki1	k	i	1	kʰi1	詞典	
 𨄜	通	U+2811C	lau1	l	au	1	lau1	詞典	
