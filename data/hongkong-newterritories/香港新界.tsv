@@ -27,13 +27,13 @@
 䌸	簡	U+4338	con5	c	on	5	tsʰon5	HKILANG字典	
 䍁	簡	U+4341	sui5	s	ui	5	sui5	HKILANG字典	
 䏝	簡	U+43DD	bog7	b	og	7	pok7	HKILANG字典	
-䓕	簡	U+44D5	yien3	y	ien	3	jien3	HKILANG字典	
+䓕	簡	U+44D5	yen3	y	en	3	jen3	HKILANG字典	
 䓖	簡	U+44D6	kiung2	k	iung	2	kʰiuŋ2	HKILANG字典	
 䓨	簡	U+44E8	ang1		ang	1	aŋ1	HKILANG字典	
 䗁	通	U+45C1	kia2	k	ia	2	kʰia2	HKILANG字典	
 䗖	簡	U+45D6	dai5	d	ai	5	tai5	HKILANG字典	
 䜣	簡	U+4723	hiun1	h	iun	1	hiun1	HKILANG字典	
-䜩	簡	U+4729	yien5	y	ien	5	jien5	HKILANG字典	
+䜩	簡	U+4729	yen5	y	en	5	jen5	HKILANG字典	
 䥽	簡	U+497D	pad7	p	ad	7	pʰat7	HKILANG字典	
 䯄	簡	U+4BC4	vo1	v	o	1	vo1	HKILANG字典	
 䲠	簡	U+4CA0	cun1	c	un	1	tsʰun1	HKILANG字典	
@@ -90,7 +90,7 @@
 串	通	U+4E32	con5	c	on	5	tsʰon5	HKILANG字典	
 丳	通	U+4E33	can3	c	an	3	tsʰan3	HKILANG字典	
 临	簡	U+4E34	lim2	l	im	2	lim2	HKILANG字典	
-丸	通	U+4E38	yien2	y	ien	2	jien2	HKILANG字典	
+丸	通	U+4E38	yen2	y	en	2	jen2	HKILANG字典	
 丹	通	U+4E39	dan1	d	an	1	tan1	HKILANG字典	
 为	簡	U+4E3A	vui2	v	ui	2	vui2	HKILANG字典	作~
 为	簡	U+4E3A	vui5	v	ui	5	vui5	HKILANG字典	~己~人
@@ -102,7 +102,7 @@
 乃	通	U+4E43	lai3	l	ai	3	lai3	HKILANG字典	
 久	通	U+4E45	giu3	g	iu	3	kiu3	HKILANG字典	
 乇	通	U+4E47	tog7	t	og	7	tʰok7	HKILANG字典	
-么	簡	U+4E48	yiau1	y	iau	1	jiau1	HKILANG字典	
+么	簡	U+4E48	yau1	y	au	1	jau1	HKILANG字典	
 么	簡	U+4E48	mo1	m	o	1	mo1	HKILANG字典	
 义	簡	U+4E49	ngi5	ng	i	5	ŋi5	HKILANG字典	
 之	通	U+4E4B	zu1	z	u	1	tsu1	HKILANG字典	
@@ -119,19 +119,19 @@
 乖	通	U+4E56	gai1	g	ai	1	kai1	HKILANG字典	
 乘	通	U+4E58	sin2	s	in	2	sin2	HKILANG字典	~涼
 乘	通	U+4E58	sin5	s	in	5	sin5	HKILANG字典	上~
-乙	通	U+4E59	yied7	y	ied	7	jiet7	HKILANG字典	
+乙	通	U+4E59	yed7	y	ed	7	jet7	HKILANG字典	
 乜	通	U+4E5C	mag7	m	ag	7	mak7	HKILANG字典	乜介（客家話：甚麽）
 乜	通	U+4E5C	mai3	m	ai	3	mai3	HKILANG字典	
 九	通	U+4E5D	giu3	g	iu	3	kiu3	HKILANG字典	
 乞	通	U+4E5E	ked7	k	ed	7	kʰet7	HKILANG字典	
-也	通	U+4E5F	yia1	y	ia	1	jia1	HKILANG字典	
+也	通	U+4E5F	ya1	y	a	1	ja1	HKILANG字典	
 习	簡	U+4E60	sib8	s	ib	8	sip8	HKILANG字典	
 乡	簡	U+4E61	hiong1	h	iong	1	hioŋ1	HKILANG字典	
 书	簡	U+4E66	su1	s	u	1	su1	HKILANG字典	
 乩	通	U+4E69	gi1	g	i	1	ki1	HKILANG字典	
 买	簡	U+4E70	mai1	m	ai	1	mai1	HKILANG字典	
 乱	簡	U+4E71	lon5	l	on	5	lon5	HKILANG字典	
-乳	通	U+4E73	yiui3	y	iui	3	jiui3	HKILANG字典	
+乳	通	U+4E73	yui3	y	ui	3	jui3	HKILANG字典	
 乾	繁	U+4E7E	gon1	g	on	1	kon1	HKILANG字典	~燥
 乾	繁	U+4E7E	kien2	k	ien	2	kʰien2	HKILANG字典	~隆
 亂	繁	U+4E82	lon5	l	on	5	lon5	HKILANG字典	
@@ -143,7 +143,7 @@
 亍	通	U+4E8D	cug7	c	ug	7	tsʰuk7	HKILANG字典	
 于	通	U+4E8E	yi1	y	i	1	ji1	HKILANG字典	
 亏	簡	U+4E8F	kui1	k	ui	1	kʰui1	HKILANG字典	
-云	通	U+4E91	yiun2	y	iun	2	jiun2	HKILANG字典	
+云	通	U+4E91	yun2	y	un	2	jun2	HKILANG字典	
 互	通	U+4E92	fu5	f	u	5	fu5	HKILANG字典	
 五	通	U+4E94	ng3		ng	3	ŋ̍3	HKILANG字典	
 井	通	U+4E95	ziang3	z	iang	3	tsiaŋ3	HKILANG字典	
@@ -292,14 +292,14 @@
 佟	通	U+4F5F	tung1	t	ung	1	tʰuŋ1	HKILANG字典	
 你	通	U+4F60	li3	l	i	3	li3	HKILANG字典	
 佢	通	U+4F62	gi2	g	i	2	ki2	HKILANG字典	
-佣	通	U+4F63	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
-佣	簡	U+4F63	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+佣	通	U+4F63	yung3	y	ung	3	juŋ3	HKILANG字典	
+佣	簡	U+4F63	yung2	y	ung	2	juŋ2	HKILANG字典	
 佥	簡	U+4F65	ciam1	c	iam	1	tsʰiam1	HKILANG字典	
 佩	通	U+4F69	pui5	p	ui	5	pʰui5	HKILANG字典	
 佫	通	U+4F6B	hog7	h	og	7	hok7	HKILANG字典	
 佬	通	U+4F6C	lau3	l	au	3	lau3	HKILANG字典	
 佮	通	U+4F6E	kab7	k	ab	7	kʰap7	HKILANG字典	
-佯	通	U+4F6F	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+佯	通	U+4F6F	yong2	y	ong	2	joŋ2	HKILANG字典	
 佰	通	U+4F70	bag7	b	ag	7	pak7	HKILANG字典	
 佳	通	U+4F73	ga1	g	a	1	ka1	HKILANG字典	
 佴	通	U+4F74	ngi5	ng	i	5	ŋi5	HKILANG字典	
@@ -370,7 +370,7 @@
 俎	通	U+4FCE	zo3	z	o	3	tso3	HKILANG字典	
 俏	通	U+4FCF	ciau5	c	iau	5	tsʰiau5	HKILANG字典	
 俐	通	U+4FD0	li5	l	i	5	li5	HKILANG字典	
-俑	通	U+4FD1	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+俑	通	U+4FD1	yung3	y	ung	3	juŋ3	HKILANG字典	
 俓	繁	U+4FD3	gang5	g	ang	5	kaŋ5	HKILANG字典	
 俗	通	U+4FD7	sug8	s	ug	8	suk8	HKILANG字典	
 俘	通	U+4FD8	fu1	f	u	1	fu1	HKILANG字典	
@@ -398,7 +398,7 @@
 俵	通	U+4FF5	biau3	b	iau	3	piau3	HKILANG字典	
 俶	通	U+4FF6	sug7	s	ug	7	suk7	HKILANG字典	
 俸	通	U+4FF8	fung5	f	ung	5	fuŋ5	HKILANG字典	
-俺	通	U+4FFA	yiam3	y	iam	3	jiam3	HKILANG字典	
+俺	通	U+4FFA	yam3	y	am	3	jam3	HKILANG字典	
 俾	通	U+4FFE	bi1	b	i	1	pi1	HKILANG字典	
 倀	繁	U+5000	cong2	c	ong	2	tsʰoŋ2	HKILANG字典	
 倅	通	U+5005	cui5	c	ui	5	tsʰui5	HKILANG字典	（副的）
@@ -442,7 +442,7 @@
 债	簡	U+503A	zai5	z	ai	5	tsai5	HKILANG字典	
 值	通	U+503C	cid8	c	id	8	tsʰit8	HKILANG字典	
 倾	簡	U+503E	kin1	k	in	1	kʰin1	HKILANG字典	
-偃	通	U+5043	yien3	y	ien	3	jien3	HKILANG字典	
+偃	通	U+5043	yen3	y	en	3	jen3	HKILANG字典	
 偆	通	U+5046	cun3	c	un	3	tsʰun3	HKILANG字典	
 假	通	U+5047	ga3	g	a	3	ka3	HKILANG字典	真假
 偈	通	U+5048	gied7	g	ied	7	kiet7	HKILANG字典	
@@ -456,9 +456,9 @@
 做	通	U+505A	zo5	z	o	5	tso5	HKILANG字典	
 停	通	U+505C	tin2	t	in	2	tʰin2	HKILANG字典	
 偝	通	U+505D	poi5	p	oi	5	pʰoi5	HKILANG字典	
-偞	通	U+505E	yiab8	y	iab	8	jiap8	HKILANG字典	
+偞	通	U+505E	yab8	y	ab	8	jap8	HKILANG字典	
 偟	通	U+505F	fong2	f	ong	2	foŋ2	HKILANG字典	
-偠	通	U+5060	yiau3	y	iau	3	jiau3	HKILANG字典	
+偠	通	U+5060	yau3	y	au	3	jau3	HKILANG字典	
 健	通	U+5065	kien5	k	ien	5	kʰien5	HKILANG字典	
 偩	通	U+5069	fu5	f	u	5	fu5	HKILANG字典	
 偪	通	U+506A	bid7	b	id	7	pit7	HKILANG字典	
@@ -492,8 +492,8 @@
 傘	繁	U+5098	san5	s	an	5	san5	HKILANG字典	
 備	繁	U+5099	pi5	p	i	5	pʰi5	HKILANG字典	
 傚	通	U+509A	hau5	h	au	5	hau5	HKILANG字典	
-傛	通	U+509B	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
-傜	通	U+509C	yiau2	y	iau	2	jiau2	HKILANG字典	
+傛	通	U+509B	yung2	y	ung	2	juŋ2	HKILANG字典	
+傜	通	U+509C	yau2	y	au	2	jau2	HKILANG字典	
 傝	通	U+509D	tab7	t	ab	7	tʰap7	HKILANG字典	
 傞	通	U+509E	so1	s	o	1	so1	HKILANG字典	
 傢	繁	U+50A2	ga1	g	a	1	ka1	HKILANG字典	
@@ -502,7 +502,7 @@
 储	簡	U+50A8	su2	s	u	2	su2	HKILANG字典	
 傩	簡	U+50A9	lo2	l	o	2	lo2	HKILANG字典	
 催	通	U+50AC	cui1	c	ui	1	tsʰui1	HKILANG字典	
-傭	繁	U+50AD	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+傭	繁	U+50AD	yung2	y	ung	2	juŋ2	HKILANG字典	
 傮	通	U+50AE	zau1	z	au	1	tsau1	HKILANG字典	
 傯	繁	U+50AF	zung3	z	ung	3	tsuŋ3	HKILANG字典	
 傲	通	U+50B2	ngau5	ng	au	5	ŋau5	HKILANG字典	
@@ -515,7 +515,7 @@
 傻	通	U+50BB	so2	s	o	2	so2	HKILANG字典	
 傽	通	U+50BD	zong1	z	ong	1	tsoŋ1	HKILANG字典	
 傾	繁	U+50BE	kin1	k	in	1	kʰin1	HKILANG字典	
-傿	通	U+50BF	yien1	y	ien	1	jien1	HKILANG字典	
+傿	通	U+50BF	yen1	y	en	1	jen1	HKILANG字典	
 僁	通	U+50C1	sid7	s	id	7	sit7	HKILANG字典	
 僂	繁	U+50C2	leu2	l	eu	2	leu2	HKILANG字典	
 僄	通	U+50C4	piau5	p	iau	5	pʰiau5	HKILANG字典	
@@ -584,14 +584,14 @@
 儡	通	U+5121	lui3	l	ui	3	lui3	HKILANG字典	
 儢	通	U+5122	li5	l	i	5	li5	HKILANG字典	
 儤	通	U+5124	bau5	b	au	5	pau5	HKILANG字典	
-儥	通	U+5125	yiug7	y	iug	7	jiuk7	HKILANG字典	
+儥	通	U+5125	yug7	y	ug	7	juk7	HKILANG字典	
 儦	通	U+5126	biau1	b	iau	1	piau1	HKILANG字典	
 優	繁	U+512A	yiu2	y	iu	2	jiu2	HKILANG字典	
 儭	繁	U+512D	cin5	c	in	5	tsʰin5	HKILANG字典	
 儱	通	U+5131	lung3	l	ung	3	luŋ3	HKILANG字典	
 儲	繁	U+5132	su2	s	u	2	su2	HKILANG字典	
 儳	通	U+5133	cam2	c	am	2	tsʰam2	HKILANG字典	
-儴	通	U+5134	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+儴	通	U+5134	yong2	y	ong	2	joŋ2	HKILANG字典	
 儵	通	U+5135	sug7	s	ug	7	suk7	HKILANG字典	
 儷	繁	U+5137	li5	l	i	5	li5	HKILANG字典	
 儸	繁	U+5138	lo2	l	o	2	lo2	HKILANG字典	
@@ -603,7 +603,7 @@
 儿	簡	U+513F	yi3	y	i	3	ji3	HKILANG字典	
 儿	簡	U+513F	yi2	y	i	2	ji2	HKILANG字典	
 兀	通	U+5140	ngud7	ng	ud	7	ŋut7	HKILANG字典	
-允	通	U+5141	yiun3	y	iun	3	jiun3	HKILANG字典	
+允	通	U+5141	yun3	y	un	3	jun3	HKILANG字典	
 元	通	U+5143	ngien2	ng	ien	2	ŋien2	HKILANG字典	
 兄	通	U+5144	hiung1	h	iung	1	hiuŋ1	HKILANG字典	
 充	通	U+5145	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
@@ -620,8 +620,8 @@
 兒	繁	U+5152	yi3	y	i	3	ji3	HKILANG字典	
 兔	通	U+5154	tu5	t	u	5	tʰu5	HKILANG字典	
 兕	通	U+5155	si5	s	i	5	si5	HKILANG字典	
-兖	簡	U+5156	yien3	y	ien	3	jien3	HKILANG字典	
-兗	繁	U+5157	yien3	y	ien	3	jien3	HKILANG字典	
+兖	簡	U+5156	yen3	y	en	3	jen3	HKILANG字典	
+兗	繁	U+5157	yen3	y	en	3	jen3	HKILANG字典	
 党	通	U+515A	dong3	d	ong	3	toŋ3	HKILANG字典	
 兜	通	U+515C	deu1	d	eu	1	teu1	HKILANG字典	
 兢	通	U+5162	kin1	k	in	1	kʰin1	HKILANG字典	
@@ -644,7 +644,7 @@
 具	通	U+5177	ki3	k	i	3	kʰi3	HKILANG字典	
 典	通	U+5178	dien3	d	ien	3	tien3	HKILANG字典	
 兹	簡	U+5179	zu1	z	u	1	tsu1	HKILANG字典	
-养	簡	U+517B	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+养	簡	U+517B	yong1	y	ong	1	joŋ1	HKILANG字典	
 兼	通	U+517C	giam1	g	iam	1	kiam1	HKILANG字典	
 兽	簡	U+517D	ciu5	c	iu	5	tsʰiu5	HKILANG字典	
 冀	通	U+5180	gi3	g	i	3	ki3	HKILANG字典	
@@ -663,7 +663,7 @@
 冓	通	U+5193	geu5	g	eu	5	keu5	HKILANG字典	
 冔	通	U+5194	hi3	h	i	3	hi3	HKILANG字典	
 冕	通	U+5195	men1	m	en	1	men1	HKILANG字典	
-冗	通	U+5197	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+冗	通	U+5197	yung3	y	ung	3	juŋ3	HKILANG字典	
 冘	通	U+5198	yiu2	y	iu	2	jiu2	HKILANG字典	
 写	簡	U+5199	sia3	s	ia	3	sia3	HKILANG字典	
 冚	通	U+519A	kiem2	k	iem	2	kʰiem2	HKILANG字典	
@@ -673,7 +673,7 @@
 冠	通	U+51A0	gon1	g	on	1	kon1	HKILANG字典	皇~
 冠	通	U+51A0	gon5	g	on	5	kon5	HKILANG字典	~軍
 冢	通	U+51A2	cung3	c	ung	3	tsʰuŋ3	HKILANG字典	
-冤	通	U+51A4	yien1	y	ien	1	jien1	HKILANG字典	
+冤	通	U+51A4	yen1	y	en	1	jen1	HKILANG字典	
 冥	通	U+51A5	men1	m	en	1	men1	HKILANG字典	
 冪	繁	U+51AA	med7	m	ed	7	met7	HKILANG字典	
 冬	通	U+51AC	dung1	d	ung	1	tuŋ1	HKILANG字典	
@@ -684,7 +684,7 @@
 冲	簡	U+51B2	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
 决	簡	U+51B3	gied7	g	ied	7	kiet7	HKILANG字典	
 况	簡	U+51B5	kong3	k	ong	3	kʰoŋ3	HKILANG字典	
-冶	通	U+51B6	yia3	y	ia	3	jia3	HKILANG字典	
+冶	通	U+51B6	ya3	y	a	3	ja3	HKILANG字典	
 冷	通	U+51B7	lang1	l	ang	1	laŋ1	HKILANG字典	
 冻	簡	U+51BB	dung5	d	ung	5	tuŋ5	HKILANG字典	
 冽	通	U+51BD	lied8	l	ied	8	liet8	HKILANG字典	
@@ -802,7 +802,7 @@
 剝	繁	U+525D	bog7	b	og	7	pok7	HKILANG字典	
 剟	通	U+525F	dod7	d	od	7	tot7	HKILANG字典	
 剡	通	U+5261	sam5	s	am	5	sam5	HKILANG字典	~溪
-剡	通	U+5261	yiam3	y	iam	3	jiam3	HKILANG字典	~章
+剡	通	U+5261	yam3	y	am	3	jam3	HKILANG字典	~章
 剥	簡	U+5265	bog7	b	og	7	pok7	HKILANG字典	
 剧	簡	U+5267	kiag7	k	iag	7	kʰiak7	HKILANG字典	
 剩	通	U+5269	sin5	s	in	5	sin5	HKILANG字典	~餘
@@ -861,7 +861,7 @@
 势	簡	U+52BF	si5	s	i	5	si5	HKILANG字典	形~
 勁	繁	U+52C1	gin5	g	in	5	kin5	HKILANG字典	
 勃	通	U+52C3	pud8	p	ud	8	pʰut8	HKILANG字典	
-勇	通	U+52C7	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+勇	通	U+52C7	yung3	y	ung	3	juŋ3	HKILANG字典	
 勉	通	U+52C9	mien1	m	ien	1	mien1	HKILANG字典	
 勋	簡	U+52CB	hiun1	h	iun	1	hiun1	HKILANG字典	
 勍	通	U+52CD	gin1	g	in	1	kin1	HKILANG字典	
@@ -888,13 +888,13 @@
 勴	通	U+52F4	li5	l	i	5	li5	HKILANG字典	
 勵	繁	U+52F5	li5	l	i	5	li5	HKILANG字典	
 勷	通	U+52F7	siong1	s	iong	1	sioŋ1	HKILANG字典	（＝襄）
-勷	通	U+52F7	yiong2	y	iong	2	jioŋ2	HKILANG字典	劻~
+勷	通	U+52F7	yong2	y	ong	2	joŋ2	HKILANG字典	劻~
 勸	繁	U+52F8	kien5	k	ien	5	kʰien5	HKILANG字典	
 勺	通	U+52FA	sog7	s	og	7	sok7	HKILANG字典	
-勻	繁	U+52FB	yiun2	y	iun	2	jiun2	HKILANG字典	
+勻	繁	U+52FB	yun2	y	un	2	jun2	HKILANG字典	
 勾	通	U+52FE	geu1	g	eu	1	keu1	HKILANG字典	
 勿	通	U+52FF	vud8	v	ud	8	vut8	HKILANG字典	
-匀	簡	U+5300	yiun2	y	iun	2	jiun2	HKILANG字典	
+匀	簡	U+5300	yun2	y	un	2	jun2	HKILANG字典	
 包	通	U+5305	bau1	b	au	1	pau1	HKILANG字典	
 匆	通	U+5306	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
 匈	通	U+5308	hiung1	h	iung	1	hiuŋ1	HKILANG字典	
@@ -925,7 +925,7 @@
 匹	通	U+5339	pid7	p	id	7	pʰit7	HKILANG字典	
 区	簡	U+533A	ki1	k	i	1	kʰi1	HKILANG字典	
 医	簡	U+533B	yi1	y	i	1	ji1	HKILANG字典	
-匽	通	U+533D	yien3	y	ien	3	jien3	HKILANG字典	
+匽	通	U+533D	yen3	y	en	3	jen3	HKILANG字典	
 匾	通	U+533E	bien3	b	ien	3	pien3	HKILANG字典	
 匿	通	U+533F	lid8	l	id	8	lit8	HKILANG字典	
 區	繁	U+5340	ki1	k	i	1	kʰi1	HKILANG字典	
@@ -986,7 +986,7 @@
 厊	通	U+538A	nga3	ng	a	3	ŋa3	HKILANG字典	
 压	簡	U+538B	ab7		ab	7	ap7	HKILANG字典	
 压	簡	U+538B	eb7		eb	7	ep7	HKILANG字典	~等
-厌	簡	U+538C	yiam5	y	iam	5	jiam5	HKILANG字典	
+厌	簡	U+538C	yam5	y	am	5	jam5	HKILANG字典	
 厏	通	U+538F	za5	z	a	5	tsa5	HKILANG字典	
 厓	通	U+5393	ngai2	ng	ai	2	ŋai2	HKILANG字典	
 厔	通	U+5394	zid7	z	id	7	tsit7	HKILANG字典	
@@ -999,20 +999,20 @@
 厞	通	U+539E	fui1	f	ui	1	fui1	HKILANG字典	
 原	通	U+539F	ngien2	ng	ien	2	ŋien2	HKILANG字典	
 厢	簡	U+53A2	siong1	s	iong	1	sioŋ1	HKILANG字典	
-厣	簡	U+53A3	yiam3	y	iam	3	jiam3	HKILANG字典	
+厣	簡	U+53A3	yam3	y	am	3	jam3	HKILANG字典	
 厥	通	U+53A5	kied7	k	ied	7	kʰiet7	HKILANG字典	
 厦	簡	U+53A6	ha5	h	a	5	ha5	HKILANG字典	
 厨	簡	U+53A8	cu2	c	u	2	tsʰu2	HKILANG字典	
 厬	通	U+53AC	gui3	g	ui	3	kui3	HKILANG字典	
-厭	繁	U+53AD	yiam5	y	iam	5	jiam5	HKILANG字典	
+厭	繁	U+53AD	yam5	y	am	5	jam5	HKILANG字典	
 厮	簡	U+53AE	su1	s	u	1	su1	HKILANG字典	
 厲	繁	U+53B2	li5	l	i	5	li5	HKILANG字典	
-厴	繁	U+53B4	yiam3	y	iam	3	jiam3	HKILANG字典	
+厴	繁	U+53B4	yam3	y	am	3	jam3	HKILANG字典	
 厶	通	U+53B6	meu1	m	eu	1	meu1	HKILANG字典	（＝某）
 厶	通	U+53B6	su1	s	u	1	su1	HKILANG字典	（＝私）
 去	通	U+53BB	hi5	h	i	5	hi5	HKILANG字典	
 厾	通	U+53BE	dug7	d	ug	7	tuk7	HKILANG字典	
-县	簡	U+53BF	yien5	y	ien	5	jien5	HKILANG字典	
+县	簡	U+53BF	yen5	y	en	5	jen5	HKILANG字典	
 参	簡	U+53C2	cam1	c	am	1	tsʰam1	HKILANG字典	~加
 参	簡	U+53C2	sem1	s	em	1	sem1	HKILANG字典	人~
 參	繁	U+53C3	cam1	c	am	1	tsʰam1	HKILANG字典	~加
@@ -1034,7 +1034,7 @@
 叛	通	U+53DB	pan5	p	an	5	pʰan5	HKILANG字典	
 叟	通	U+53DF	seu3	s	eu	3	seu3	HKILANG字典	
 叠	簡	U+53E0	tiab8	t	iab	8	tʰiap8	HKILANG字典	
-叡	通	U+53E1	yiui5	y	iui	5	jiui5	HKILANG字典	
+叡	通	U+53E1	yui5	y	ui	5	jui5	HKILANG字典	
 叢	繁	U+53E2	cung2	c	ung	2	tsʰuŋ2	HKILANG字典	
 口	通	U+53E3	heu3	h	eu	3	heu3	HKILANG字典	~氣
 口	通	U+53E3	keu3	k	eu	3	kʰeu3	HKILANG字典	戶~
@@ -1056,7 +1056,7 @@
 史	通	U+53F2	su3	s	u	3	su3	HKILANG字典	
 右	通	U+53F3	yiu5	y	iu	5	jiu5	HKILANG字典	
 叵	通	U+53F5	po3	p	o	3	pʰo3	HKILANG字典	
-叶	簡	U+53F6	yiab8	y	iab	8	jiap8	HKILANG字典	
+叶	簡	U+53F6	yab8	y	ab	8	jap8	HKILANG字典	
 号	簡	U+53F7	hau5	h	au	5	hau5	HKILANG字典	
 司	通	U+53F8	su1	s	u	1	su1	HKILANG字典	
 叹	簡	U+53F9	tan5	t	an	5	tʰan5	HKILANG字典	
@@ -1070,7 +1070,7 @@
 吃	通	U+5403	gied7	g	ied	7	kiet7	HKILANG字典	（口吃）
 吃	通	U+5403	ked7	k	ed	7	kʰet7	HKILANG字典	吃~
 各	通	U+5404	gog7	g	og	7	kok7	HKILANG字典	
-吆	通	U+5406	yiau1	y	iau	1	jiau1	HKILANG字典	
+吆	通	U+5406	yau1	y	au	1	jau1	HKILANG字典	
 合	通	U+5408	hab8	h	ab	8	hap8	HKILANG字典	
 吉	通	U+5409	gid7	g	id	7	kit7	HKILANG字典	
 吊	通	U+540A	diau5	d	iau	5	tiau5	HKILANG字典	
@@ -1086,7 +1086,7 @@
 吒	繁	U+5412	za1	z	a	1	tsa1	HKILANG字典	哪~（人名）
 吒	繁	U+5412	za5	z	a	5	tsa5	HKILANG字典	叱~
 吓	簡	U+5413	hag7	h	ag	7	hak7	HKILANG字典	
-吔	通	U+5414	yie2	y	ie	2	jie2	HKILANG字典	
+吔	通	U+5414	ye2	y	e	2	je2	HKILANG字典	
 吕	簡	U+5415	li1	l	i	1	li1	HKILANG字典	
 吖	通	U+5416	a1		a	1	a1	HKILANG字典	
 吗	簡	U+5417	ma3	m	a	3	ma3	HKILANG字典	
@@ -1141,7 +1141,7 @@
 呕	簡	U+5455	iu3		iu	3	iu3	HKILANG字典	
 呖	簡	U+5456	lid8	l	id	8	lit8	HKILANG字典	
 呗	簡	U+5457	bui5	b	ui	5	pui5	HKILANG字典	
-员	簡	U+5458	yien2	y	ien	2	jien2	HKILANG字典	
+员	簡	U+5458	yen2	y	en	2	jen2	HKILANG字典	
 呙	簡	U+5459	vo1	v	o	1	vo1	HKILANG字典	
 呛	簡	U+545B	cong1	c	ong	1	tsʰoŋ1	HKILANG字典	
 呜	簡	U+545C	vu1	v	u	1	vu1	HKILANG字典	
@@ -1182,7 +1182,7 @@
 和	通	U+548C	vo2	v	o	2	vo2	HKILANG字典	~尚
 咍	通	U+548D	hoi1	h	oi	1	hoi1	HKILANG字典	
 咎	通	U+548E	giu5	g	iu	5	kiu5	HKILANG字典	
-咏	簡	U+548F	yiun3	y	iun	3	jiun3	HKILANG字典	
+咏	簡	U+548F	yun3	y	un	3	jun3	HKILANG字典	
 咐	通	U+5490	fu5	f	u	5	fu5	HKILANG字典	
 咒	通	U+5492	ziu5	z	iu	5	tsiu5	HKILANG字典	
 咕	通	U+5495	gu3	g	u	3	ku3	HKILANG字典	
@@ -1215,9 +1215,9 @@
 咺	通	U+54BA	sien1	s	ien	1	sien1	HKILANG字典	
 咻	通	U+54BB	hiu1	h	iu	1	hiu1	HKILANG字典	
 咼	繁	U+54BC	vo1	v	o	1	vo1	HKILANG字典	
-咽	通	U+54BD	yied7	y	ied	7	jiet7	HKILANG字典	嗚~
-咽	通	U+54BD	yien1	y	ien	1	jien1	HKILANG字典	~喉
-咽	通	U+54BD	yien5	y	ien	5	jien5	HKILANG字典	（＝嚥）
+咽	通	U+54BD	yed7	y	ed	7	jet7	HKILANG字典	嗚~
+咽	通	U+54BD	yen1	y	en	1	jen1	HKILANG字典	~喉
+咽	通	U+54BD	yen5	y	en	5	jen5	HKILANG字典	（＝嚥）
 咾	通	U+54BE	lau3	l	au	3	lau3	HKILANG字典	
 咿	通	U+54BF	yi1	y	i	1	ji1	HKILANG字典	
 哀	通	U+54C0	oi1		oi	1	oi1	HKILANG字典	
@@ -1240,8 +1240,8 @@
 哙	簡	U+54D9	foi5	f	oi	5	foi5	HKILANG字典	
 哜	簡	U+54DC	ci5	c	i	5	tsʰi5	HKILANG字典	
 哝	簡	U+54DD	lung2	l	ung	2	luŋ2	HKILANG字典	
-哟	簡	U+54DF	yio3	y	io	3	jio3	HKILANG字典	
-員	繁	U+54E1	yien2	y	ien	2	jien2	HKILANG字典	
+哟	簡	U+54DF	yo3	y	o	3	jo3	HKILANG字典	
+員	繁	U+54E1	yen2	y	en	2	jen2	HKILANG字典	
 哢	通	U+54E2	lung5	l	ung	5	luŋ5	HKILANG字典	
 哤	通	U+54E4	mang2	m	ang	2	maŋ2	HKILANG字典	
 哥	通	U+54E5	go1	g	o	1	ko1	HKILANG字典	
@@ -1291,7 +1291,7 @@
 唵	通	U+5535	am3		am	3	am3	HKILANG字典	
 唶	通	U+5536	zag7	z	ag	7	tsak7	HKILANG字典	（笑聲）
 唶	通	U+5536	zia3	z	ia	3	tsia3	HKILANG字典	（鳥鳴聲）
-唷	通	U+5537	yio3	y	io	3	jio3	HKILANG字典	
+唷	通	U+5537	yo3	y	o	3	jo3	HKILANG字典	
 唸	繁	U+5538	ngiam5	ng	iam	5	ŋiam5	HKILANG字典	
 唻	通	U+553B	loi2	l	oi	2	loi2	HKILANG字典	
 唼	通	U+553C	ciab7	c	iab	7	tsʰiap7	HKILANG字典	
@@ -1341,7 +1341,7 @@
 啾	通	U+557E	ziu1	z	iu	1	tsiu1	HKILANG字典	
 喀	通	U+5580	hag7	h	ag	7	hak7	HKILANG字典	
 喁	通	U+5581	ngi2	ng	i	2	ŋi2	HKILANG字典	（魚張口貌）
-喁	通	U+5581	yiung2	y	iung	2	jiuŋ2	HKILANG字典	~~私語
+喁	通	U+5581	yung2	y	ung	2	juŋ2	HKILANG字典	~~私語
 喂	通	U+5582	vui1	v	ui	1	vui1	HKILANG字典	（應人聲、應電話）
 喂	通	U+5582	vui3	v	ui	3	vui3	HKILANG字典	（呼人聲、叫別人注意）
 喂	簡	U+5582	vui5	v	ui	5	vui5	HKILANG字典	
@@ -1357,7 +1357,7 @@
 喏	通	U+558F	ngia1	ng	ia	1	ŋia1	HKILANG字典	
 喑	通	U+5591	am5		am	5	am5	HKILANG字典	
 喒	通	U+5592	zam3	z	am	3	tsam3	HKILANG字典	
-喓	通	U+5593	yiau1	y	iau	1	jiau1	HKILANG字典	
+喓	通	U+5593	yau1	y	au	1	jau1	HKILANG字典	
 喔	通	U+5594	vog7	v	og	7	vok7	HKILANG字典	
 喘	通	U+5598	con3	c	on	3	tsʰon3	HKILANG字典	
 喙	通	U+5599	vui3	v	ui	3	vui3	HKILANG字典	
@@ -1380,7 +1380,7 @@
 喭	通	U+55AD	ngien5	ng	ien	5	ŋien5	HKILANG字典	（＝唁）
 單	繁	U+55AE	dan1	d	an	1	tan1	HKILANG字典	
 喱	通	U+55B1	li1	l	i	1	li1	HKILANG字典	
-喲	繁	U+55B2	yio3	y	io	3	jio3	HKILANG字典	
+喲	繁	U+55B2	yo3	y	o	3	jo3	HKILANG字典	
 喳	通	U+55B3	za1	z	a	1	tsa1	HKILANG字典	
 喷	簡	U+55B7	pun5	p	un	5	pʰun5	HKILANG字典	
 喻	通	U+55BB	yi5	y	i	5	ji5	HKILANG字典	
@@ -1389,13 +1389,13 @@
 喾	簡	U+55BE	gug7	g	ug	7	kuk7	HKILANG字典	
 喿	通	U+55BF	cau5	c	au	5	tsʰau5	HKILANG字典	
 嗀	通	U+55C0	gug7	g	ug	7	kuk7	HKILANG字典	
-嗂	通	U+55C2	yiau2	y	iau	2	jiau2	HKILANG字典	
+嗂	通	U+55C2	yau2	y	au	2	jau2	HKILANG字典	
 嗃	通	U+55C3	hau1	h	au	1	hau1	HKILANG字典	
 嗄	通	U+55C4	sa5	s	a	5	sa5	HKILANG字典	
 嗅	通	U+55C5	ciu5	c	iu	5	tsʰiu5	HKILANG字典	
 嗆	繁	U+55C6	cong1	c	ong	1	tsʰoŋ1	HKILANG字典	
 嗇	繁	U+55C7	sid7	s	id	7	sit7	HKILANG字典	
-嗈	通	U+55C8	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+嗈	通	U+55C8	yung1	y	ung	1	juŋ1	HKILANG字典	
 嗉	通	U+55C9	sio5	s	io	5	sio5	HKILANG字典	
 嗊	繁	U+55CA	fung3	f	ung	3	fuŋ3	HKILANG字典	
 嗌	通	U+55CC	yid7	y	id	7	jit7	HKILANG字典	
@@ -1407,7 +1407,7 @@
 嗒	通	U+55D2	tab7	t	ab	7	tʰap7	HKILANG字典	
 嗓	通	U+55D3	song3	s	ong	3	soŋ3	HKILANG字典	
 嗔	通	U+55D4	tien2	t	ien	2	tʰien2	HKILANG字典	
-嗕	通	U+55D5	yiug8	y	iug	8	jiuk8	HKILANG字典	
+嗕	通	U+55D5	yug8	y	ug	8	juk8	HKILANG字典	
 嗖	通	U+55D6	sug7	s	ug	7	suk7	HKILANG字典	
 嗚	繁	U+55DA	vu1	v	u	1	vu1	HKILANG字典	
 嗛	通	U+55DB	kiam3	k	iam	3	kʰiam3	HKILANG字典	
@@ -1478,7 +1478,7 @@
 噆	通	U+5646	cam3	c	am	3	tsʰam3	HKILANG字典	
 噈	通	U+5648	cug7	c	ug	7	tsʰuk7	HKILANG字典	
 噉	通	U+5649	tam5	t	am	5	tʰam5	HKILANG字典	
-噊	通	U+564A	yiud8	y	iud	8	jiut8	HKILANG字典	
+噊	通	U+564A	yud8	y	ud	8	jut8	HKILANG字典	
 噌	通	U+564C	cen1	c	en	1	tsʰen1	HKILANG字典	（象聲詞）
 噌	通	U+564C	zen1	z	en	1	tsen1	HKILANG字典	泓~（空囂）
 噎	通	U+564E	ed8		ed	8	et8	HKILANG字典	打~豛
@@ -1498,7 +1498,7 @@
 噫	通	U+566B	yi5	y	i	5	ji5	HKILANG字典	
 噬	通	U+566C	si5	s	i	5	si5	HKILANG字典	
 噯	繁	U+566F	oi5		oi	5	oi5	HKILANG字典	
-噰	通	U+5670	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+噰	通	U+5670	yung1	y	ung	1	juŋ1	HKILANG字典	
 噱	通	U+5671	kiog7	k	iog	7	kʰiok7	HKILANG字典	
 噲	繁	U+5672	foi5	f	oi	5	foi5	HKILANG字典	
 噳	通	U+5673	ngi3	ng	i	3	ŋi3	HKILANG字典	
@@ -1520,7 +1520,7 @@
 嚚	通	U+569A	ngiun2	ng	iun	2	ŋiun2	HKILANG字典	
 嚜	通	U+569C	med8	m	ed	8	met8	HKILANG字典	
 嚣	簡	U+56A3	hiau1	h	iau	1	hiau1	HKILANG字典	
-嚥	繁	U+56A5	yien5	y	ien	5	jien5	HKILANG字典	
+嚥	繁	U+56A5	yen5	y	en	5	jen5	HKILANG字典	
 嚦	繁	U+56A6	lid8	l	id	8	lit8	HKILANG字典	
 嚧	繁	U+56A7	lu2	l	u	2	lu2	HKILANG字典	
 嚨	繁	U+56A8	lung2	l	ung	2	luŋ2	HKILANG字典	
@@ -1531,7 +1531,7 @@
 嚴	繁	U+56B4	ngiam2	ng	iam	2	ŋiam2	HKILANG字典	
 嚵	通	U+56B5	cam2	c	am	2	tsʰam2	HKILANG字典	
 嚶	繁	U+56B6	yin1	y	in	1	jin1	HKILANG字典	
-嚷	通	U+56B7	yiong3	y	iong	3	jioŋ3	HKILANG字典	
+嚷	通	U+56B7	yong3	y	ong	3	joŋ3	HKILANG字典	
 嚼	通	U+56BC	ciau5	c	iau	5	tsʰiau5	HKILANG字典	~碎
 嚼	通	U+56BC	ziog7	z	iog	7	tsiok7	HKILANG字典	咀~
 囀	繁	U+56C0	zon5	z	on	5	tson5	HKILANG字典	
@@ -1557,7 +1557,7 @@
 囤	通	U+56E4	tun2	t	un	2	tʰun2	HKILANG字典	
 囪	繁	U+56EA	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
 囫	通	U+56EB	vud7	v	ud	7	vut7	HKILANG字典	
-园	簡	U+56ED	yien2	y	ien	2	jien2	HKILANG字典	
+园	簡	U+56ED	yen2	y	en	2	jen2	HKILANG字典	
 囮	通	U+56EE	ngo2	ng	o	2	ŋo2	HKILANG字典	
 困	通	U+56F0	kun5	k	un	5	kʰun5	HKILANG字典	
 囱	簡	U+56F1	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
@@ -1570,22 +1570,22 @@
 囿	通	U+56FF	yiu5	y	iu	5	jiu5	HKILANG字典	
 圃	通	U+5703	pu3	p	u	3	pʰu3	HKILANG字典	
 圄	通	U+5704	ngi1	ng	i	1	ŋi1	HKILANG字典	
-圆	簡	U+5706	yien2	y	ien	2	jien2	HKILANG字典	
+圆	簡	U+5706	yen2	y	en	2	jen2	HKILANG字典	
 圇	繁	U+5707	lun2	l	un	2	lun2	HKILANG字典	
 圈	通	U+5708	kien1	k	ien	1	kʰien1	HKILANG字典	
 圉	通	U+5709	ngi3	ng	i	3	ŋi3	HKILANG字典	
 圊	通	U+570A	cin1	c	in	1	tsʰin1	HKILANG字典	
 國	繁	U+570B	ged7	g	ed	7	ket7	HKILANG字典	
 圍	繁	U+570D	vui2	v	ui	2	vui2	HKILANG字典	
-園	繁	U+5712	yien2	y	ien	2	jien2	HKILANG字典	
-圓	繁	U+5713	yien2	y	ien	2	jien2	HKILANG字典	
-圔	通	U+5714	yiab7	y	iab	7	jiap7	HKILANG字典	
+園	繁	U+5712	yen2	y	en	2	jen2	HKILANG字典	
+圓	繁	U+5713	yen2	y	en	2	jen2	HKILANG字典	
+圔	通	U+5714	yab7	y	ab	7	jap7	HKILANG字典	
 圖	繁	U+5716	tu2	t	u	2	tʰu2	HKILANG字典	
 團	繁	U+5718	ton2	t	on	2	tʰon2	HKILANG字典	
 圛	通	U+571B	yid8	y	id	8	jit8	HKILANG字典	
 圜	通	U+571C	fan2	f	an	2	fan2	HKILANG字典	
 土	通	U+571F	tu3	t	u	3	tʰu3	HKILANG字典	
-圠	通	U+5720	yied7	y	ied	7	jiet7	HKILANG字典	
+圠	通	U+5720	yed7	y	ed	7	jet7	HKILANG字典	
 圣	簡	U+5723	fud7	f	ud	7	fut7	HKILANG字典	
 圣	簡	U+5723	sin5	s	in	5	sin5	HKILANG字典	
 在	通	U+5728	cai5	c	ai	5	tsʰai5	HKILANG字典	~意、存~
@@ -1633,7 +1633,7 @@
 坭	通	U+576D	lai2	l	ai	2	lai2	HKILANG字典	
 坯	通	U+576F	poi1	p	oi	1	pʰoi1	HKILANG字典	
 坰	通	U+5770	gen1	g	en	1	ken1	HKILANG字典	
-坱	通	U+5771	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+坱	通	U+5771	yong1	y	ong	1	joŋ1	HKILANG字典	
 坳	通	U+5773	au5		au	5	au5	HKILANG字典	
 坴	通	U+5774	lug7	l	ug	7	luk7	HKILANG字典	
 坵	通	U+5775	hiu1	h	iu	1	hiu1	HKILANG字典	
@@ -1648,14 +1648,14 @@
 垌	通	U+578C	tung5	t	ung	5	tʰuŋ5	HKILANG字典	
 垒	簡	U+5792	lui3	l	ui	3	lui3	HKILANG字典	
 垓	通	U+5793	goi1	g	oi	1	koi1	HKILANG字典	
-垔	通	U+5794	yien1	y	ien	1	jien1	HKILANG字典	
+垔	通	U+5794	yen1	y	en	1	jen1	HKILANG字典	
 垗	通	U+5797	cau5	c	au	5	tsʰau5	HKILANG字典	
 垛	通	U+579B	do3	d	o	3	to3	HKILANG字典	
 垝	通	U+579D	gui3	g	ui	3	kui3	HKILANG字典	
-垟	通	U+579F	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+垟	通	U+579F	yong2	y	ong	2	joŋ2	HKILANG字典	
 垠	通	U+57A0	ngiun2	ng	iun	2	ŋiun2	HKILANG字典	
 垢	通	U+57A2	geu5	g	eu	5	keu5	HKILANG字典	
-垣	通	U+57A3	yien2	y	ien	2	jien2	HKILANG字典	
+垣	通	U+57A3	yen2	y	en	2	jen2	HKILANG字典	
 垤	通	U+57A4	died7	d	ied	7	tiet7	HKILANG字典	
 垦	簡	U+57A6	ken3	k	en	3	kʰen3	HKILANG字典	
 垩	簡	U+57A9	og7		og	7	ok7	HKILANG字典	
@@ -1669,17 +1669,17 @@
 埂	通	U+57C2	gen3	g	en	3	ken3	HKILANG字典	
 埃	通	U+57C3	ai1		ai	1	ai1	HKILANG字典	
 埆	通	U+57C6	gog7	g	og	7	kok7	HKILANG字典	
-埇	通	U+57C7	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+埇	通	U+57C7	yung3	y	ung	3	juŋ3	HKILANG字典	
 埋	通	U+57CB	mai2	m	ai	2	mai2	HKILANG字典	
 埌	通	U+57CC	long5	l	ong	5	loŋ5	HKILANG字典	
 城	通	U+57CE	sang2	s	ang	2	saŋ2	HKILANG字典	
-埏	通	U+57CF	yien2	y	ien	2	jien2	HKILANG字典	
+埏	通	U+57CF	yen2	y	en	2	jen2	HKILANG字典	
 埔	通	U+57D4	bu5	b	u	5	pu5	HKILANG字典	
 埕	通	U+57D5	cin2	c	in	2	tsʰin2	HKILANG字典	
 埘	簡	U+57D8	si2	s	i	2	si2	HKILANG字典	
 埙	簡	U+57D9	hiun1	h	iun	1	hiun1	HKILANG字典	
 埚	簡	U+57DA	vo1	v	o	1	vo1	HKILANG字典	
-埜	通	U+57DC	yia3	y	ia	3	jia3	HKILANG字典	
+埜	通	U+57DC	ya3	y	a	3	ja3	HKILANG字典	
 埞	通	U+57DE	tang5	t	ang	5	tʰaŋ5	HKILANG字典	
 域	通	U+57DF	ved7	v	ed	7	vet7	HKILANG字典	
 埠	通	U+57E0	feu5	f	eu	5	feu5	HKILANG字典	
@@ -1719,7 +1719,7 @@
 堬	通	U+582C	yi2	y	i	2	ji2	HKILANG字典	
 堭	通	U+582D	fong2	f	ong	2	foŋ2	HKILANG字典	
 堯	繁	U+582F	ngiau2	ng	iau	2	ŋiau2	HKILANG字典	
-堰	通	U+5830	yien3	y	ien	3	jien3	HKILANG字典	
+堰	通	U+5830	yen3	y	en	3	jen3	HKILANG字典	
 報	繁	U+5831	bau5	b	au	5	pau5	HKILANG字典	
 堲	通	U+5832	zid7	z	id	7	tsit7	HKILANG字典	
 場	繁	U+5834	cong2	c	ong	2	tsʰoŋ2	HKILANG字典	
@@ -1761,7 +1761,7 @@
 墆	通	U+5886	died7	d	ied	7	tiet7	HKILANG字典	
 墇	通	U+5887	zong1	z	ong	1	tsoŋ1	HKILANG字典	
 墈	通	U+5888	ham5	h	am	5	ham5	HKILANG字典	
-墉	通	U+5889	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+墉	通	U+5889	yung2	y	ung	2	juŋ2	HKILANG字典	
 墊	繁	U+588A	dien5	d	ien	5	tien5	HKILANG字典	~牌
 墊	繁	U+588A	tiab8	t	iab	8	tʰiap8	HKILANG字典	~頭
 墋	通	U+588B	cam3	c	am	3	tsʰam3	HKILANG字典	
@@ -1788,7 +1788,7 @@
 墾	繁	U+58BE	ken3	k	en	3	kʰen3	HKILANG字典	
 壁	通	U+58C1	biag7	b	iag	7	piak7	HKILANG字典	
 壅	通	U+58C5	vung1	v	ung	1	vuŋ1	HKILANG字典	（埋）
-壅	通	U+58C5	yiung5	y	iung	5	jiuŋ5	HKILANG字典	~塞
+壅	通	U+58C5	yung5	y	ung	5	juŋ5	HKILANG字典	~塞
 壆	通	U+58C6	bog7	b	og	7	pok7	HKILANG字典	
 壇	繁	U+58C7	tan2	t	an	2	tʰan2	HKILANG字典	
 壈	繁	U+58C8	lam3	l	am	3	lam3	HKILANG字典	
@@ -1808,7 +1808,7 @@
 壞	繁	U+58DE	poi1	p	oi	1	pʰoi1	HKILANG字典	（＝坯）
 壟	繁	U+58DF	lung1	l	ung	1	luŋ1	HKILANG字典	
 壢	繁	U+58E2	lag7	l	ag	7	lak7	HKILANG字典	
-壤	通	U+58E4	yiong5	y	iong	5	jioŋ5	HKILANG字典	
+壤	通	U+58E4	yong5	y	ong	5	joŋ5	HKILANG字典	
 壩	繁	U+58E9	ba5	b	a	5	pa5	HKILANG字典	
 士	通	U+58EB	si3	s	i	3	si3	HKILANG字典	的~
 士	通	U+58EB	su5	s	u	5	su5	HKILANG字典	勇~
@@ -1834,10 +1834,10 @@
 夏	通	U+590F	ha5	h	a	5	ha5	HKILANG字典	
 夕	通	U+5915	sid8	s	id	8	sit8	HKILANG字典	
 外	通	U+5916	ngoi5	ng	oi	5	ŋoi5	HKILANG字典	
-夗	通	U+5917	yien3	y	ien	3	jien3	HKILANG字典	
+夗	通	U+5917	yen3	y	en	3	jen3	HKILANG字典	
 夙	通	U+5919	sug7	s	ug	7	suk7	HKILANG字典	
 多	通	U+591A	do1	d	o	1	to1	HKILANG字典	
-夜	通	U+591C	yia5	y	ia	5	jia5	HKILANG字典	
+夜	通	U+591C	ya5	y	a	5	ja5	HKILANG字典	
 够	簡	U+591F	geu5	g	eu	5	keu5	HKILANG字典	
 夠	繁	U+5920	geu5	g	eu	5	keu5	HKILANG字典	
 夢	繁	U+5922	mung5	m	ung	5	muŋ5	HKILANG字典	
@@ -1848,8 +1848,8 @@
 太	通	U+592A	tai5	t	ai	5	tʰai5	HKILANG字典	
 夫	通	U+592B	fu1	f	u	1	fu1	HKILANG字典	
 夬	通	U+592C	gai5	g	ai	5	kai5	HKILANG字典	
-夭	通	U+592D	yiau1	y	iau	1	jiau1	HKILANG字典	
-央	通	U+592E	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+夭	通	U+592D	yau1	y	au	1	jau1	HKILANG字典	
+央	通	U+592E	yong1	y	ong	1	joŋ1	HKILANG字典	
 失	通	U+5931	sid7	s	id	7	sit7	HKILANG字典	
 头	簡	U+5934	teu2	t	eu	2	tʰeu2	HKILANG字典	
 夷	通	U+5937	yi2	y	i	2	ji2	HKILANG字典	
@@ -1860,7 +1860,7 @@
 奀	通	U+5940	ngan1	ng	an	1	ŋan1	HKILANG字典	
 奁	簡	U+5941	liam2	l	iam	2	liam2	HKILANG字典	
 奂	簡	U+5942	fon5	f	on	5	fon5	HKILANG字典	
-奄	通	U+5944	yiam1	y	iam	1	jiam1	HKILANG字典	
+奄	通	U+5944	yam1	y	am	1	jam1	HKILANG字典	
 奅	通	U+5945	pau5	p	au	5	pʰau5	HKILANG字典	
 奇	通	U+5947	ki2	k	i	2	kʰi2	HKILANG字典	
 奈	通	U+5948	lai5	l	ai	5	lai5	HKILANG字典	
@@ -1911,9 +1911,9 @@
 妎	通	U+598E	gai5	g	ai	5	kai5	HKILANG字典	
 妒	通	U+5992	du5	d	u	5	tu5	HKILANG字典	
 妓	通	U+5993	gi3	g	i	3	ki3	HKILANG字典	
-妖	通	U+5996	yiau1	y	iau	1	jiau1	HKILANG字典	
+妖	通	U+5996	yau1	y	au	1	jau1	HKILANG字典	
 妗	通	U+5997	kim1	k	im	1	kʰim1	HKILANG字典	
-妘	通	U+5998	yiun2	y	iun	2	jiun2	HKILANG字典	
+妘	通	U+5998	yun2	y	un	2	jun2	HKILANG字典	
 妙	通	U+5999	miau5	m	iau	5	miau5	HKILANG字典	
 妝	繁	U+599D	zong1	z	ong	1	tsoŋ1	HKILANG字典	
 妞	通	U+599E	ngiu3	ng	iu	3	ŋiu3	HKILANG字典	
@@ -1948,7 +1948,7 @@
 委	通	U+59D4	vui1	v	ui	1	vui1	HKILANG字典	
 姗	簡	U+59D7	san1	s	an	1	san1	HKILANG字典	
 姘	通	U+59D8	pin1	p	in	1	pʰin1	HKILANG字典	
-姚	通	U+59DA	yiau2	y	iau	2	jiau2	HKILANG字典	
+姚	通	U+59DA	yau2	y	au	2	jau2	HKILANG字典	
 姛	通	U+59DB	tung5	t	ung	5	tʰuŋ5	HKILANG字典	
 姜	通	U+59DC	giong1	g	iong	1	kioŋ1	HKILANG字典	
 姞	通	U+59DE	gied7	g	ied	7	kiet7	HKILANG字典	
@@ -2030,7 +2030,7 @@
 媒	通	U+5A92	moi2	m	oi	2	moi2	HKILANG字典	
 媓	通	U+5A93	fong2	f	ong	2	foŋ2	HKILANG字典	
 媚	通	U+5A9A	mi5	m	i	5	mi5	HKILANG字典	
-媛	通	U+5A9B	yien5	y	ien	5	jien5	HKILANG字典	
+媛	通	U+5A9B	yen5	y	en	5	jen5	HKILANG字典	
 媞	通	U+5A9E	ti2	t	i	2	tʰi2	HKILANG字典	
 媟	通	U+5A9F	sied7	s	ied	7	siet7	HKILANG字典	
 媢	通	U+5AA2	mau5	m	au	5	mau5	HKILANG字典	
@@ -2039,7 +2039,7 @@
 媪	簡	U+5AAA	vun3	v	un	3	vun3	HKILANG字典	
 媮	通	U+5AAE	yi2	y	i	2	ji2	HKILANG字典	
 媰	繁	U+5AB0	co1	c	o	1	tsʰo1	HKILANG字典	
-媱	通	U+5AB1	yiau2	y	iau	2	jiau2	HKILANG字典	
+媱	通	U+5AB1	yau2	y	au	2	jau2	HKILANG字典	
 媲	通	U+5AB2	pi5	p	i	5	pʰi5	HKILANG字典	
 媳	通	U+5AB3	sid7	s	id	7	sit7	HKILANG字典	
 媵	通	U+5AB5	yin3	y	in	3	jin3	HKILANG字典	
@@ -2068,7 +2068,7 @@
 嫠	通	U+5AE0	li2	l	i	2	li2	HKILANG字典	
 嫡	通	U+5AE1	did7	d	id	7	tit7	HKILANG字典	
 嫢	通	U+5AE2	gui1	g	ui	1	kui1	HKILANG字典	
-嫣	通	U+5AE3	yien1	y	ien	1	jien1	HKILANG字典	
+嫣	通	U+5AE3	yen1	y	en	1	jen1	HKILANG字典	
 嫥	通	U+5AE5	zon1	z	on	1	tson1	HKILANG字典	
 嫦	通	U+5AE6	song2	s	ong	2	soŋ2	HKILANG字典	
 嫩	通	U+5AE9	lun5	l	un	5	lun5	HKILANG字典	
@@ -2095,10 +2095,10 @@
 嬪	繁	U+5B2A	pin2	p	in	2	pʰin2	HKILANG字典	
 嬭	通	U+5B2D	lai1	l	ai	1	lai1	HKILANG字典	
 嬭	通	U+5B2D	len5	l	en	5	len5	HKILANG字典	食~、~瓜
-嬮	通	U+5B2E	yiam1	y	iam	1	jiam1	HKILANG字典	
+嬮	通	U+5B2E	yam1	y	am	1	jam1	HKILANG字典	
 嬰	繁	U+5B30	yin1	y	in	1	jin1	HKILANG字典	
 嬲	通	U+5B32	liau1	l	iau	1	liau1	HKILANG字典	
-嬴	通	U+5B34	yiang2	y	iang	2	jiaŋ2	HKILANG字典	
+嬴	通	U+5B34	yang2	y	ang	2	jaŋ2	HKILANG字典	
 嬷	簡	U+5B37	mo2	m	o	2	mo2	HKILANG字典	
 嬸	繁	U+5B38	sim3	s	im	3	sim3	HKILANG字典	
 孀	通	U+5B40	song1	s	ong	1	soŋ1	HKILANG字典	
@@ -2143,7 +2143,7 @@
 孿	繁	U+5B7F	lien2	l	ien	2	lien2	HKILANG字典	
 宁	通	U+5B81	cu1	c	u	1	tsʰu1	HKILANG字典	（門和屏之間）
 宁	簡	U+5B81	len2	l	en	2	len2	HKILANG字典	（＝寧）
-宂	通	U+5B82	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+宂	通	U+5B82	yung3	y	ung	3	juŋ3	HKILANG字典	
 它	通	U+5B83	ta1	t	a	1	tʰa1	HKILANG字典	
 宄	通	U+5B84	gui3	g	ui	3	kui3	HKILANG字典	
 宅	通	U+5B85	cag8	c	ag	8	tsʰak8	HKILANG字典	
@@ -2152,7 +2152,7 @@
 安	通	U+5B89	on1		on	1	on1	HKILANG字典	
 宋	通	U+5B8B	sung5	s	ung	5	suŋ5	HKILANG字典	
 完	通	U+5B8C	van2	v	an	2	van2	HKILANG字典	~全
-完	通	U+5B8C	yien2	y	ien	2	jien2	HKILANG字典	做~
+完	通	U+5B8C	yen2	y	en	2	jen2	HKILANG字典	做~
 宏	通	U+5B8F	fen2	f	en	2	fen2	HKILANG字典	
 宓	通	U+5B93	fug8	f	ug	8	fuk8	HKILANG字典	（姓）
 宓	通	U+5B93	med8	m	ed	8	met8	HKILANG字典	（安靜）
@@ -2179,10 +2179,10 @@
 宮	繁	U+5BAE	giung1	g	iung	1	kiuŋ1	HKILANG字典	
 宰	通	U+5BB0	zai3	z	ai	3	tsai3	HKILANG字典	
 害	通	U+5BB3	hoi5	h	oi	5	hoi5	HKILANG字典	
-宴	通	U+5BB4	yien5	y	ien	5	jien5	HKILANG字典	
+宴	通	U+5BB4	yen5	y	en	5	jen5	HKILANG字典	
 宵	通	U+5BB5	siau1	s	iau	1	siau1	HKILANG字典	
 家	通	U+5BB6	ga1	g	a	1	ka1	HKILANG字典	
-容	通	U+5BB9	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+容	通	U+5BB9	yung2	y	ung	2	juŋ2	HKILANG字典	
 宽	簡	U+5BBD	kon1	k	on	1	kʰon1	HKILANG字典	
 宾	簡	U+5BBE	bin1	b	in	1	pin1	HKILANG字典	
 宿	通	U+5BBF	sug7	s	ug	7	suk7	HKILANG字典	
@@ -2230,7 +2230,7 @@
 封	通	U+5C01	fung1	f	ung	1	fuŋ1	HKILANG字典	
 尃	通	U+5C03	fu1	f	u	1	fu1	HKILANG字典	
 射	通	U+5C04	sa5	s	a	5	sa5	HKILANG字典	~箭
-射	通	U+5C04	yia5	y	ia	5	jia5	HKILANG字典	僕~（秦官名）
+射	通	U+5C04	ya5	y	a	5	ja5	HKILANG字典	僕~（秦官名）
 射	通	U+5C04	yid8	y	id	8	jit8	HKILANG字典	（厭）
 将	簡	U+5C06	ziong1	z	iong	1	tsioŋ1	HKILANG字典	
 将	簡	U+5C06	ziong5	z	iong	5	tsioŋ5	HKILANG字典	
@@ -2262,7 +2262,7 @@
 尴	簡	U+5C34	gam1	g	am	1	kam1	HKILANG字典	
 尷	繁	U+5C37	gam1	g	am	1	kam1	HKILANG字典	
 尸	通	U+5C38	si1	s	i	1	si1	HKILANG字典	
-尹	通	U+5C39	yiun3	y	iun	3	jiun3	HKILANG字典	
+尹	通	U+5C39	yun3	y	un	3	jun3	HKILANG字典	
 尺	通	U+5C3A	cag7	c	ag	7	tsʰak7	HKILANG字典	
 尻	通	U+5C3B	kau1	k	au	1	kʰau1	HKILANG字典	
 尼	通	U+5C3C	li2	l	i	2	li2	HKILANG字典	
@@ -2362,7 +2362,7 @@
 峥	簡	U+5CE5	zen1	z	en	1	tsen1	HKILANG字典	
 峦	簡	U+5CE6	lan2	l	an	2	lan2	HKILANG字典	
 峨	通	U+5CE8	ngo2	ng	o	2	ŋo2	HKILANG字典	
-峪	通	U+5CEA	yiug8	y	iug	8	jiuk8	HKILANG字典	
+峪	通	U+5CEA	yug8	y	ug	8	juk8	HKILANG字典	
 峭	通	U+5CED	ciau5	c	iau	5	tsʰiau5	HKILANG字典	
 峯	繁	U+5CEF	fung1	f	ung	1	fuŋ1	HKILANG字典	
 峰	簡	U+5CF0	fung1	f	ung	1	fuŋ1	HKILANG字典	
@@ -2395,13 +2395,13 @@
 崤	通	U+5D24	ngau2	ng	au	2	ŋau2	HKILANG字典	
 崥	通	U+5D25	bi3	b	i	3	pi3	HKILANG字典	峽~
 崥	通	U+5D25	pi2	p	i	2	pʰi2	HKILANG字典	~崹
-崦	通	U+5D26	yiam1	y	iam	1	jiam1	HKILANG字典	
+崦	通	U+5D26	yam1	y	am	1	jam1	HKILANG字典	
 崩	通	U+5D29	ben1	b	en	1	pen1	HKILANG字典	
 崭	簡	U+5D2D	zam3	z	am	3	tsam3	HKILANG字典	
 崱	通	U+5D31	zed7	z	ed	7	tset7	HKILANG字典	
 崴	通	U+5D34	vui1	v	ui	1	vui1	HKILANG字典	
 崵	通	U+5D35	tong5	t	ong	5	tʰoŋ5	HKILANG字典	（＝碭）
-崵	通	U+5D35	yiong2	y	iong	2	jioŋ2	HKILANG字典	首~山
+崵	通	U+5D35	yong2	y	ong	2	joŋ2	HKILANG字典	首~山
 崶	通	U+5D36	fung1	f	ung	1	fuŋ1	HKILANG字典	
 崽	通	U+5D3D	zai3	z	ai	3	tsai3	HKILANG字典	
 崿	通	U+5D3F	ngog8	ng	og	8	ŋok8	HKILANG字典	
@@ -2567,7 +2567,7 @@
 并	簡	U+5E76	bin5	b	in	5	pin5	HKILANG字典	
 幸	通	U+5E78	hen5	h	en	5	hen5	HKILANG字典	
 幹	繁	U+5E79	gon5	g	on	5	kon5	HKILANG字典	
-幺	通	U+5E7A	yiau1	y	iau	1	jiau1	HKILANG字典	
+幺	通	U+5E7A	yau1	y	au	1	jau1	HKILANG字典	
 幻	通	U+5E7B	fam5	f	am	5	fam5	HKILANG字典	
 幼	通	U+5E7C	yiu5	y	iu	5	jiu5	HKILANG字典	
 幽	通	U+5E7D	yiu1	y	iu	1	jiu1	HKILANG字典	
@@ -2614,7 +2614,7 @@
 庵	通	U+5EB5	am1		am	1	am1	HKILANG字典	
 庶	通	U+5EB6	su5	s	u	5	su5	HKILANG字典	
 康	通	U+5EB7	kong1	k	ong	1	kʰoŋ1	HKILANG字典	
-庸	通	U+5EB8	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+庸	通	U+5EB8	yung2	y	ung	2	juŋ2	HKILANG字典	
 庹	通	U+5EB9	to2	t	o	2	tʰo2	HKILANG字典	
 庾	通	U+5EBE	yi3	y	i	3	ji3	HKILANG字典	
 廁	繁	U+5EC1	ci5	c	i	5	tsʰi5	HKILANG字典	
@@ -2644,9 +2644,9 @@
 廨	通	U+5EE8	hai5	h	ai	5	hai5	HKILANG字典	
 廬	繁	U+5EEC	lu2	l	u	2	lu2	HKILANG字典	
 廯	通	U+5EEF	sien3	s	ien	3	sien3	HKILANG字典	
-廱	通	U+5EF1	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+廱	通	U+5EF1	yung1	y	ung	1	juŋ1	HKILANG字典	
 廳	繁	U+5EF3	tiang1	t	iang	1	tʰiaŋ1	HKILANG字典	
-延	通	U+5EF6	yien2	y	ien	2	jien2	HKILANG字典	
+延	通	U+5EF6	yen2	y	en	2	jen2	HKILANG字典	
 廷	通	U+5EF7	tin2	t	in	2	tʰin2	HKILANG字典	
 建	通	U+5EFA	gien5	g	ien	5	kien5	HKILANG字典	
 廾	通	U+5EFE	giung3	g	iung	3	kiuŋ3	HKILANG字典	
@@ -2659,7 +2659,7 @@
 异	簡	U+5F02	yi5	y	i	5	ji5	HKILANG字典	
 弃	簡	U+5F03	hi5	h	i	5	hi5	HKILANG字典	
 弄	通	U+5F04	lung5	l	ung	5	luŋ5	HKILANG字典	
-弇	通	U+5F07	yiam3	y	iam	3	jiam3	HKILANG字典	
+弇	通	U+5F07	yam3	y	am	3	jam3	HKILANG字典	
 弈	通	U+5F08	yid8	y	id	8	jit8	HKILANG字典	
 弊	通	U+5F0A	bi5	b	i	5	pi5	HKILANG字典	
 弋	通	U+5F0B	yid8	y	id	8	jit8	HKILANG字典	
@@ -2719,7 +2719,7 @@
 彤	通	U+5F64	tung2	t	ung	2	tʰuŋ2	HKILANG字典	
 彥	繁	U+5F65	ngien5	ng	ien	5	ŋien5	HKILANG字典	
 彦	簡	U+5F66	ngien5	ng	ien	5	ŋien5	HKILANG字典	
-彧	通	U+5F67	yiug7	y	iug	7	jiuk7	HKILANG字典	
+彧	通	U+5F67	yug7	y	ug	7	juk7	HKILANG字典	
 彩	通	U+5F69	cai3	c	ai	3	tsʰai3	HKILANG字典	
 彪	通	U+5F6A	biau1	b	iau	1	piau1	HKILANG字典	
 彫	繁	U+5F6B	diau1	d	iau	1	tiau1	HKILANG字典	
@@ -2727,7 +2727,7 @@
 彭	通	U+5F6D	pang2	p	ang	2	pʰaŋ2	HKILANG字典	
 彯	通	U+5F6F	piau1	p	iau	1	pʰiau1	HKILANG字典	
 彰	通	U+5F70	zong1	z	ong	1	tsoŋ1	HKILANG字典	
-影	通	U+5F71	yiang3	y	iang	3	jiaŋ3	HKILANG字典	
+影	通	U+5F71	yang3	y	ang	3	jaŋ3	HKILANG字典	
 彳	通	U+5F73	cid7	c	id	7	tsʰit7	HKILANG字典	
 彴	通	U+5F74	sog7	s	og	7	sok7	HKILANG字典	
 彷	通	U+5F77	fong3	f	ong	3	foŋ3	HKILANG字典	
@@ -2745,7 +2745,7 @@
 待	通	U+5F85	toi5	t	oi	5	tʰoi5	HKILANG字典	
 徇	通	U+5F87	sun2	s	un	2	sun2	HKILANG字典	
 很	通	U+5F88	hen3	h	en	3	hen3	HKILANG字典	
-徉	通	U+5F89	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+徉	通	U+5F89	yong2	y	ong	2	joŋ2	HKILANG字典	
 徊	通	U+5F8A	fui2	f	ui	2	fui2	HKILANG字典	
 律	通	U+5F8B	lud8	l	ud	8	lut8	HKILANG字典	
 後	繁	U+5F8C	heu1	h	eu	1	heu1	HKILANG字典	背~、~背
@@ -2769,7 +2769,7 @@
 復	繁	U+5FA9	fug8	f	ug	8	fuk8	HKILANG字典	
 循	通	U+5FAA	sun2	s	un	2	sun2	HKILANG字典	
 徬	通	U+5FAC	pong2	p	ong	2	pʰoŋ2	HKILANG字典	
-徭	通	U+5FAD	yiau2	y	iau	2	jiau2	HKILANG字典	
+徭	通	U+5FAD	yau2	y	au	2	jau2	HKILANG字典	
 微	通	U+5FAE	mi2	m	i	2	mi2	HKILANG字典	
 徯	通	U+5FAF	hi1	h	i	1	hi1	HKILANG字典	
 徵	繁	U+5FB5	zin1	z	in	1	tsin1	HKILANG字典	
@@ -2828,7 +2828,7 @@
 怌	通	U+600C	pi1	p	i	1	pʰi1	HKILANG字典	
 怍	通	U+600D	zog7	z	og	7	tsok7	HKILANG字典	
 怎	通	U+600E	zen1	z	en	1	tsen1	HKILANG字典	
-怏	通	U+600F	yiong5	y	iong	5	jioŋ5	HKILANG字典	
+怏	通	U+600F	yong5	y	ong	5	joŋ5	HKILANG字典	
 怐	通	U+6010	keu5	k	eu	5	kʰeu5	HKILANG字典	
 怒	通	U+6012	lu5	l	u	5	lu5	HKILANG字典	
 怓	通	U+6013	lau2	l	au	2	lau2	HKILANG字典	
@@ -2848,7 +2848,7 @@
 怦	通	U+6026	pin1	p	in	1	pʰin1	HKILANG字典	
 性	通	U+6027	siang5	s	iang	5	siaŋ5	HKILANG字典	心~
 性	通	U+6027	sin5	s	in	5	sin5	HKILANG字典	~格、個~
-怨	通	U+6028	yien5	y	ien	5	jien5	HKILANG字典	
+怨	通	U+6028	yen5	y	en	5	jen5	HKILANG字典	
 怩	通	U+6029	li2	l	i	2	li2	HKILANG字典	
 怪	通	U+602A	gai5	g	ai	5	kai5	HKILANG字典	
 怫	通	U+602B	fud7	f	ud	7	fut7	HKILANG字典	
@@ -2877,7 +2877,7 @@
 恓	通	U+6053	si1	s	i	1	si1	HKILANG字典	
 恔	通	U+6054	gau3	g	au	3	kau3	HKILANG字典	
 恕	通	U+6055	su5	s	u	5	su5	HKILANG字典	
-恙	通	U+6059	yiong5	y	iong	5	jioŋ5	HKILANG字典	
+恙	通	U+6059	yong5	y	ong	5	joŋ5	HKILANG字典	
 恚	通	U+605A	fui5	f	ui	5	fui5	HKILANG字典	
 恛	通	U+605B	fui2	f	ui	2	fui2	HKILANG字典	
 恝	通	U+605D	kad7	k	ad	7	kʰat7	HKILANG字典	
@@ -2906,11 +2906,11 @@
 恼	簡	U+607C	lau1	l	au	1	lau1	HKILANG字典	（不高興）
 恼	簡	U+607C	lau3	l	au	3	lau3	HKILANG字典	~火
 恽	簡	U+607D	vun3	v	un	3	vun3	HKILANG字典	
-恿	通	U+607F	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+恿	通	U+607F	yung3	y	ung	3	juŋ3	HKILANG字典	
 悁	通	U+6081	gien1	g	ien	1	kien1	HKILANG字典	
 悃	通	U+6083	kun3	k	un	3	kʰun3	HKILANG字典	
 悄	通	U+6084	ciau3	c	iau	3	tsʰiau3	HKILANG字典	
-悅	繁	U+6085	yied8	y	ied	8	jiet8	HKILANG字典	
+悅	繁	U+6085	yed8	y	ed	8	jet8	HKILANG字典	
 悇	通	U+6087	tu2	t	u	2	tʰu2	HKILANG字典	
 悈	通	U+6088	gai5	g	ai	5	kai5	HKILANG字典	
 悉	通	U+6089	sid7	s	id	7	sit7	HKILANG字典	
@@ -2928,7 +2928,7 @@
 悟	通	U+609F	ngu5	ng	u	5	ŋu5	HKILANG字典	
 悠	通	U+60A0	yiu2	y	iu	2	jiu2	HKILANG字典	
 患	通	U+60A3	fam5	f	am	5	fam5	HKILANG字典	
-悦	簡	U+60A6	yied8	y	ied	8	jiet8	HKILANG字典	
+悦	簡	U+60A6	yed8	y	ed	8	jet8	HKILANG字典	
 您	通	U+60A8	lin2	l	in	2	lin2	HKILANG字典	
 悫	簡	U+60AB	kog7	k	og	7	kʰok7	HKILANG字典	
 悬	簡	U+60AC	hien2	h	ien	2	hien2	HKILANG字典	
@@ -2958,7 +2958,7 @@
 惊	簡	U+60CA	liong2	l	iong	2	lioŋ2	HKILANG字典	（＝悲）
 惊	簡	U+60CA	gin1	g	in	1	kin1	HKILANG字典	~喜
 惋	通	U+60CB	van3	v	an	3	van3	HKILANG字典	
-惌	通	U+60CC	yien1	y	ien	1	jien1	HKILANG字典	
+惌	通	U+60CC	yen1	y	en	1	jen1	HKILANG字典	
 惎	通	U+60CE	ki5	k	i	5	kʰi5	HKILANG字典	
 惑	通	U+60D1	fed8	f	ed	8	fet8	HKILANG字典	
 惓	通	U+60D3	kien2	k	ien	2	kʰien2	HKILANG字典	
@@ -3026,7 +3026,7 @@
 愨	繁	U+6128	kog7	k	og	7	kʰok7	HKILANG字典	
 愫	通	U+612B	su5	s	u	5	su5	HKILANG字典	
 愬	通	U+612C	su5	s	u	5	su5	HKILANG字典	
-愮	通	U+612E	yiau2	y	iau	2	jiau2	HKILANG字典	
+愮	通	U+612E	yau2	y	au	2	jau2	HKILANG字典	
 愲	通	U+6132	gud7	g	ud	7	kut7	HKILANG字典	
 愴	繁	U+6134	cong3	c	ong	3	tsʰoŋ3	HKILANG字典	
 愶	通	U+6136	hiab8	h	iab	8	hiap8	HKILANG字典	
@@ -3068,13 +3068,13 @@
 慰	通	U+6170	vui3	v	ui	3	vui3	HKILANG字典	
 慱	通	U+6171	ton2	t	on	2	tʰon2	HKILANG字典	
 慳	繁	U+6173	han1	h	an	1	han1	HKILANG字典	
-慵	通	U+6175	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+慵	通	U+6175	yung2	y	ung	2	juŋ2	HKILANG字典	
 慶	繁	U+6176	kin5	k	in	5	kʰin5	HKILANG字典	
 慷	通	U+6177	kong3	k	ong	3	kʰoŋ3	HKILANG字典	
 慹	通	U+6179	zib7	z	ib	7	tsip7	HKILANG字典	
 慺	繁	U+617A	leu2	l	eu	2	leu2	HKILANG字典	
 慼	繁	U+617C	cid7	c	id	7	tsʰit7	HKILANG字典	
-慾	繁	U+617E	yiug8	y	iug	8	jiuk8	HKILANG字典	
+慾	繁	U+617E	yug8	y	ug	8	juk8	HKILANG字典	
 憀	通	U+6180	liau2	l	iau	2	liau2	HKILANG字典	
 憂	繁	U+6182	yiu1	y	iu	1	jiu1	HKILANG字典	
 憃	通	U+6183	zung1	z	ung	1	tsuŋ1	HKILANG字典	
@@ -3129,7 +3129,7 @@
 懤	繁	U+61E4	ciu3	c	iu	3	tsʰiu3	HKILANG字典	
 懥	通	U+61E5	zi5	z	i	5	tsi5	HKILANG字典	
 懦	通	U+61E6	lo5	l	o	5	lo5	HKILANG字典	
-懩	通	U+61E9	yiong3	y	iong	3	jioŋ3	HKILANG字典	
+懩	通	U+61E9	yong3	y	ong	3	joŋ3	HKILANG字典	
 懭	通	U+61ED	kong3	k	ong	3	kʰoŋ3	HKILANG字典	
 懮	通	U+61EE	yiu2	y	iu	2	jiu2	HKILANG字典	
 懰	通	U+61F0	liu3	l	iu	3	liu3	HKILANG字典	
@@ -3152,12 +3152,12 @@
 戇	繁	U+6207	ngong5	ng	ong	5	ŋoŋ5	HKILANG字典	（笨）
 戇	繁	U+6207	zong5	z	ong	5	tsoŋ5	HKILANG字典	愚~
 戈	通	U+6208	go1	g	o	1	ko1	HKILANG字典	
-戉	通	U+6209	yied8	y	ied	8	jiet8	HKILANG字典	
+戉	通	U+6209	yed8	y	ed	8	jet8	HKILANG字典	
 戊	通	U+620A	vu5	v	u	5	vu5	HKILANG字典	
 戋	簡	U+620B	zien1	z	ien	1	tsien1	HKILANG字典	
 戌	通	U+620C	sud7	s	ud	7	sut7	HKILANG字典	
 戍	通	U+620D	su3	s	u	3	su3	HKILANG字典	
-戎	通	U+620E	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+戎	通	U+620E	yung2	y	ung	2	juŋ2	HKILANG字典	
 戏	簡	U+620F	hi5	h	i	5	hi5	HKILANG字典	
 成	通	U+6210	cang2	c	ang	2	tsʰaŋ2	HKILANG字典	米~
 成	通	U+6210	sang2	s	ang	2	saŋ2	HKILANG字典	~日（整天）
@@ -3203,7 +3203,7 @@
 扇	通	U+6247	sien5	s	ien	5	sien5	HKILANG字典	
 扈	通	U+6248	fu5	f	u	5	fu5	HKILANG字典	
 扉	通	U+6249	fui1	f	ui	1	fui1	HKILANG字典	
-扊	通	U+624A	yiam3	y	iam	3	jiam3	HKILANG字典	
+扊	通	U+624A	yam3	y	am	3	jam3	HKILANG字典	
 手	通	U+624B	siu3	s	iu	3	siu3	HKILANG字典	
 才	通	U+624D	coi2	c	oi	2	tsʰoi2	HKILANG字典	
 才	簡	U+624D	cai2	c	ai	2	tsʰai2	HKILANG字典	
@@ -3229,11 +3229,11 @@
 扩	簡	U+6269	kog7	k	og	7	kʰok7	HKILANG字典	
 扪	簡	U+626A	mun2	m	un	2	mun2	HKILANG字典	
 扫	簡	U+626B	sau5	s	au	5	sau5	HKILANG字典	
-扬	簡	U+626C	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+扬	簡	U+626C	yong2	y	ong	2	joŋ2	HKILANG字典	
 扭	通	U+626D	ngiu3	ng	iu	3	ŋiu3	HKILANG字典	
 扮	通	U+626E	pan5	p	an	5	pʰan5	HKILANG字典	
 扯	通	U+626F	ca3	c	a	3	tsʰa3	HKILANG字典	
-扰	簡	U+6270	yiau3	y	iau	3	jiau3	HKILANG字典	
+扰	簡	U+6270	yau3	y	au	3	jau3	HKILANG字典	
 扱	通	U+6271	cab7	c	ab	7	tsʰap7	HKILANG字典	（插）
 扱	通	U+6271	kib7	k	ib	7	kʰip7	HKILANG字典	（收斂）
 扲	通	U+6272	lem2	l	em	2	lem2	HKILANG字典	
@@ -3255,7 +3255,7 @@
 抉	通	U+6289	gied7	g	ied	7	kiet7	HKILANG字典	
 把	通	U+628A	ba3	b	a	3	pa3	HKILANG字典	
 抌	通	U+628C	dem3	d	em	3	tem3	HKILANG字典	
-抎	通	U+628E	yiun3	y	iun	3	jiun3	HKILANG字典	
+抎	通	U+628E	yun3	y	un	3	jun3	HKILANG字典	
 抑	通	U+6291	yid7	y	id	7	jit7	HKILANG字典	
 抒	通	U+6292	su3	s	u	3	su3	HKILANG字典	
 抓	通	U+6293	zau3	z	au	3	tsau3	HKILANG字典	
@@ -3277,7 +3277,7 @@
 抪	通	U+62AA	bu5	b	u	5	pu5	HKILANG字典	
 披	通	U+62AB	pi1	p	i	1	pʰi1	HKILANG字典	
 抬	通	U+62AC	toi2	t	oi	2	tʰoi2	HKILANG字典	
-抰	通	U+62B0	yiong3	y	iong	3	jioŋ3	HKILANG字典	
+抰	通	U+62B0	yong3	y	ong	3	joŋ3	HKILANG字典	
 抱	通	U+62B1	pau1	p	au	1	pʰau1	HKILANG字典	
 抵	通	U+62B5	dai3	d	ai	3	tai3	HKILANG字典	
 抶	通	U+62B6	zid7	z	id	7	tsit7	HKILANG字典	
@@ -3316,7 +3316,7 @@
 拟	簡	U+62DF	ngi3	ng	i	3	ŋi3	HKILANG字典	
 拢	簡	U+62E2	lung3	l	ung	3	luŋ3	HKILANG字典	
 拣	簡	U+62E3	gan3	g	an	3	kan3	HKILANG字典	
-拥	簡	U+62E5	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+拥	簡	U+62E5	yung3	y	ung	3	juŋ3	HKILANG字典	
 拦	簡	U+62E6	lan2	l	an	2	lan2	HKILANG字典	
 拧	簡	U+62E7	len2	l	en	2	len2	HKILANG字典	
 拨	簡	U+62E8	pad7	p	ad	7	pʰat7	HKILANG字典	
@@ -3445,7 +3445,7 @@
 掙	繁	U+6399	zang5	z	ang	5	tsaŋ5	HKILANG字典	
 掛	繁	U+639B	ga5	g	a	5	ka5	HKILANG字典	
 掝	通	U+639D	fed8	f	ed	8	fet8	HKILANG字典	
-掞	通	U+639E	yiam5	y	iam	5	jiam5	HKILANG字典	
+掞	通	U+639E	yam5	y	am	5	jam5	HKILANG字典	
 掟	通	U+639F	diang5	d	iang	5	tiaŋ5	HKILANG字典	
 掠	通	U+63A0	liog8	l	iog	8	liok8	HKILANG字典	
 採	繁	U+63A1	cai3	c	ai	3	tsʰai3	HKILANG字典	
@@ -3457,7 +3457,7 @@
 控	通	U+63A7	kung5	k	ung	5	kʰuŋ5	HKILANG字典	
 推	通	U+63A8	toi1	t	oi	1	tʰoi1	HKILANG字典	~懶
 推	通	U+63A8	tui1	t	ui	1	tʰui1	HKILANG字典	
-掩	通	U+63A9	yiam3	y	iam	3	jiam3	HKILANG字典	
+掩	通	U+63A9	yam3	y	am	3	jam3	HKILANG字典	
 措	通	U+63AA	cu5	c	u	5	tsʰu5	HKILANG字典	
 掫	通	U+63AB	zeu1	z	eu	1	tseu1	HKILANG字典	
 掬	通	U+63AC	kiug7	k	iug	7	kʰiuk7	HKILANG字典	
@@ -3471,7 +3471,7 @@
 掺	簡	U+63BA	cam1	c	am	1	tsʰam1	HKILANG字典	
 掼	簡	U+63BC	gon5	g	on	5	kon5	HKILANG字典	
 掽	通	U+63BD	pang5	p	ang	5	pʰaŋ5	HKILANG字典	
-掾	通	U+63BE	yien2	y	ien	2	jien2	HKILANG字典	
+掾	通	U+63BE	yen2	y	en	2	jen2	HKILANG字典	
 揀	繁	U+63C0	gan3	g	an	3	kan3	HKILANG字典	
 揃	通	U+63C3	zien5	z	ien	5	tsien5	HKILANG字典	
 揄	通	U+63C4	yi2	y	i	2	ji2	HKILANG字典	
@@ -3487,12 +3487,12 @@
 插	通	U+63D2	cab7	c	ab	7	tsʰap7	HKILANG字典	
 揖	通	U+63D6	yib7	y	ib	7	jip7	HKILANG字典	
 揗	通	U+63D7	sun2	s	un	2	sun2	HKILANG字典	
-揚	繁	U+63DA	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+揚	繁	U+63DA	yong2	y	ong	2	joŋ2	HKILANG字典	
 換	繁	U+63DB	von5	v	on	5	von5	HKILANG字典	
-揜	通	U+63DC	yiam3	y	iam	3	jiam3	HKILANG字典	
+揜	通	U+63DC	yam3	y	am	3	jam3	HKILANG字典	
 揝	通	U+63DD	zam5	z	am	5	tsam5	HKILANG字典	
 揞	通	U+63DE	em1		em	1	em1	HKILANG字典	
-揠	通	U+63E0	yied7	y	ied	7	jiet7	HKILANG字典	
+揠	通	U+63E0	yed7	y	ed	7	jet7	HKILANG字典	
 握	通	U+63E1	vog7	v	og	7	vok7	HKILANG字典	
 揣	通	U+63E3	cui3	c	ui	3	tsʰui3	HKILANG字典	
 揥	通	U+63E5	di5	d	i	5	ti5	HKILANG字典	
@@ -3506,9 +3506,9 @@
 揲	通	U+63F2	sied8	s	ied	8	siet8	HKILANG字典	~法
 揲	通	U+63F2	tiab8	t	iab	8	tʰiap8	HKILANG字典	~貫萬物
 揳	通	U+63F3	sied7	s	ied	7	siet7	HKILANG字典	
-援	通	U+63F4	yien1	y	ien	1	jien1	HKILANG字典	
+援	通	U+63F4	yen1	y	en	1	jen1	HKILANG字典	
 揵	通	U+63F5	kien2	k	ien	2	kʰien2	HKILANG字典	
-揶	通	U+63F6	yia2	y	ia	2	jia2	HKILANG字典	
+揶	通	U+63F6	ya2	y	a	2	ja2	HKILANG字典	
 揸	通	U+63F8	za1	z	a	1	tsa1	HKILANG字典	
 揽	簡	U+63FD	lam3	l	am	3	lam3	HKILANG字典	
 揾	簡	U+63FE	vun3	v	un	3	vun3	HKILANG字典	
@@ -3531,7 +3531,7 @@
 搓	通	U+6413	cai1	c	ai	1	tsʰai1	HKILANG字典	
 搔	通	U+6414	sau1	s	au	1	sau1	HKILANG字典	
 搕	通	U+6415	hab8	h	ab	8	hap8	HKILANG字典	
-搖	繁	U+6416	yiau2	y	iau	2	jiau2	HKILANG字典	
+搖	繁	U+6416	yau2	y	au	2	jau2	HKILANG字典	
 搗	繁	U+6417	dau3	d	au	3	tau3	HKILANG字典	
 搘	通	U+6418	zi1	z	i	1	tsi1	HKILANG字典	
 搛	通	U+641B	giam1	g	iam	1	kiam1	HKILANG字典	
@@ -3563,7 +3563,7 @@
 摄	簡	U+6444	ngiab7	ng	iab	7	ŋiap7	HKILANG字典	
 摅	簡	U+6445	su1	s	u	1	su1	HKILANG字典	
 摆	簡	U+6446	bai3	b	ai	3	pai3	HKILANG字典	
-摇	簡	U+6447	yiau2	y	iau	2	jiau2	HKILANG字典	
+摇	簡	U+6447	yau2	y	au	2	jau2	HKILANG字典	
 摈	簡	U+6448	bin3	b	in	3	pin3	HKILANG字典	
 摊	簡	U+644A	tan1	t	an	1	tʰan1	HKILANG字典	
 摋	繁	U+644B	sad7	s	ad	7	sat7	HKILANG字典	
@@ -3646,7 +3646,7 @@
 撽	通	U+64BD	gid7	g	id	7	kit7	HKILANG字典	
 撾	繁	U+64BE	go1	g	o	1	ko1	HKILANG字典	
 撿	繁	U+64BF	giam3	g	iam	3	kiam3	HKILANG字典	
-擁	繁	U+64C1	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+擁	繁	U+64C1	yung3	y	ung	3	juŋ3	HKILANG字典	
 擂	通	U+64C2	lui2	l	ui	2	lui2	HKILANG字典	
 擃	通	U+64C3	long3	l	ong	3	loŋ3	HKILANG字典	
 擄	繁	U+64C4	lu3	l	u	3	lu3	HKILANG字典	
@@ -3684,7 +3684,7 @@
 擺	繁	U+64FA	bai3	b	ai	3	pai3	HKILANG字典	
 擻	繁	U+64FB	seu3	s	eu	3	seu3	HKILANG字典	
 擽	繁	U+64FD	liog8	l	iog	8	liok8	HKILANG字典	
-擾	繁	U+64FE	yiau3	y	iau	3	jiau3	HKILANG字典	
+擾	繁	U+64FE	yau3	y	au	3	jau3	HKILANG字典	
 擿	通	U+64FF	tid7	t	id	7	tʰit7	HKILANG字典	
 攀	通	U+6500	pan1	p	an	1	pʰan1	HKILANG字典	
 攃	通	U+6503	cad7	c	ad	7	tsʰat7	HKILANG字典	
@@ -3697,7 +3697,7 @@
 攒	簡	U+6512	zon1	z	on	1	tson1	HKILANG字典	
 攔	繁	U+6514	lan2	l	an	2	lan2	HKILANG字典	
 攖	繁	U+6516	yin1	y	in	1	jin1	HKILANG字典	
-攘	通	U+6518	yiong5	y	iong	5	jioŋ5	HKILANG字典	
+攘	通	U+6518	yong5	y	ong	5	joŋ5	HKILANG字典	
 攙	繁	U+6519	cam1	c	am	1	tsʰam1	HKILANG字典	
 攛	繁	U+651B	con3	c	on	3	tsʰon3	HKILANG字典	
 攜	繁	U+651C	hi1	h	i	1	hi1	HKILANG字典	
@@ -3747,7 +3747,7 @@
 敢	通	U+6562	gam3	g	am	3	kam3	HKILANG字典	
 散	通	U+6563	san3	s	an	3	san3	HKILANG字典	藥~
 散	通	U+6563	san5	s	an	5	san5	HKILANG字典	~播
-敥	通	U+6565	yiam5	y	iam	5	jiam5	HKILANG字典	
+敥	通	U+6565	yam5	y	am	5	jam5	HKILANG字典	
 敦	通	U+6566	dun1	d	un	1	tun1	HKILANG字典	
 敧	通	U+6567	ki1	k	i	1	kʰi1	HKILANG字典	
 敨	通	U+6568	teu3	t	eu	3	tʰeu3	HKILANG字典	
@@ -3837,7 +3837,7 @@
 旱	通	U+65F1	hon1	h	on	1	hon1	HKILANG字典	
 时	簡	U+65F6	si2	s	i	2	si2	HKILANG字典	
 旷	簡	U+65F7	kong5	k	ong	5	kʰoŋ5	HKILANG字典	
-旸	簡	U+65F8	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+旸	簡	U+65F8	yong2	y	ong	2	joŋ2	HKILANG字典	
 旺	通	U+65FA	vong5	v	ong	5	voŋ5	HKILANG字典	
 旻	通	U+65FB	men3	m	en	3	men3	HKILANG字典	
 昂	通	U+6602	ngong2	ng	ong	2	ŋoŋ2	HKILANG字典	
@@ -3857,13 +3857,13 @@
 昔	通	U+6614	sid8	s	id	8	sit8	HKILANG字典	
 昕	通	U+6615	hiun1	h	iun	1	hiun1	HKILANG字典	
 昙	簡	U+6619	tam2	t	am	2	tʰam2	HKILANG字典	
-昜	通	U+661C	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+昜	通	U+661C	yong2	y	ong	2	joŋ2	HKILANG字典	
 昝	通	U+661D	cam5	c	am	5	tsʰam5	HKILANG字典	
 星	通	U+661F	sang1	s	ang	1	saŋ1	HKILANG字典	零~
 星	通	U+661F	sen1	s	en	1	sen1	HKILANG字典	壽~公
 星	通	U+661F	sin1	s	in	1	sin1	HKILANG字典	~球
-映	通	U+6620	yiang3	y	iang	3	jiaŋ3	HKILANG字典	~照
-映	通	U+6620	yiong3	y	iong	3	jioŋ3	HKILANG字典	掩~
+映	通	U+6620	yang3	y	ang	3	jaŋ3	HKILANG字典	~照
+映	通	U+6620	yong3	y	ong	3	joŋ3	HKILANG字典	掩~
 昡	通	U+6621	hien5	h	ien	5	hien5	HKILANG字典	
 昢	通	U+6622	pud8	p	ud	8	pʰut8	HKILANG字典	
 春	通	U+6625	cun1	c	un	1	tsʰun1	HKILANG字典	
@@ -3871,7 +3871,7 @@
 昨	通	U+6628	zog7	z	og	7	tsok7	HKILANG字典	
 昭	通	U+662D	zau1	z	au	1	tsau1	HKILANG字典	
 是	通	U+662F	si5	s	i	5	si5	HKILANG字典	
-昱	通	U+6631	yiug7	y	iug	7	jiuk7	HKILANG字典	
+昱	通	U+6631	yug7	y	ug	7	juk7	HKILANG字典	
 昳	通	U+6633	died7	d	ied	7	tiet7	HKILANG字典	
 昴	通	U+6634	mau1	m	au	1	mau1	HKILANG字典	
 昵	通	U+6635	lid8	l	id	8	lit8	HKILANG字典	
@@ -3889,10 +3889,10 @@
 晏	通	U+664F	an5		an	5	an5	HKILANG字典	
 晒	簡	U+6652	sai5	s	ai	5	sai5	HKILANG字典	
 晓	簡	U+6653	hiau3	h	iau	3	hiau3	HKILANG字典	
-晔	簡	U+6654	yiab8	y	iab	8	jiap8	HKILANG字典	
+晔	簡	U+6654	yab8	y	ab	8	jap8	HKILANG字典	
 晕	簡	U+6655	fun2	f	un	2	fun2	HKILANG字典	~厥
 晕	簡	U+6655	vin2	v	in	2	vin2	HKILANG字典	頭~
-晕	簡	U+6655	yiun5	y	iun	5	jiun5	HKILANG字典	日~
+晕	簡	U+6655	yun5	y	un	5	jun5	HKILANG字典	日~
 晖	簡	U+6656	fui1	f	ui	1	fui1	HKILANG字典	
 晙	通	U+6659	zun5	z	un	5	tsun5	HKILANG字典	
 晚	通	U+665A	man1	m	an	1	man1	HKILANG字典	
@@ -3915,7 +3915,7 @@
 晷	通	U+6677	gui3	g	ui	3	kui3	HKILANG字典	
 晸	通	U+6678	zin3	z	in	3	tsin3	HKILANG字典	
 智	通	U+667A	zi5	z	i	5	tsi5	HKILANG字典	
-晻	通	U+667B	yiam3	y	iam	3	jiam3	HKILANG字典	
+晻	通	U+667B	yam3	y	am	3	jam3	HKILANG字典	
 晼	通	U+667C	von3	v	on	3	von3	HKILANG字典	
 晾	通	U+667E	long5	l	ong	5	loŋ5	HKILANG字典	
 暂	簡	U+6682	ciam5	c	iam	5	tsʰiam5	HKILANG字典	
@@ -3924,16 +3924,16 @@
 暇	通	U+6687	ha5	h	a	5	ha5	HKILANG字典	
 暈	繁	U+6688	fun2	f	un	2	fun2	HKILANG字典	~厥
 暈	繁	U+6688	vin2	v	in	2	vin2	HKILANG字典	頭~
-暈	繁	U+6688	yiun5	y	iun	5	jiun5	HKILANG字典	日~
+暈	繁	U+6688	yun5	y	un	5	jun5	HKILANG字典	日~
 暉	繁	U+6689	fui1	f	ui	1	fui1	HKILANG字典	
 暋	通	U+668B	min1	m	in	1	min1	HKILANG字典	
 暌	通	U+668C	kui2	k	ui	2	kʰui2	HKILANG字典	
-暍	通	U+668D	yied7	y	ied	7	jiet7	HKILANG字典	
+暍	通	U+668D	yed7	y	ed	7	jet7	HKILANG字典	
 暐	繁	U+6690	vui3	v	ui	3	vui3	HKILANG字典	
 暑	通	U+6691	cu3	c	u	3	tsʰu3	HKILANG字典	
 暖	通	U+6696	lon1	l	on	1	lon1	HKILANG字典	
 暗	通	U+6697	am5		am	5	am5	HKILANG字典	
-暘	繁	U+6698	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+暘	繁	U+6698	yong2	y	ong	2	joŋ2	HKILANG字典	
 暝	通	U+669D	men2	m	en	2	men2	HKILANG字典	晦~
 暝	通	U+669D	men5	m	en	5	men5	HKILANG字典	（夜）
 暠	通	U+66A0	hau1	h	au	1	hau1	HKILANG字典	
@@ -3951,7 +3951,7 @@
 暹	通	U+66B9	siam1	s	iam	1	siam1	HKILANG字典	
 暾	通	U+66BE	dun1	d	un	1	tun1	HKILANG字典	
 曀	通	U+66C0	yi5	y	i	5	ji5	HKILANG字典	
-曄	繁	U+66C4	yiab8	y	iab	8	jiap8	HKILANG字典	
+曄	繁	U+66C4	yab8	y	ab	8	jap8	HKILANG字典	
 曆	繁	U+66C6	lag8	l	ag	8	lak8	HKILANG字典	
 曇	繁	U+66C7	tam2	t	am	2	tʰam2	HKILANG字典	
 曈	通	U+66C8	tung2	t	ung	2	tʰuŋ2	HKILANG字典	
@@ -3961,7 +3961,7 @@
 曙	通	U+66D9	su5	s	u	5	su5	HKILANG字典	
 曚	通	U+66DA	mung2	m	ung	2	muŋ2	HKILANG字典	
 曛	通	U+66DB	hiun1	h	iun	1	hiun1	HKILANG字典	
-曜	通	U+66DC	yiau5	y	iau	5	jiau5	HKILANG字典	
+曜	通	U+66DC	yau5	y	au	5	jau5	HKILANG字典	
 曝	通	U+66DD	pug8	p	ug	8	pʰuk8	HKILANG字典	
 曠	繁	U+66E0	kong5	k	ong	5	kʰoŋ5	HKILANG字典	
 曦	通	U+66E6	hi1	h	i	1	hi1	HKILANG字典	
@@ -3969,7 +3969,7 @@
 曩	通	U+66E9	long3	l	ong	3	loŋ3	HKILANG字典	
 曬	繁	U+66EC	sai5	s	ai	5	sai5	HKILANG字典	
 曭	通	U+66ED	dong3	d	ong	3	toŋ3	HKILANG字典	
-曰	通	U+66F0	yied7	y	ied	7	jiet7	HKILANG字典	
+曰	通	U+66F0	yed7	y	ed	7	jet7	HKILANG字典	
 曱	通	U+66F1	cad8	c	ad	8	tsʰat8	HKILANG字典	
 曲	通	U+66F2	kiug7	k	iug	7	kʰiuk7	HKILANG字典	
 曳	通	U+66F3	yi3	y	i	3	ji3	HKILANG字典	
@@ -4049,7 +4049,7 @@
 杠	通	U+6760	gong5	g	ong	5	koŋ5	HKILANG字典	（＝槓）
 条	簡	U+6761	tiau2	t	iau	2	tʰiau2	HKILANG字典	
 来	簡	U+6765	loi2	l	oi	2	loi2	HKILANG字典	
-杨	簡	U+6768	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+杨	簡	U+6768	yong2	y	ong	2	joŋ2	HKILANG字典	
 杩	簡	U+6769	ma5	m	a	5	ma5	HKILANG字典	
 杪	通	U+676A	miau3	m	iau	3	miau3	HKILANG字典	
 杬	通	U+676C	ngien2	ng	ien	2	ŋien2	HKILANG字典	
@@ -4180,7 +4180,7 @@
 栳	通	U+6833	lau3	l	au	3	lau3	HKILANG字典	
 栴	通	U+6834	zien1	z	ien	1	tsien1	HKILANG字典	
 栵	通	U+6835	lied8	l	ied	8	liet8	HKILANG字典	
-样	簡	U+6837	yiong5	y	iong	5	jioŋ5	HKILANG字典	
+样	簡	U+6837	yong5	y	ong	5	joŋ5	HKILANG字典	
 核	通	U+6838	fud8	f	ud	8	fut8	HKILANG字典	蘋果~
 核	通	U+6838	hed8	h	ed	8	het8	HKILANG字典	~准
 核	簡	U+6838	hed7	h	ed	7	het7	HKILANG字典	
@@ -4259,7 +4259,7 @@
 梱	通	U+68B1	kun3	k	un	3	kʰun3	HKILANG字典	
 梲	繁	U+68B2	zod7	z	od	7	tsot7	HKILANG字典	
 梳	通	U+68B3	so1	s	o	1	so1	HKILANG字典	
-梴	通	U+68B4	yien2	y	ien	2	jien2	HKILANG字典	
+梴	通	U+68B4	yen2	y	en	2	jen2	HKILANG字典	
 梵	通	U+68B5	fam2	f	am	2	fam2	HKILANG字典	
 梼	簡	U+68BC	tau2	t	au	2	tʰau2	HKILANG字典	
 梾	簡	U+68BE	loi2	l	oi	2	loi2	HKILANG字典	
@@ -4331,7 +4331,7 @@
 椫	簡	U+692B	zien5	z	ien	5	tsien5	HKILANG字典	
 椭	簡	U+692D	to3	t	o	3	tʰo3	HKILANG字典	
 椮	簡	U+692E	sem1	s	em	1	sem1	HKILANG字典	
-椰	通	U+6930	yia2	y	ia	2	jia2	HKILANG字典	
+椰	通	U+6930	ya2	y	a	2	ja2	HKILANG字典	
 椳	通	U+6933	voi1	v	oi	1	voi1	HKILANG字典	
 椴	通	U+6934	ton5	t	on	5	tʰon5	HKILANG字典	
 椵	通	U+6935	ga5	g	a	5	ka5	HKILANG字典	
@@ -4345,8 +4345,8 @@
 楂	通	U+6942	ca2	c	a	2	tsʰa2	HKILANG字典	
 楄	通	U+6944	pien2	p	ien	2	pʰien2	HKILANG字典	
 楅	通	U+6945	bed7	b	ed	7	pet7	HKILANG字典	
-楉	通	U+6949	yiog8	y	iog	8	jiok8	HKILANG字典	
-楊	繁	U+694A	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+楉	通	U+6949	yog8	y	og	8	jok8	HKILANG字典	
+楊	繁	U+694A	yong2	y	ong	2	joŋ2	HKILANG字典	
 楎	通	U+694E	fui1	f	ui	1	fui1	HKILANG字典	
 楓	繁	U+6953	fung1	f	ung	1	fuŋ1	HKILANG字典	
 楔	通	U+6954	sied7	s	ied	7	siet7	HKILANG字典	
@@ -4363,7 +4363,7 @@
 楥	通	U+6965	hien5	h	ien	5	hien5	HKILANG字典	
 楨	繁	U+6968	zin1	z	in	1	tsin1	HKILANG字典	
 楩	通	U+6969	pien2	p	ien	2	pʰien2	HKILANG字典	
-楪	通	U+696A	yiab8	y	iab	8	jiap8	HKILANG字典	
+楪	通	U+696A	yab8	y	ab	8	jap8	HKILANG字典	
 楫	通	U+696B	ziab7	z	iab	7	tsiap7	HKILANG字典	
 楬	通	U+696C	gied7	g	ied	7	kiet7	HKILANG字典	
 業	繁	U+696D	ngiab8	ng	iab	8	ŋiap8	HKILANG字典	
@@ -4388,7 +4388,7 @@
 榑	通	U+6991	fu2	f	u	2	fu2	HKILANG字典	
 榓	通	U+6993	med8	m	ed	8	met8	HKILANG字典	
 榔	通	U+6994	long2	l	ong	2	loŋ2	HKILANG字典	
-榕	通	U+6995	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+榕	通	U+6995	yung2	y	ung	2	juŋ2	HKILANG字典	
 榖	通	U+6996	gug7	g	ug	7	kuk7	HKILANG字典	
 榗	通	U+6997	zien5	z	ien	5	tsien5	HKILANG字典	
 榛	通	U+699B	cin2	c	in	2	tsʰin2	HKILANG字典	
@@ -4399,7 +4399,7 @@
 榨	通	U+69A8	za5	z	a	5	tsa5	HKILANG字典	
 榪	繁	U+69AA	ma5	m	a	5	ma5	HKILANG字典	
 榫	通	U+69AB	sun3	s	un	3	sun3	HKILANG字典	
-榬	通	U+69AC	yien2	y	ien	2	jien2	HKILANG字典	
+榬	通	U+69AC	yen2	y	en	2	jen2	HKILANG字典	
 榭	通	U+69AD	cia5	c	ia	5	tsʰia5	HKILANG字典	
 榮	繁	U+69AE	yin2	y	in	2	jin2	HKILANG字典	
 榯	通	U+69AF	si2	s	i	2	si2	HKILANG字典	
@@ -4465,7 +4465,7 @@
 樟	通	U+6A1F	zong1	z	ong	1	tsoŋ1	HKILANG字典	
 樠	繁	U+6A20	man2	m	an	2	man2	HKILANG字典	
 模	通	U+6A21	mu2	m	u	2	mu2	HKILANG字典	
-樣	繁	U+6A23	yiong5	y	iong	5	jioŋ5	HKILANG字典	
+樣	繁	U+6A23	yong5	y	ong	5	joŋ5	HKILANG字典	
 樨	通	U+6A28	si1	s	i	1	si1	HKILANG字典	
 横	簡	U+6A2A	vang2	v	ang	2	vaŋ2	HKILANG字典	
 樯	簡	U+6A2F	siong2	s	iong	2	sioŋ2	HKILANG字典	
@@ -4477,7 +4477,7 @@
 樺	繁	U+6A3A	fa2	f	a	2	fa2	HKILANG字典	
 樻	通	U+6A3B	kui5	k	ui	5	kʰui5	HKILANG字典	
 樽	通	U+6A3D	zun1	z	un	1	tsun1	HKILANG字典	
-樾	通	U+6A3E	yied8	y	ied	8	jiet8	HKILANG字典	
+樾	通	U+6A3E	yed8	y	ed	8	jet8	HKILANG字典	
 樿	繁	U+6A3F	zien5	z	ien	5	tsien5	HKILANG字典	
 橄	通	U+6A44	gam3	g	am	3	kam3	HKILANG字典	
 橆	通	U+6A46	vu2	v	u	2	vu2	HKILANG字典	
@@ -4501,7 +4501,7 @@
 橫	繁	U+6A6B	vang2	v	ang	2	vaŋ2	HKILANG字典	
 橱	簡	U+6A71	cu2	c	u	2	tsʰu2	HKILANG字典	
 橹	簡	U+6A79	lu1	l	u	1	lu1	HKILANG字典	
-橼	簡	U+6A7C	yien2	y	ien	2	jien2	HKILANG字典	
+橼	簡	U+6A7C	yen2	y	en	2	jen2	HKILANG字典	
 橿	通	U+6A7F	giong1	g	iong	1	kioŋ1	HKILANG字典	
 檀	通	U+6A80	tan2	t	an	2	tʰan2	HKILANG字典	
 檁	繁	U+6A81	lim3	l	im	3	lim3	HKILANG字典	
@@ -4510,7 +4510,7 @@
 檉	繁	U+6A89	sin5	s	in	5	sin5	HKILANG字典	
 檍	通	U+6A8D	yid7	y	id	7	jit7	HKILANG字典	
 檎	通	U+6A8E	kim2	k	im	2	kʰim2	HKILANG字典	
-檐	通	U+6A90	yiam2	y	iam	2	jiam2	HKILANG字典	
+檐	通	U+6A90	yam2	y	am	2	jam2	HKILANG字典	
 檑	通	U+6A91	lui2	l	ui	2	lui2	HKILANG字典	
 檔	繁	U+6A94	dong5	d	ong	5	toŋ5	HKILANG字典	
 檕	通	U+6A95	hi5	h	i	5	hi5	HKILANG字典	
@@ -4543,7 +4543,7 @@
 櫛	繁	U+6ADB	zed7	z	ed	7	tset7	HKILANG字典	
 櫜	通	U+6ADC	gau1	g	au	1	kau1	HKILANG字典	
 櫝	繁	U+6ADD	tug8	t	ug	8	tʰuk8	HKILANG字典	
-櫞	繁	U+6ADE	yien2	y	ien	2	jien2	HKILANG字典	
+櫞	繁	U+6ADE	yen2	y	en	2	jen2	HKILANG字典	
 櫟	繁	U+6ADF	lid8	l	id	8	lit8	HKILANG字典	
 櫥	繁	U+6AE5	cu2	c	u	2	tsʰu2	HKILANG字典	
 櫧	繁	U+6AE7	zu1	z	u	1	tsu1	HKILANG字典	
@@ -4578,7 +4578,7 @@
 欭	通	U+6B2D	yi5	y	i	5	ji5	HKILANG字典	
 欯	通	U+6B2F	gid7	g	id	7	kit7	HKILANG字典	
 欱	通	U+6B31	hab8	h	ab	8	hap8	HKILANG字典	
-欲	通	U+6B32	yiug8	y	iug	8	jiuk8	HKILANG字典	
+欲	通	U+6B32	yug8	y	ug	8	juk8	HKILANG字典	
 欶	通	U+6B36	sug7	s	ug	7	suk7	HKILANG字典	
 欷	通	U+6B37	hi1	h	i	1	hi1	HKILANG字典	
 欸	通	U+6B38	e3		e	3	e3	HKILANG字典	
@@ -4622,10 +4622,10 @@
 歼	簡	U+6B7C	ziam1	z	iam	1	tsiam1	HKILANG字典	
 歾	通	U+6B7E	mud8	m	ud	8	mut8	HKILANG字典	
 歿	繁	U+6B7F	mud8	m	ud	8	mut8	HKILANG字典	
-殀	通	U+6B80	yiau1	y	iau	1	jiau1	HKILANG字典	
+殀	通	U+6B80	yau1	y	au	1	jau1	HKILANG字典	
 殁	簡	U+6B81	mud8	m	ud	8	mut8	HKILANG字典	
 殂	通	U+6B82	cu2	c	u	2	tsʰu2	HKILANG字典	
-殃	通	U+6B83	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+殃	通	U+6B83	yong1	y	ong	1	joŋ1	HKILANG字典	
 殄	通	U+6B84	tien5	t	ien	5	tʰien5	HKILANG字典	
 殆	通	U+6B86	tai5	t	ai	5	tʰai5	HKILANG字典	
 殇	簡	U+6B87	song1	s	ong	1	soŋ1	HKILANG字典	
@@ -4633,14 +4633,14 @@
 殊	通	U+6B8A	su2	s	u	2	su2	HKILANG字典	
 残	簡	U+6B8B	can2	c	an	2	tsʰan2	HKILANG字典	
 殍	通	U+6B8D	piau3	p	iau	3	pʰiau3	HKILANG字典	
-殒	簡	U+6B92	yiun3	y	iun	3	jiun3	HKILANG字典	
+殒	簡	U+6B92	yun3	y	un	3	jun3	HKILANG字典	
 殓	簡	U+6B93	liam5	l	iam	5	liam5	HKILANG字典	
 殔	通	U+6B94	yi5	y	i	5	ji5	HKILANG字典	
 殖	通	U+6B96	cid8	c	id	8	tsʰit8	HKILANG字典	
 殘	繁	U+6B98	can2	c	an	2	tsʰan2	HKILANG字典	
 殙	通	U+6B99	fun1	f	un	1	fun1	HKILANG字典	
 殛	通	U+6B9B	gid7	g	id	7	kit7	HKILANG字典	
-殞	繁	U+6B9E	yiun3	y	iun	3	jiun3	HKILANG字典	
+殞	繁	U+6B9E	yun3	y	un	3	jun3	HKILANG字典	
 殡	簡	U+6BA1	bin5	b	in	5	pin5	HKILANG字典	
 殣	通	U+6BA3	giun3	g	iun	3	kiun3	HKILANG字典	
 殤	繁	U+6BA4	song1	s	ong	1	soŋ1	HKILANG字典	
@@ -4671,7 +4671,7 @@
 毐	通	U+6BD0	ai3		ai	3	ai3	HKILANG字典	
 毒	通	U+6BD2	teu5	t	eu	5	tʰeu5	HKILANG字典	（動詞）
 毒	通	U+6BD2	tug8	t	ug	8	tʰuk8	HKILANG字典	排~、~藥
-毓	通	U+6BD3	yiug7	y	iug	7	jiuk7	HKILANG字典	
+毓	通	U+6BD3	yug7	y	ug	7	juk7	HKILANG字典	
 比	通	U+6BD4	bi3	b	i	3	pi3	HKILANG字典	
 毕	簡	U+6BD5	bid7	b	id	7	pit7	HKILANG字典	
 毖	通	U+6BD6	bi5	b	i	5	pi5	HKILANG字典	
@@ -4685,7 +4685,7 @@
 毣	通	U+6BE3	mug7	m	ug	7	muk7	HKILANG字典	
 毤	通	U+6BE4	to5	t	o	5	tʰo5	HKILANG字典	
 毦	通	U+6BE6	ngi5	ng	i	5	ŋi5	HKILANG字典	
-毧	通	U+6BE7	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+毧	通	U+6BE7	yung2	y	ung	2	juŋ2	HKILANG字典	
 毨	通	U+6BE8	sien3	s	ien	3	sien3	HKILANG字典	
 毫	通	U+6BEB	hau2	h	au	2	hau2	HKILANG字典	
 毬	通	U+6BEC	kiu2	k	iu	2	kʰiu2	HKILANG字典	
@@ -4702,7 +4702,7 @@
 毿	繁	U+6BFF	cam1	c	am	1	tsʰam1	HKILANG字典	
 氂	繁	U+6C02	li2	l	i	2	li2	HKILANG字典	
 氃	通	U+6C03	tung2	t	ung	2	tʰuŋ2	HKILANG字典	
-氄	通	U+6C04	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+氄	通	U+6C04	yung3	y	ung	3	juŋ3	HKILANG字典	
 氆	通	U+6C06	pu3	p	u	3	pʰu3	HKILANG字典	
 氈	繁	U+6C08	zien1	z	ien	1	tsien1	HKILANG字典	
 氍	通	U+6C0D	ki1	k	i	1	kʰi1	HKILANG字典	
@@ -4718,7 +4718,7 @@
 氣	繁	U+6C23	hi5	h	i	5	hi5	HKILANG字典	
 氤	通	U+6C24	yin1	y	in	1	jin1	HKILANG字典	
 氦	通	U+6C26	hoi5	h	oi	5	hoi5	HKILANG字典	
-氧	通	U+6C27	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+氧	通	U+6C27	yong1	y	ong	1	joŋ1	HKILANG字典	
 氨	通	U+6C28	on1		on	1	on1	HKILANG字典	
 氫	繁	U+6C2B	hin1	h	in	1	hin1	HKILANG字典	
 氮	通	U+6C2E	tam5	t	am	5	tʰam5	HKILANG字典	
@@ -4726,7 +4726,7 @@
 氲	簡	U+6C32	vun1	v	un	1	vun1	HKILANG字典	
 氳	繁	U+6C33	vun1	v	un	1	vun1	HKILANG字典	
 水	通	U+6C34	sui3	s	ui	3	sui3	HKILANG字典	
-永	通	U+6C38	yiun1	y	iun	1	jiun1	HKILANG字典	
+永	通	U+6C38	yun1	y	un	1	jun1	HKILANG字典	
 氹	通	U+6C39	tem2	t	em	2	tʰem2	HKILANG字典	
 氾	繁	U+6C3E	fam5	f	am	5	fam5	HKILANG字典	
 氿	通	U+6C3F	gui3	g	ui	3	kui3	HKILANG字典	
@@ -4738,7 +4738,7 @@
 汉	簡	U+6C49	hon5	h	on	5	hon5	HKILANG字典	
 汊	通	U+6C4A	ca5	c	a	5	tsʰa5	HKILANG字典	
 汋	通	U+6C4B	zog7	z	og	7	tsok7	HKILANG字典	
-汍	通	U+6C4D	yien2	y	ien	2	jien2	HKILANG字典	
+汍	通	U+6C4D	yen2	y	en	2	jen2	HKILANG字典	
 汎	繁	U+6C4E	fam5	f	am	5	fam5	HKILANG字典	
 汐	通	U+6C50	sib8	s	ib	8	sip8	HKILANG字典	
 汒	通	U+6C52	mong2	m	ong	2	moŋ2	HKILANG字典	
@@ -4755,7 +4755,7 @@
 污	通	U+6C61	vu1	v	u	1	vu1	HKILANG字典	
 汤	簡	U+6C64	tong1	t	ong	1	tʰoŋ1	HKILANG字典	
 汨	通	U+6C68	med7	m	ed	7	met7	HKILANG字典	
-汩	通	U+6C69	yied7	y	ied	7	jiet7	HKILANG字典	
+汩	通	U+6C69	yed7	y	ed	7	jet7	HKILANG字典	
 汪	通	U+6C6A	vong1	v	ong	1	voŋ1	HKILANG字典	
 汭	通	U+6C6D	lui5	l	ui	5	lui5	HKILANG字典	
 汰	通	U+6C70	tai5	t	ai	5	tʰai5	HKILANG字典	
@@ -4770,10 +4770,10 @@
 沁	通	U+6C81	cim5	c	im	5	tsʰim5	HKILANG字典	
 沂	通	U+6C82	ngi2	ng	i	2	ŋi2	HKILANG字典	
 沃	通	U+6C83	vog7	v	og	7	vok7	HKILANG字典	
-沄	簡	U+6C84	yiun2	y	iun	2	jiun2	HKILANG字典	
+沄	簡	U+6C84	yun2	y	un	2	jun2	HKILANG字典	
 沅	通	U+6C85	ngien2	ng	ien	2	ŋien2	HKILANG字典	
 沆	通	U+6C86	hong2	h	ong	2	hoŋ2	HKILANG字典	
-沇	通	U+6C87	yien3	y	ien	3	jien3	HKILANG字典	
+沇	通	U+6C87	yen3	y	en	3	jen3	HKILANG字典	
 沈	通	U+6C88	cim2	c	im	2	tsʰim2	HKILANG字典	浮~
 沈	通	U+6C88	sim3	s	im	3	sim3	HKILANG字典	（姓）
 沉	通	U+6C89	cim2	c	im	2	tsʰim2	HKILANG字典	
@@ -4821,7 +4821,7 @@
 沼	通	U+6CBC	zau3	z	au	3	tsau3	HKILANG字典	
 沽	通	U+6CBD	gu1	g	u	1	ku1	HKILANG字典	
 沾	通	U+6CBE	zam1	z	am	1	tsam1	HKILANG字典	
-沿	通	U+6CBF	yien2	y	ien	2	jien2	HKILANG字典	
+沿	通	U+6CBF	yen2	y	en	2	jen2	HKILANG字典	
 況	繁	U+6CC1	kong3	k	ong	3	kʰoŋ3	HKILANG字典	
 泂	通	U+6CC2	gen3	g	en	3	ken3	HKILANG字典	
 泃	通	U+6CC3	gi5	g	i	5	ki5	HKILANG字典	
@@ -4858,9 +4858,9 @@
 泮	通	U+6CEE	pan5	p	an	5	pʰan5	HKILANG字典	
 泯	通	U+6CEF	min3	m	in	3	min3	HKILANG字典	
 泰	通	U+6CF0	tai5	t	ai	5	tʰai5	HKILANG字典	
-泱	通	U+6CF1	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+泱	通	U+6CF1	yong1	y	ong	1	joŋ1	HKILANG字典	
 泲	通	U+6CF2	zi5	z	i	5	tsi5	HKILANG字典	
-泳	通	U+6CF3	yiun3	y	iun	3	jiun3	HKILANG字典	
+泳	通	U+6CF3	yun3	y	un	3	jun3	HKILANG字典	
 泵	通	U+6CF5	bam1	b	am	1	pam1	HKILANG字典	
 泶	簡	U+6CF6	hog8	h	og	8	hok8	HKILANG字典	
 泷	簡	U+6CF7	lung2	l	ung	2	luŋ2	HKILANG字典	
@@ -4874,7 +4874,7 @@
 洄	通	U+6D04	fui2	f	ui	2	fui2	HKILANG字典	
 洈	通	U+6D08	ngui2	ng	ui	2	ŋui2	HKILANG字典	
 洊	通	U+6D0A	zien5	z	ien	5	tsien5	HKILANG字典	
-洋	通	U+6D0B	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+洋	通	U+6D0B	yong2	y	ong	2	joŋ2	HKILANG字典	
 洌	通	U+6D0C	lied8	l	ied	8	liet8	HKILANG字典	
 洎	通	U+6D0E	ki5	k	i	5	kʰi5	HKILANG字典	
 洏	通	U+6D0F	yi2	y	i	2	ji2	HKILANG字典	
@@ -4903,7 +4903,7 @@
 洵	通	U+6D35	sun2	s	un	2	sun2	HKILANG字典	
 洶	繁	U+6D36	hiung1	h	iung	1	hiuŋ1	HKILANG字典	
 洸	通	U+6D38	gong1	g	ong	1	koŋ1	HKILANG字典	
-洹	通	U+6D39	yien2	y	ien	2	jien2	HKILANG字典	
+洹	通	U+6D39	yen2	y	en	2	jen2	HKILANG字典	
 洺	通	U+6D3A	miang2	m	iang	2	miaŋ2	HKILANG字典	
 活	通	U+6D3B	fad8	f	ad	8	fat8	HKILANG字典	
 洼	簡	U+6D3C	va1	v	a	1	va1	HKILANG字典	
@@ -4941,7 +4941,7 @@
 浬	通	U+6D6C	li1	l	i	1	li1	HKILANG字典	
 浮	通	U+6D6E	feu2	f	eu	2	feu2	HKILANG字典	
 浯	通	U+6D6F	ng2		ng	2	ŋ̍2	HKILANG字典	
-浴	通	U+6D74	yiug7	y	iug	7	jiuk7	HKILANG字典	
+浴	通	U+6D74	yug7	y	ug	7	juk7	HKILANG字典	
 海	通	U+6D77	hoi3	h	oi	3	hoi3	HKILANG字典	
 浸	通	U+6D78	zim5	z	im	5	tsim5	HKILANG字典	
 浹	繁	U+6D79	hiab8	h	iab	8	hiap8	HKILANG字典	
@@ -4954,8 +4954,8 @@
 消	通	U+6D88	siau1	s	iau	1	siau1	HKILANG字典	
 涉	通	U+6D89	siab7	s	iab	7	siap7	HKILANG字典	
 涊	通	U+6D8A	ngiun3	ng	iun	3	ŋiun3	HKILANG字典	
-涌	通	U+6D8C	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
-涎	通	U+6D8E	yien2	y	ien	2	jien2	HKILANG字典	
+涌	通	U+6D8C	yung3	y	ung	3	juŋ3	HKILANG字典	
+涎	通	U+6D8E	yen2	y	en	2	jen2	HKILANG字典	
 涑	通	U+6D91	sug7	s	ug	7	suk7	HKILANG字典	
 涒	通	U+6D92	dun1	d	un	1	tun1	HKILANG字典	
 涓	通	U+6D93	gien1	g	ien	1	kien1	HKILANG字典	
@@ -4967,10 +4967,10 @@
 涞	簡	U+6D9E	loi2	l	oi	2	loi2	HKILANG字典	
 涟	簡	U+6D9F	lien2	l	ien	2	lien2	HKILANG字典	
 涡	簡	U+6DA1	vo1	v	o	1	vo1	HKILANG字典	
-涢	簡	U+6DA2	yiun2	y	iun	2	jiun2	HKILANG字典	
+涢	簡	U+6DA2	yun2	y	un	2	jun2	HKILANG字典	
 涣	簡	U+6DA3	fon5	f	on	5	fon5	HKILANG字典	
 涤	簡	U+6DA4	tid8	t	id	8	tʰit8	HKILANG字典	
-润	簡	U+6DA6	yiun5	y	iun	5	jiun5	HKILANG字典	
+润	簡	U+6DA6	yun5	y	un	5	jun5	HKILANG字典	
 涧	簡	U+6DA7	gan5	g	an	5	kan5	HKILANG字典	
 涨	簡	U+6DA8	zong5	z	ong	5	tsoŋ5	HKILANG字典	
 涩	簡	U+6DA9	seb7	s	eb	7	sep7	HKILANG字典	
@@ -5018,19 +5018,19 @@
 淫	通	U+6DEB	yim2	y	im	2	jim2	HKILANG字典	
 淬	通	U+6DEC	cui5	c	ui	5	tsʰui5	HKILANG字典	
 淮	通	U+6DEE	fai2	f	ai	2	fai2	HKILANG字典	
-淯	通	U+6DEF	yiug7	y	iug	7	jiuk7	HKILANG字典	
+淯	通	U+6DEF	yug7	y	ug	7	juk7	HKILANG字典	
 淰	通	U+6DF0	ngiam5	ng	iam	5	ŋiam5	HKILANG字典	
 深	通	U+6DF1	cim1	c	im	1	tsʰim1	HKILANG字典	
 淳	通	U+6DF3	sun2	s	un	2	sun2	HKILANG字典	
-淵	繁	U+6DF5	yien1	y	ien	1	jien1	HKILANG字典	
+淵	繁	U+6DF5	yen1	y	en	1	jen1	HKILANG字典	
 淶	繁	U+6DF6	loi2	l	oi	2	loi2	HKILANG字典	
 混	通	U+6DF7	fun3	f	un	3	fun3	HKILANG字典	
-淹	通	U+6DF9	yiam1	y	iam	1	jiam1	HKILANG字典	
+淹	通	U+6DF9	yam1	y	am	1	jam1	HKILANG字典	
 淺	繁	U+6DFA	cien3	c	ien	3	tsʰien3	HKILANG字典	
 添	通	U+6DFB	tiam1	t	iam	1	tʰiam1	HKILANG字典	
 淼	通	U+6DFC	miau3	m	iau	3	miau3	HKILANG字典	
 清	通	U+6E05	cin1	c	in	1	tsʰin1	HKILANG字典	
-渊	簡	U+6E0A	yien1	y	ien	1	jien1	HKILANG字典	
+渊	簡	U+6E0A	yen1	y	en	1	jen1	HKILANG字典	
 渌	簡	U+6E0C	lug8	l	ug	8	luk8	HKILANG字典	
 渍	簡	U+6E0D	zid7	z	id	7	tsit7	HKILANG字典	
 渎	簡	U+6E0E	tug8	t	ug	8	tʰuk8	HKILANG字典	
@@ -5060,7 +5060,7 @@
 渭	通	U+6E2D	vui5	v	ui	5	vui5	HKILANG字典	
 渮	通	U+6E2E	ho2	h	o	2	ho2	HKILANG字典	
 港	通	U+6E2F	gong3	g	ong	3	koŋ3	HKILANG字典	
-渰	通	U+6E30	yiam1	y	iam	1	jiam1	HKILANG字典	
+渰	通	U+6E30	yam1	y	am	1	jam1	HKILANG字典	
 渲	通	U+6E32	sien5	s	ien	5	sien5	HKILANG字典	
 渴	通	U+6E34	hod7	h	od	7	hot7	HKILANG字典	
 游	通	U+6E38	yiu2	y	iu	2	jiu2	HKILANG字典	
@@ -5089,7 +5089,7 @@
 湞	繁	U+6E5E	zin1	z	in	1	tsin1	HKILANG字典	
 湟	通	U+6E5F	fong2	f	ong	2	foŋ2	HKILANG字典	
 湢	通	U+6E62	bid7	b	id	7	pit7	HKILANG字典	
-湧	繁	U+6E67	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+湧	繁	U+6E67	yung3	y	ung	3	juŋ3	HKILANG字典	
 湩	通	U+6E69	dung3	d	ung	3	tuŋ3	HKILANG字典	
 湫	通	U+6E6B	ciu1	c	iu	1	tsʰiu1	HKILANG字典	~底
 湫	通	U+6E6B	ziu1	z	iu	1	tsiu1	HKILANG字典	~水河
@@ -5097,7 +5097,7 @@
 湮	通	U+6E6E	yin1	y	in	1	jin1	HKILANG字典	
 湯	繁	U+6E6F	tong1	t	ong	1	tʰoŋ1	HKILANG字典	
 湱	通	U+6E71	vag8	v	ag	8	vak8	HKILANG字典	
-湲	通	U+6E72	yien2	y	ien	2	jien2	HKILANG字典	
+湲	通	U+6E72	yen2	y	en	2	jen2	HKILANG字典	
 湴	通	U+6E74	pan5	p	an	5	pʰan5	HKILANG字典	
 湾	簡	U+6E7E	van1	v	an	1	van1	HKILANG字典	
 湿	簡	U+6E7F	sib7	s	ib	7	sip7	HKILANG字典	
@@ -5108,7 +5108,7 @@
 溉	通	U+6E89	goi5	g	oi	5	koi5	HKILANG字典	
 源	通	U+6E90	ngien2	ng	ien	2	ŋien2	HKILANG字典	
 溓	通	U+6E93	liam2	l	iam	2	liam2	HKILANG字典	
-溔	通	U+6E94	yiau3	y	iau	3	jiau3	HKILANG字典	
+溔	通	U+6E94	yau3	y	au	3	jau3	HKILANG字典	
 準	繁	U+6E96	zun3	z	un	3	tsun3	HKILANG字典	
 溘	通	U+6E98	hab8	h	ab	8	hap8	HKILANG字典	
 溜	通	U+6E9C	liu5	l	iu	5	liu5	HKILANG字典	
@@ -5129,13 +5129,13 @@
 溰	通	U+6EB0	ki2	k	i	2	kʰi2	HKILANG字典	
 溱	通	U+6EB1	zin1	z	in	1	tsin1	HKILANG字典	
 溲	通	U+6EB2	seu3	s	eu	3	seu3	HKILANG字典	
-溳	繁	U+6EB3	yiun2	y	iun	2	jiun2	HKILANG字典	
+溳	繁	U+6EB3	yun2	y	un	2	jun2	HKILANG字典	
 溴	通	U+6EB4	ciu5	c	iu	5	tsʰiu5	HKILANG字典	
-溶	通	U+6EB6	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+溶	通	U+6EB6	yung2	y	ung	2	juŋ2	HKILANG字典	
 溷	通	U+6EB7	fun5	f	un	5	fun5	HKILANG字典	
 溺	通	U+6EBA	lid8	l	id	8	lit8	HKILANG字典	
 溼	繁	U+6EBC	sib7	s	ib	7	sip7	HKILANG字典	
-溽	通	U+6EBD	yiug8	y	iug	8	jiuk8	HKILANG字典	
+溽	通	U+6EBD	yug8	y	ug	8	juk8	HKILANG字典	
 滀	通	U+6EC0	hiug7	h	iug	7	hiuk7	HKILANG字典	
 滁	通	U+6EC1	cu2	c	u	2	tsʰu2	HKILANG字典	
 滂	通	U+6EC2	pong2	p	ong	2	pʰoŋ2	HKILANG字典	
@@ -5156,7 +5156,7 @@
 滗	簡	U+6ED7	bid7	b	id	7	pit7	HKILANG字典	
 滚	簡	U+6EDA	gun3	g	un	3	kun3	HKILANG字典	
 滞	簡	U+6EDE	ce5	c	e	5	tsʰe5	HKILANG字典	
-滟	簡	U+6EDF	yiam3	y	iam	3	jiam3	HKILANG字典	
+滟	簡	U+6EDF	yam3	y	am	3	jam3	HKILANG字典	
 滠	簡	U+6EE0	ngiab7	ng	iab	7	ŋiap7	HKILANG字典	
 满	簡	U+6EE1	man1	m	an	1	man1	HKILANG字典	
 滤	簡	U+6EE4	li5	l	i	5	li5	HKILANG字典	
@@ -5189,7 +5189,7 @@
 漊	繁	U+6F0A	leu3	l	eu	3	leu3	HKILANG字典	
 漏	通	U+6F0F	leu5	l	eu	5	leu5	HKILANG字典	
 漓	通	U+6F13	li2	l	i	2	li2	HKILANG字典	
-演	通	U+6F14	yien1	y	ien	1	jien1	HKILANG字典	
+演	通	U+6F14	yen1	y	en	1	jen1	HKILANG字典	
 漕	通	U+6F15	cau2	c	au	2	tsʰau2	HKILANG字典	
 漘	通	U+6F18	sun2	s	un	2	sun2	HKILANG字典	
 漙	通	U+6F19	ton2	t	on	2	tʰon2	HKILANG字典	
@@ -5213,7 +5213,7 @@
 漸	繁	U+6F38	ciam5	c	iam	5	tsʰiam5	HKILANG字典	
 漻	通	U+6F3B	liau2	l	iau	2	liau2	HKILANG字典	
 漼	通	U+6F3C	cui1	c	ui	1	tsʰui1	HKILANG字典	
-漾	通	U+6F3E	yiong5	y	iong	5	jioŋ5	HKILANG字典	
+漾	通	U+6F3E	yong5	y	ong	5	joŋ5	HKILANG字典	
 漿	繁	U+6F3F	ziong1	z	iong	1	tsioŋ1	HKILANG字典	
 潀	通	U+6F40	cung2	c	ung	2	tsʰuŋ2	HKILANG字典	
 潁	繁	U+6F41	yin3	y	in	3	jin3	HKILANG字典	
@@ -5237,7 +5237,7 @@
 潠	通	U+6F60	sun5	s	un	5	sun5	HKILANG字典	
 潢	通	U+6F62	vong2	v	ong	2	voŋ2	HKILANG字典	
 潣	繁	U+6F63	men3	m	en	3	men3	HKILANG字典	
-潤	繁	U+6F64	yiun5	y	iun	5	jiun5	HKILANG字典	
+潤	繁	U+6F64	yun5	y	un	5	jun5	HKILANG字典	
 潦	通	U+6F66	lau3	l	au	3	lau3	HKILANG字典	~倒
 潦	通	U+6F66	liau3	l	iau	3	liau3	HKILANG字典	~草
 潬	通	U+6F6C	tan1	t	an	1	tʰan1	HKILANG字典	
@@ -5261,7 +5261,7 @@
 澌	通	U+6F8C	su1	s	u	1	su1	HKILANG字典	
 澍	通	U+6F8D	su5	s	u	5	su5	HKILANG字典	
 澎	通	U+6F8E	pang2	p	ang	2	pʰaŋ2	HKILANG字典	
-澐	繁	U+6F90	yiun2	y	iun	2	jiun2	HKILANG字典	
+澐	繁	U+6F90	yun2	y	un	2	jun2	HKILANG字典	
 澒	通	U+6F92	fung3	f	ung	3	fuŋ3	HKILANG字典	
 澗	繁	U+6F97	gan5	g	an	5	kan5	HKILANG字典	
 澜	簡	U+6F9C	lan2	l	an	2	lan2	HKILANG字典	
@@ -5275,7 +5275,7 @@
 澧	通	U+6FA7	li5	l	i	5	li5	HKILANG字典	
 澨	通	U+6FA8	ci5	c	i	5	tsʰi5	HKILANG字典	
 澩	繁	U+6FA9	hog8	h	og	8	hok8	HKILANG字典	
-澭	通	U+6FAD	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+澭	通	U+6FAD	yung1	y	ung	1	juŋ1	HKILANG字典	
 澮	繁	U+6FAE	kai5	k	ai	5	kʰai5	HKILANG字典	
 澱	繁	U+6FB1	tien5	t	ien	5	tʰien5	HKILANG字典	
 澳	通	U+6FB3	au5		au	5	au5	HKILANG字典	
@@ -5316,7 +5316,7 @@
 濼	繁	U+6FFC	log8	l	og	8	lok8	HKILANG字典	
 濾	繁	U+6FFE	li5	l	i	5	li5	HKILANG字典	
 濿	繁	U+6FFF	li5	l	i	5	li5	HKILANG字典	
-瀁	通	U+7001	yiong5	y	iong	5	jioŋ5	HKILANG字典	
+瀁	通	U+7001	yong5	y	ong	5	joŋ5	HKILANG字典	
 瀆	繁	U+7006	tug8	t	ug	8	tʰuk8	HKILANG字典	
 瀉	繁	U+7009	sia5	s	ia	5	sia5	HKILANG字典	
 瀋	繁	U+700B	sim3	s	im	3	sim3	HKILANG字典	
@@ -5328,7 +5328,7 @@
 瀘	繁	U+7018	lu2	l	u	2	lu2	HKILANG字典	
 瀚	通	U+701A	hon5	h	on	5	hon5	HKILANG字典	
 瀛	通	U+701B	yin2	y	in	2	jin2	HKILANG字典	
-瀜	通	U+701C	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+瀜	通	U+701C	yung2	y	ung	2	juŋ2	HKILANG字典	
 瀝	繁	U+701D	lag7	l	ag	7	lak7	HKILANG字典	河~、~源（地名）
 瀝	繁	U+701D	lid8	l	id	8	lit8	HKILANG字典	~青
 瀟	繁	U+701F	siau1	s	iau	1	siau1	HKILANG字典	
@@ -5341,14 +5341,14 @@
 瀵	通	U+7035	bun5	b	un	5	pun5	HKILANG字典	
 瀷	通	U+7037	yid8	y	id	8	jit8	HKILANG字典	
 瀸	通	U+7038	ziam1	z	iam	1	tsiam1	HKILANG字典	
-瀹	通	U+7039	yiog7	y	iog	7	jiok7	HKILANG字典	
+瀹	通	U+7039	yog7	y	og	7	jok7	HKILANG字典	
 瀼	通	U+703C	siong1	s	iong	1	sioŋ1	HKILANG字典	
 瀾	繁	U+703E	lan2	l	an	2	lan2	HKILANG字典	
 瀿	通	U+703F	fan2	f	an	2	fan2	HKILANG字典	
 灂	通	U+7042	ziog7	z	iog	7	tsiok7	HKILANG字典	
 灃	繁	U+7043	fung1	f	ung	1	fuŋ1	HKILANG字典	
 灄	繁	U+7044	ngiab7	ng	iab	7	ŋiap7	HKILANG字典	
-灉	通	U+7049	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+灉	通	U+7049	yung1	y	ung	1	juŋ1	HKILANG字典	
 灊	通	U+704A	siam2	s	iam	2	siam2	HKILANG字典	
 灌	通	U+704C	gon5	g	on	5	kon5	HKILANG字典	
 灏	簡	U+704F	hau3	h	au	3	hau3	HKILANG字典	
@@ -5361,7 +5361,7 @@
 灣	繁	U+7063	van1	v	an	1	van1	HKILANG字典	
 灤	繁	U+7064	lan2	l	an	2	lan2	HKILANG字典	
 灨	通	U+7068	gam5	g	am	5	kam5	HKILANG字典	
-灩	繁	U+7069	yiam3	y	iam	3	jiam3	HKILANG字典	
+灩	繁	U+7069	yam3	y	am	3	jam3	HKILANG字典	
 火	通	U+706B	fo3	f	o	3	fo3	HKILANG字典	
 灭	簡	U+706D	mied8	m	ied	8	miet8	HKILANG字典	
 灯	簡	U+706F	den1	d	en	1	ten1	HKILANG字典	
@@ -5376,11 +5376,11 @@
 災	繁	U+707D	zai1	z	ai	1	tsai1	HKILANG字典	
 灾	簡	U+707E	zai1	z	ai	1	tsai1	HKILANG字典	
 灿	簡	U+707F	can3	c	an	3	tsʰan3	HKILANG字典	
-炀	簡	U+7080	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+炀	簡	U+7080	yong2	y	ong	2	joŋ2	HKILANG字典	
 炆	通	U+7086	mun1	m	un	1	mun1	HKILANG字典	
 炉	簡	U+7089	lu2	l	u	2	lu2	HKILANG字典	
 炊	通	U+708A	cui1	c	ui	1	tsʰui1	HKILANG字典	
-炎	通	U+708E	yiam2	y	iam	2	jiam2	HKILANG字典	
+炎	通	U+708E	yam2	y	am	2	jam2	HKILANG字典	
 炒	通	U+7092	cau3	c	au	3	tsʰau3	HKILANG字典	
 炔	通	U+7094	gui5	g	ui	5	kui5	HKILANG字典	
 炕	通	U+7095	kong5	k	ong	5	kʰoŋ5	HKILANG字典	
@@ -5407,7 +5407,7 @@
 烁	簡	U+70C1	sog7	s	og	7	sok7	HKILANG字典	
 烂	簡	U+70C2	lan5	l	an	5	lan5	HKILANG字典	
 烈	通	U+70C8	lied8	l	ied	8	liet8	HKILANG字典	
-烊	通	U+70CA	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+烊	通	U+70CA	yong2	y	ong	2	joŋ2	HKILANG字典	
 烋	通	U+70CB	hau1	h	au	1	hau1	HKILANG字典	
 烏	繁	U+70CF	vu1	v	u	1	vu1	HKILANG字典	
 烔	通	U+70D4	dung5	d	ung	5	tuŋ5	HKILANG字典	
@@ -5418,7 +5418,7 @@
 烛	簡	U+70DB	zug7	z	ug	7	tsuk7	HKILANG字典	
 烜	通	U+70DC	sien1	s	ien	1	sien1	HKILANG字典	
 烝	通	U+70DD	zin1	z	in	1	tsin1	HKILANG字典	
-烟	簡	U+70DF	yien1	y	ien	1	jien1	HKILANG字典	
+烟	簡	U+70DF	yen1	y	en	1	jen1	HKILANG字典	
 烤	通	U+70E4	kau3	k	au	3	kʰau3	HKILANG字典	
 烦	簡	U+70E6	fan2	f	an	2	fan2	HKILANG字典	
 烧	簡	U+70E7	sau1	s	au	1	sau1	HKILANG字典	
@@ -5433,7 +5433,7 @@
 烽	通	U+70FD	fung1	f	ung	1	fuŋ1	HKILANG字典	
 焀	通	U+7100	fug8	f	ug	8	fuk8	HKILANG字典	
 焄	通	U+7104	hiun1	h	iun	1	hiun1	HKILANG字典	
-焉	通	U+7109	yien1	y	ien	1	jien1	HKILANG字典	
+焉	通	U+7109	yen1	y	en	1	jen1	HKILANG字典	
 焊	通	U+710A	hon5	h	on	5	hon5	HKILANG字典	
 焌	通	U+710C	zun5	z	un	5	tsun5	HKILANG字典	
 焓	通	U+7113	hem2	h	em	2	hem2	HKILANG字典	
@@ -5449,10 +5449,10 @@
 無	繁	U+7121	vu2	v	u	2	vu2	HKILANG字典	
 焦	通	U+7126	ziau1	z	iau	1	tsiau1	HKILANG字典	
 焯	通	U+712F	zog7	z	og	7	tsok7	HKILANG字典	
-焰	通	U+7130	yiam5	y	iam	5	jiam5	HKILANG字典	
-焱	通	U+7131	yiam5	y	iam	5	jiam5	HKILANG字典	
+焰	通	U+7130	yam5	y	am	5	jam5	HKILANG字典	
+焱	通	U+7131	yam5	y	am	5	jam5	HKILANG字典	
 焲	通	U+7132	yid8	y	id	8	jit8	HKILANG字典	
-然	通	U+7136	yien2	y	ien	2	jien2	HKILANG字典	
+然	通	U+7136	yen2	y	en	2	jen2	HKILANG字典	
 煁	通	U+7141	sim2	s	im	2	sim2	HKILANG字典	
 煄	通	U+7144	zung3	z	ung	3	tsuŋ3	HKILANG字典	
 煇	繁	U+7147	fui1	f	ui	1	fui1	HKILANG字典	
@@ -5464,8 +5464,8 @@
 煒	繁	U+7152	vui3	v	ui	3	vui3	HKILANG字典	
 煓	通	U+7153	ton2	t	on	2	tʰon2	HKILANG字典	
 煖	通	U+7156	lon1	l	on	1	lon1	HKILANG字典	
-煙	繁	U+7159	yien1	y	ien	1	jien1	HKILANG字典	
-煜	通	U+715C	yiug7	y	iug	7	jiuk7	HKILANG字典	
+煙	繁	U+7159	yen1	y	en	1	jen1	HKILANG字典	
+煜	通	U+715C	yug7	y	ug	7	juk7	HKILANG字典	
 煞	通	U+715E	sad7	s	ad	7	sat7	HKILANG字典	
 煠	通	U+7160	sab8	s	ab	8	sap8	HKILANG字典	（＝烚）
 煠	通	U+7160	za5	z	a	5	tsa5	HKILANG字典	（＝炸）
@@ -5478,7 +5478,7 @@
 煨	通	U+7168	voi1	v	oi	1	voi1	HKILANG字典	
 煩	繁	U+7169	fan2	f	an	2	fan2	HKILANG字典	
 煪	通	U+716A	ciu2	c	iu	2	tsʰiu2	HKILANG字典	
-煬	繁	U+716C	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+煬	繁	U+716C	yong2	y	ong	2	joŋ2	HKILANG字典	
 煮	通	U+716E	zu3	z	u	3	tsu3	HKILANG字典	
 煲	通	U+7172	bau1	b	au	1	pau1	HKILANG字典	
 煴	簡	U+7174	vud7	v	ud	7	vut7	HKILANG字典	
@@ -5488,15 +5488,15 @@
 熄	通	U+7184	sid7	s	id	7	sit7	HKILANG字典	
 熅	繁	U+7185	vud7	v	ud	7	vut7	HKILANG字典	
 熇	通	U+7187	kog7	k	og	7	kʰok7	HKILANG字典	
-熊	通	U+718A	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+熊	通	U+718A	yung2	y	ung	2	juŋ2	HKILANG字典	
 熏	通	U+718F	hiun1	h	iun	1	hiun1	HKILANG字典	
 熒	繁	U+7192	yin2	y	in	2	jin2	HKILANG字典	
-熔	通	U+7194	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+熔	通	U+7194	yung2	y	ung	2	juŋ2	HKILANG字典	
 熙	通	U+7199	hi1	h	i	1	hi1	HKILANG字典	
 熚	繁	U+719A	bid7	b	id	7	pit7	HKILANG字典	
 熟	通	U+719F	sug8	s	ug	8	suk8	HKILANG字典	
 熠	通	U+71A0	yib8	y	ib	8	jip8	HKILANG字典	
-熨	通	U+71A8	yiun5	y	iun	5	jiun5	HKILANG字典	
+熨	通	U+71A8	yun5	y	un	5	jun5	HKILANG字典	
 熬	通	U+71AC	ngau2	ng	au	2	ŋau2	HKILANG字典	
 熯	通	U+71AF	hon5	h	on	5	hon5	HKILANG字典	
 熰	繁	U+71B0	iu1		iu	1	iu1	HKILANG字典	
@@ -5507,8 +5507,8 @@
 熾	繁	U+71BE	ci5	c	i	5	tsʰi5	HKILANG字典	
 燀	繁	U+71C0	sien5	s	ien	5	sien5	HKILANG字典	
 燂	通	U+71C2	tam2	t	am	2	tʰam2	HKILANG字典	
-燃	通	U+71C3	yien2	y	ien	2	jien2	HKILANG字典	
-燄	通	U+71C4	yiam5	y	iam	5	jiam5	HKILANG字典	
+燃	通	U+71C3	yen2	y	en	2	jen2	HKILANG字典	
+燄	通	U+71C4	yam5	y	am	5	jam5	HKILANG字典	
 燈	繁	U+71C8	den1	d	en	1	ten1	HKILANG字典	
 燉	繁	U+71C9	dun1	d	un	1	tun1	HKILANG字典	
 燋	通	U+71CB	ziau5	z	iau	5	tsiau5	HKILANG字典	
@@ -5516,14 +5516,14 @@
 燐	通	U+71D0	lin2	l	in	2	lin2	HKILANG字典	
 燒	繁	U+71D2	sau1	s	au	1	sau1	HKILANG字典	
 燔	通	U+71D4	fan1	f	an	1	fan1	HKILANG字典	
-燕	通	U+71D5	yien1	y	ien	1	jien1	HKILANG字典	~京
-燕	通	U+71D5	yien5	y	ien	5	jien5	HKILANG字典	~窩
+燕	通	U+71D5	yen1	y	en	1	jen1	HKILANG字典	~京
+燕	通	U+71D5	yen5	y	en	5	jen5	HKILANG字典	~窩
 燖	繁	U+71D6	cim2	c	im	2	tsʰim2	HKILANG字典	
 燙	繁	U+71D9	tong5	t	ong	5	tʰoŋ5	HKILANG字典	
 燜	繁	U+71DC	mun5	m	un	5	mun5	HKILANG字典	
-營	繁	U+71DF	yiang2	y	iang	2	jiaŋ2	HKILANG字典	露~
+營	繁	U+71DF	yang2	y	ang	2	jaŋ2	HKILANG字典	露~
 營	繁	U+71DF	yin2	y	in	2	jin2	HKILANG字典	~養
-燠	通	U+71E0	yiug7	y	iug	7	jiuk7	HKILANG字典	
+燠	通	U+71E0	yug7	y	ug	7	juk7	HKILANG字典	
 燥	通	U+71E5	cau5	c	au	5	tsʰau5	HKILANG字典	
 燦	繁	U+71E6	can3	c	an	3	tsʰan3	HKILANG字典	
 燧	通	U+71E7	sui5	s	ui	5	sui5	HKILANG字典	
@@ -5536,14 +5536,14 @@
 燻	繁	U+71FB	hiun1	h	iun	1	hiun1	HKILANG字典	
 燼	繁	U+71FC	zin5	z	in	5	tsin5	HKILANG字典	
 燾	繁	U+71FE	tau2	t	au	2	tʰau2	HKILANG字典	
-燿	通	U+71FF	yiau5	y	iau	5	jiau5	HKILANG字典	
+燿	通	U+71FF	yau5	y	au	5	jau5	HKILANG字典	
 爁	通	U+7201	lam3	l	am	3	lam3	HKILANG字典	
 爆	通	U+7206	bau5	b	au	5	pau5	HKILANG字典	
 爇	繁	U+7207	ngied8	ng	ied	8	ŋiet8	HKILANG字典	
 爍	繁	U+720D	sog7	s	og	7	sok7	HKILANG字典	
 爐	繁	U+7210	lu2	l	u	2	lu2	HKILANG字典	
-爓	通	U+7213	yiam5	y	iam	5	jiam5	HKILANG字典	
-爚	通	U+721A	yiog7	y	iog	7	jiok7	HKILANG字典	
+爓	通	U+7213	yam5	y	am	5	jam5	HKILANG字典	
+爚	通	U+721A	yog7	y	og	7	jok7	HKILANG字典	
 爛	繁	U+721B	lan5	l	an	5	lan5	HKILANG字典	
 爝	通	U+721D	ziog7	z	iog	7	tsiok7	HKILANG字典	
 爟	通	U+721F	gon5	g	on	5	kon5	HKILANG字典	
@@ -5551,14 +5551,14 @@
 爪	通	U+722A	zau3	z	au	3	tsau3	HKILANG字典	
 爬	通	U+722C	pa2	p	a	2	pʰa2	HKILANG字典	
 爭	繁	U+722D	zang1	z	ang	1	tsaŋ1	HKILANG字典	~氣
-爰	通	U+7230	yien1	y	ien	1	jien1	HKILANG字典	
+爰	通	U+7230	yen1	y	en	1	jen1	HKILANG字典	
 爱	簡	U+7231	oi5		oi	5	oi5	HKILANG字典	
 爵	通	U+7235	ziog7	z	iog	7	tsiok7	HKILANG字典	
 父	通	U+7236	fu5	f	u	5	fu5	HKILANG字典	
-爷	簡	U+7237	yia2	y	ia	2	jia2	HKILANG字典	
+爷	簡	U+7237	ya2	y	a	2	ja2	HKILANG字典	
 爸	通	U+7238	ba1	b	a	1	pa1	HKILANG字典	
 爹	通	U+7239	dia1	d	ia	1	tia1	HKILANG字典	
-爺	繁	U+723A	yia2	y	ia	2	jia2	HKILANG字典	
+爺	繁	U+723A	ya2	y	a	2	ja2	HKILANG字典	
 爻	通	U+723B	ngau2	ng	au	2	ŋau2	HKILANG字典	
 爽	通	U+723D	song3	s	ong	3	soŋ3	HKILANG字典	
 爾	繁	U+723E	li3	l	i	3	li3	HKILANG字典	
@@ -5637,7 +5637,7 @@
 犹	簡	U+72B9	yiu2	y	iu	2	jiu2	HKILANG字典	
 犺	通	U+72BA	kong3	k	ong	3	kʰoŋ3	HKILANG字典	
 狀	繁	U+72C0	cong5	c	ong	5	tsʰoŋ5	HKILANG字典	
-狁	通	U+72C1	yiun3	y	iun	3	jiun3	HKILANG字典	
+狁	通	U+72C1	yun3	y	un	3	jun3	HKILANG字典	
 狂	通	U+72C2	kong2	k	ong	2	kʰoŋ2	HKILANG字典	
 狃	通	U+72C3	ngiu3	ng	iu	3	ŋiu3	HKILANG字典	
 狄	通	U+72C4	tid8	t	id	8	tʰit8	HKILANG字典	
@@ -5649,14 +5649,14 @@
 狒	通	U+72D2	fui5	f	ui	5	fui5	HKILANG字典	
 狖	通	U+72D6	yiu5	y	iu	5	jiu5	HKILANG字典	
 狗	通	U+72D7	geu3	g	eu	3	keu3	HKILANG字典	
-狘	通	U+72D8	yied8	y	ied	8	jiet8	HKILANG字典	
+狘	通	U+72D8	yed8	y	ed	8	jet8	HKILANG字典	
 狙	通	U+72D9	zu1	z	u	1	tsu1	HKILANG字典	
 狝	簡	U+72DD	sien3	s	ien	3	sien3	HKILANG字典	
 狞	簡	U+72DE	len2	l	en	2	len2	HKILANG字典	
 狠	通	U+72E0	hen3	h	en	3	hen3	HKILANG字典	
 狡	通	U+72E1	gau3	g	au	3	kau3	HKILANG字典	
 狤	通	U+72E4	gid7	g	id	7	kit7	HKILANG字典	
-狨	通	U+72E8	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+狨	通	U+72E8	yung2	y	ung	2	juŋ2	HKILANG字典	
 狩	通	U+72E9	siu3	s	iu	3	siu3	HKILANG字典	
 独	簡	U+72EC	tug8	t	ug	8	tʰuk8	HKILANG字典	
 狭	簡	U+72ED	kiab8	k	iab	8	kʰiap8	HKILANG字典	
@@ -5703,10 +5703,10 @@
 猴	通	U+7334	heu2	h	eu	2	heu2	HKILANG字典	
 猶	繁	U+7336	yiu2	y	iu	2	jiu2	HKILANG字典	
 猷	通	U+7337	yiu2	y	iu	2	jiu2	HKILANG字典	
-猺	通	U+733A	yiau2	y	iau	2	jiau2	HKILANG字典	
+猺	通	U+733A	yau2	y	au	2	jau2	HKILANG字典	
 猻	繁	U+733B	sun1	s	un	1	sun1	HKILANG字典	
 猾	通	U+733E	vad8	v	ad	8	vat8	HKILANG字典	
-猿	通	U+733F	yien2	y	ien	2	jien2	HKILANG字典	
+猿	通	U+733F	yen2	y	en	2	jen2	HKILANG字典	
 獃	繁	U+7343	ngoi2	ng	oi	2	ŋoi2	HKILANG字典	
 獄	繁	U+7344	ngiug8	ng	iug	8	ŋiuk8	HKILANG字典	
 獅	繁	U+7345	su1	s	u	1	su1	HKILANG字典	
@@ -5781,7 +5781,7 @@
 珠	通	U+73E0	zu1	z	u	1	tsu1	HKILANG字典	
 珣	通	U+73E3	sun2	s	un	2	sun2	HKILANG字典	
 珥	通	U+73E5	ngi3	ng	i	3	ŋi3	HKILANG字典	
-珧	通	U+73E7	yiau2	y	iau	2	jiau2	HKILANG字典	
+珧	通	U+73E7	yau2	y	au	2	jau2	HKILANG字典	
 珩	通	U+73E9	hang2	h	ang	2	haŋ2	HKILANG字典	
 珪	通	U+73EA	gui1	g	ui	1	kui1	HKILANG字典	
 班	通	U+73ED	ban1	b	an	1	pan1	HKILANG字典	
@@ -5799,7 +5799,7 @@
 理	通	U+7406	li1	l	i	1	li1	HKILANG字典	
 琇	通	U+7407	siu5	s	iu	5	siu5	HKILANG字典	
 琉	通	U+7409	liu2	l	iu	2	liu2	HKILANG字典	
-琊	通	U+740A	yia2	y	ia	2	jia2	HKILANG字典	
+琊	通	U+740A	ya2	y	a	2	ja2	HKILANG字典	
 琎	簡	U+740E	zin5	z	in	5	tsin5	HKILANG字典	
 琏	簡	U+740F	lien3	l	ien	3	lien3	HKILANG字典	
 琐	簡	U+7410	so3	s	o	3	so3	HKILANG字典	
@@ -5816,7 +5816,7 @@
 琬	通	U+742C	van3	v	an	3	van3	HKILANG字典	
 琮	通	U+742E	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
 琯	通	U+742F	gon3	g	on	3	kon3	HKILANG字典	
-琰	通	U+7430	yiam3	y	iam	3	jiam3	HKILANG字典	
+琰	通	U+7430	yam3	y	am	3	jam3	HKILANG字典	
 琱	繁	U+7431	diau1	d	iau	1	tiau1	HKILANG字典	
 琲	通	U+7432	pui5	p	ui	5	pʰui5	HKILANG字典	
 琳	通	U+7433	lim2	l	im	2	lim2	HKILANG字典	
@@ -5831,16 +5831,16 @@
 瑄	通	U+7444	sien1	s	ien	1	sien1	HKILANG字典	
 瑑	通	U+7451	con5	c	on	5	tsʰon5	HKILANG字典	
 瑕	通	U+7455	ha2	h	a	2	ha2	HKILANG字典	
-瑗	通	U+7457	yien5	y	ien	5	jien5	HKILANG字典	
+瑗	通	U+7457	yen5	y	en	5	jen5	HKILANG字典	
 瑙	通	U+7459	lau3	l	au	3	lau3	HKILANG字典	
 瑚	通	U+745A	fu2	f	u	2	fu2	HKILANG字典	
 瑛	通	U+745B	yin1	y	in	1	jin1	HKILANG字典	
 瑜	通	U+745C	yi2	y	i	2	ji2	HKILANG字典	
 瑞	通	U+745E	sui5	s	ui	5	sui5	HKILANG字典	
 瑟	通	U+745F	sed7	s	ed	7	set7	HKILANG字典	
-瑢	通	U+7462	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+瑢	通	U+7462	yung2	y	ung	2	juŋ2	HKILANG字典	
 瑣	繁	U+7463	so3	s	o	3	so3	HKILANG字典	
-瑤	繁	U+7464	yiau2	y	iau	2	jiau2	HKILANG字典	
+瑤	繁	U+7464	yau2	y	au	2	jau2	HKILANG字典	
 瑩	繁	U+7469	yin2	y	in	2	jin2	HKILANG字典	
 瑪	繁	U+746A	ma1	m	a	1	ma1	HKILANG字典	
 瑯	通	U+746F	long2	l	ong	2	loŋ2	HKILANG字典	
@@ -5849,7 +5849,7 @@
 瑱	通	U+7471	tien5	t	ien	5	tʰien5	HKILANG字典	
 瑲	繁	U+7472	cong1	c	ong	1	tsʰoŋ1	HKILANG字典	
 瑳	通	U+7473	co2	c	o	2	tsʰo2	HKILANG字典	
-瑶	簡	U+7476	yiau2	y	iau	2	jiau2	HKILANG字典	
+瑶	簡	U+7476	yau2	y	au	2	jau2	HKILANG字典	
 瑷	簡	U+7477	oi5		oi	5	oi5	HKILANG字典	
 瑹	通	U+7479	su1	s	u	1	su1	HKILANG字典	
 瑽	繁	U+747D	cung2	c	ung	2	tsʰuŋ2	HKILANG字典	
@@ -5937,10 +5937,10 @@
 產	繁	U+7522	san3	s	an	3	san3	HKILANG字典	
 甥	通	U+7525	sang1	s	ang	1	saŋ1	HKILANG字典	
 甦	繁	U+7526	su1	s	u	1	su1	HKILANG字典	
-用	通	U+7528	yiung5	y	iung	5	jiuŋ5	HKILANG字典	
+用	通	U+7528	yung5	y	ung	5	juŋ5	HKILANG字典	
 甩	通	U+7529	lod7	l	od	7	lot7	HKILANG字典	
 甫	通	U+752B	pu3	p	u	3	pʰu3	HKILANG字典	驚魂~定
-甬	通	U+752C	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+甬	通	U+752C	yung3	y	ung	3	juŋ3	HKILANG字典	
 甭	通	U+752D	bung3	b	ung	3	puŋ3	HKILANG字典	
 甯	繁	U+752F	len2	l	en	2	len2	HKILANG字典	
 田	通	U+7530	tien2	t	ien	2	tʰien2	HKILANG字典	
@@ -5958,7 +5958,7 @@
 甿	通	U+753F	men2	m	en	2	men2	HKILANG字典	
 畀	通	U+7540	bin1	b	in	1	pin1	HKILANG字典	
 畅	簡	U+7545	cong5	c	ong	5	tsʰoŋ5	HKILANG字典	
-畇	通	U+7547	yiun2	y	iun	2	jiun2	HKILANG字典	
+畇	通	U+7547	yun2	y	un	2	jun2	HKILANG字典	
 畈	通	U+7548	fan5	f	an	5	fan5	HKILANG字典	
 畋	通	U+754B	tien2	t	ien	2	tʰien2	HKILANG字典	
 界	通	U+754C	gai5	g	ai	5	kai5	HKILANG字典	
@@ -6009,7 +6009,7 @@
 疝	通	U+759D	san5	s	an	5	san5	HKILANG字典	
 疟	簡	U+759F	ngiog7	ng	iog	7	ŋiok7	HKILANG字典	
 疠	簡	U+75A0	li5	l	i	5	li5	HKILANG字典	
-疡	簡	U+75A1	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+疡	簡	U+75A1	yong2	y	ong	2	joŋ2	HKILANG字典	
 疢	通	U+75A2	zin3	z	in	3	tsin3	HKILANG字典	
 疣	通	U+75A3	yiu2	y	iu	2	jiu2	HKILANG字典	
 疤	通	U+75A4	ba1	b	a	1	pa1	HKILANG字典	
@@ -6037,7 +6037,7 @@
 病	通	U+75C5	piang5	p	iang	5	pʰiaŋ5	HKILANG字典	
 症	通	U+75C7	zin5	z	in	5	tsin5	HKILANG字典	
 症	簡	U+75C7	zin1	z	in	1	tsin1	HKILANG字典	
-痈	簡	U+75C8	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+痈	簡	U+75C8	yung1	y	ung	1	juŋ1	HKILANG字典	
 痉	簡	U+75C9	gin5	g	in	5	kin5	HKILANG字典	
 痊	通	U+75CA	cien2	c	ien	2	tsʰien2	HKILANG字典	
 痌	通	U+75CC	tung2	t	ung	2	tʰuŋ2	HKILANG字典	
@@ -6046,8 +6046,8 @@
 痏	通	U+75CF	vui3	v	ui	3	vui3	HKILANG字典	
 痐	通	U+75D0	fui2	f	ui	2	fui2	HKILANG字典	
 痑	通	U+75D1	tan3	t	an	3	tʰan3	HKILANG字典	
-痒	簡	U+75D2	yiong1	y	iong	1	jioŋ1	HKILANG字典	（＝癢）
-痒	簡	U+75D2	yiong2	y	iong	2	jioŋ2	HKILANG字典	（＝病）
+痒	簡	U+75D2	yong1	y	ong	1	joŋ1	HKILANG字典	（＝癢）
+痒	簡	U+75D2	yong2	y	ong	2	joŋ2	HKILANG字典	（＝病）
 痔	通	U+75D4	ci5	c	i	5	tsʰi5	HKILANG字典	
 痕	通	U+75D5	hen2	h	en	2	hen2	HKILANG字典	
 痗	通	U+75D7	mui3	m	ui	3	mui3	HKILANG字典	
@@ -6086,7 +6086,7 @@
 瘊	通	U+760A	heu2	h	eu	2	heu2	HKILANG字典	
 瘋	繁	U+760B	fung1	f	ung	1	fuŋ1	HKILANG字典	
 瘌	通	U+760C	lad8	l	ad	8	lat8	HKILANG字典	
-瘍	繁	U+760D	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+瘍	繁	U+760D	yong2	y	ong	2	joŋ2	HKILANG字典	
 瘏	通	U+760F	tu2	t	u	2	tʰu2	HKILANG字典	
 瘓	繁	U+7613	fon5	f	on	5	fon5	HKILANG字典	
 瘕	通	U+7615	ha2	h	a	2	ha2	HKILANG字典	
@@ -6138,8 +6138,8 @@
 癟	繁	U+765F	pied8	p	ied	8	pʰiet8	HKILANG字典	
 癠	通	U+7660	zi5	z	i	5	tsi5	HKILANG字典	
 癡	繁	U+7661	ci1	c	i	1	tsʰi1	HKILANG字典	
-癢	繁	U+7662	yiong1	y	iong	1	jioŋ1	HKILANG字典	
-癢	繁	U+7662	yiong2	y	iong	2	jioŋ2	HKILANG字典	（＝病）
+癢	繁	U+7662	yong1	y	ong	1	joŋ1	HKILANG字典	
+癢	繁	U+7662	yong2	y	ong	2	joŋ2	HKILANG字典	（＝病）
 癣	簡	U+7663	sien3	s	ien	3	sien3	HKILANG字典	
 癤	繁	U+7664	zied7	z	ied	7	tsiet7	HKILANG字典	
 癥	繁	U+7665	zin1	z	in	1	tsin1	HKILANG字典	
@@ -6149,7 +6149,7 @@
 癬	繁	U+766C	sien3	s	ien	3	sien3	HKILANG字典	
 癭	繁	U+766D	yin1	y	in	1	jin1	HKILANG字典	
 癮	繁	U+766E	yin3	y	in	3	jin3	HKILANG字典	
-癰	繁	U+7670	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+癰	繁	U+7670	yung1	y	ung	1	juŋ1	HKILANG字典	
 癱	繁	U+7671	tan1	t	an	1	tʰan1	HKILANG字典	
 癲	繁	U+7672	dien1	d	ien	1	tien1	HKILANG字典	
 癵	通	U+7675	lan2	l	an	2	lan2	HKILANG字典	
@@ -6202,7 +6202,7 @@
 盍	通	U+76CD	hab8	h	ab	8	hap8	HKILANG字典	
 盎	通	U+76CE	ong5		ong	5	oŋ5	HKILANG字典	
 盏	簡	U+76CF	zan3	z	an	3	tsan3	HKILANG字典	
-盐	簡	U+76D0	yiam2	y	iam	2	jiam2	HKILANG字典	
+盐	簡	U+76D0	yam2	y	am	2	jam2	HKILANG字典	
 监	簡	U+76D1	gam1	g	am	1	kam1	HKILANG字典	~督
 监	簡	U+76D1	gam5	g	am	5	kam5	HKILANG字典	國子~
 盒	通	U+76D2	hab8	h	ab	8	hap8	HKILANG字典	
@@ -6309,7 +6309,7 @@
 睼	通	U+777C	ti5	t	i	5	tʰi5	HKILANG字典	
 睽	通	U+777D	kui2	k	ui	2	kʰui2	HKILANG字典	
 睾	通	U+777E	yid8	y	id	8	jit8	HKILANG字典	
-睿	通	U+777F	yiui5	y	iui	5	jiui5	HKILANG字典	
+睿	通	U+777F	yui5	y	ui	5	jui5	HKILANG字典	
 瞀	通	U+7780	meu5	m	eu	5	meu5	HKILANG字典	
 瞄	通	U+7784	miau2	m	iau	2	miau2	HKILANG字典	
 瞆	簡	U+7786	gui5	g	ui	5	kui5	HKILANG字典	
@@ -6352,7 +6352,7 @@
 矚	繁	U+77DA	zug7	z	ug	7	tsuk7	HKILANG字典	
 矛	通	U+77DB	mau2	m	au	2	mau2	HKILANG字典	
 矜	通	U+77DC	gim1	g	im	1	kim1	HKILANG字典	
-矞	通	U+77DE	yiud8	y	iud	8	jiut8	HKILANG字典	
+矞	通	U+77DE	yud8	y	ud	8	jut8	HKILANG字典	
 矢	通	U+77E2	ci3	c	i	3	tsʰi3	HKILANG字典	
 矣	通	U+77E3	yi3	y	i	3	ji3	HKILANG字典	
 知	通	U+77E5	di1	d	i	1	ti1	HKILANG字典	（曉得）
@@ -6393,7 +6393,7 @@
 研	通	U+7814	ngan2	ng	an	2	ŋan2	HKILANG字典	~碎
 砖	簡	U+7816	zon1	z	on	1	tson1	HKILANG字典	
 砗	簡	U+7817	ca1	c	a	1	tsʰa1	HKILANG字典	
-砚	簡	U+781A	yien5	y	ien	5	jien5	HKILANG字典	
+砚	簡	U+781A	yen5	y	en	5	jen5	HKILANG字典	
 砝	通	U+781D	fab7	f	ab	7	fap7	HKILANG字典	
 砠	通	U+7820	zu1	z	u	1	tsu1	HKILANG字典	
 砢	通	U+7822	lo3	l	o	3	lo3	HKILANG字典	
@@ -6438,7 +6438,7 @@
 硬	通	U+786C	ngang5	ng	ang	5	ŋaŋ5	HKILANG字典	
 硭	通	U+786D	mong2	m	ong	2	moŋ2	HKILANG字典	
 确	簡	U+786E	kog7	k	og	7	kʰok7	HKILANG字典	
-硯	繁	U+786F	yien5	y	ien	5	jien5	HKILANG字典	
+硯	繁	U+786F	yen5	y	en	5	jen5	HKILANG字典	
 硼	通	U+787C	pen2	p	en	2	pʰen2	HKILANG字典	
 硾	通	U+787E	cui2	c	ui	2	tsʰui2	HKILANG字典	
 硿	通	U+787F	kung1	k	ung	1	kʰuŋ1	HKILANG字典	
@@ -6532,12 +6532,12 @@
 礼	簡	U+793C	li1	l	i	1	li1	HKILANG字典	
 礽	通	U+793D	yin2	y	in	2	jin2	HKILANG字典	
 社	通	U+793E	sa1	s	a	1	sa1	HKILANG字典	
-礿	通	U+793F	yiog7	y	iog	7	jiok7	HKILANG字典	
+礿	通	U+793F	yog7	y	og	7	jok7	HKILANG字典	
 祀	通	U+7940	su5	s	u	5	su5	HKILANG字典	
 祁	通	U+7941	ki2	k	i	2	kʰi2	HKILANG字典	
 祃	簡	U+7943	ma5	m	a	5	ma5	HKILANG字典	（古祭名）
 祃	簡	U+7943	nga2	ng	a	2	ŋa2	HKILANG字典	做~
-祅	通	U+7945	yiau1	y	iau	1	jiau1	HKILANG字典	
+祅	通	U+7945	yau1	y	au	1	jau1	HKILANG字典	
 祆	通	U+7946	hien1	h	ien	1	hien1	HKILANG字典	
 祇	通	U+7947	ki2	k	i	2	kʰi2	HKILANG字典	神~
 祇	通	U+7947	zid7	z	id	7	tsit7	HKILANG字典	（＝只）
@@ -6585,11 +6585,11 @@
 禄	簡	U+7984	lug7	l	ug	7	luk7	HKILANG字典	
 禅	簡	U+7985	sam2	s	am	2	sam2	HKILANG字典	~宗
 禅	簡	U+7985	sien5	s	ien	5	sien5	HKILANG字典	~讓
-禋	通	U+798B	yien1	y	ien	1	jien1	HKILANG字典	
+禋	通	U+798B	yen1	y	en	1	jen1	HKILANG字典	
 禍	繁	U+798D	fo5	f	o	5	fo5	HKILANG字典	
 禎	繁	U+798E	zin1	z	in	1	tsin1	HKILANG字典	
 福	通	U+798F	fug7	f	ug	7	fuk7	HKILANG字典	
-禓	通	U+7993	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+禓	通	U+7993	yong2	y	ong	2	joŋ2	HKILANG字典	
 禔	通	U+7994	ti2	t	i	2	tʰi2	HKILANG字典	
 禕	繁	U+7995	yi1	y	i	1	ji1	HKILANG字典	
 禖	通	U+7996	moi2	m	oi	2	moi2	HKILANG字典	
@@ -6609,8 +6609,8 @@
 禮	繁	U+79AE	li1	l	i	1	li1	HKILANG字典	
 禰	繁	U+79B0	li3	l	i	3	li3	HKILANG字典	
 禱	繁	U+79B1	dau3	d	au	3	tau3	HKILANG字典	
-禳	通	U+79B3	yiong2	y	iong	2	jioŋ2	HKILANG字典	
-禴	通	U+79B4	yiog7	y	iog	7	jiok7	HKILANG字典	
+禳	通	U+79B3	yong2	y	ong	2	joŋ2	HKILANG字典	
+禴	通	U+79B4	yog7	y	og	7	jok7	HKILANG字典	
 禶	通	U+79B6	zan5	z	an	5	tsan5	HKILANG字典	
 禸	通	U+79B8	ngeu3	ng	eu	3	ŋeu3	HKILANG字典	
 禹	通	U+79B9	yi3	y	i	3	ji3	HKILANG字典	
@@ -6641,7 +6641,7 @@
 秣	通	U+79E3	mad7	m	ad	7	mat7	HKILANG字典	
 秤	通	U+79E4	cin5	c	in	5	tsʰin5	HKILANG字典	
 秦	通	U+79E6	cin2	c	in	2	tsʰin2	HKILANG字典	
-秧	通	U+79E7	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+秧	通	U+79E7	yong1	y	ong	1	joŋ1	HKILANG字典	
 秩	通	U+79E9	zid7	z	id	7	tsit7	HKILANG字典	
 秪	通	U+79EA	zi1	z	i	1	tsi1	HKILANG字典	
 秫	通	U+79EB	sud8	s	ud	8	sut8	HKILANG字典	
@@ -6713,7 +6713,7 @@
 穫	繁	U+7A6B	vog8	v	og	8	vok8	HKILANG字典	
 穬	通	U+7A6C	kang3	k	ang	3	kʰaŋ3	HKILANG字典	
 穮	通	U+7A6E	biau1	b	iau	1	piau1	HKILANG字典	
-穰	通	U+7A70	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+穰	通	U+7A70	yong2	y	ong	2	joŋ2	HKILANG字典	
 穱	通	U+7A71	ziog7	z	iog	7	tsiok7	HKILANG字典	
 穴	通	U+7A74	hied8	h	ied	8	hiet8	HKILANG字典	
 穵	通	U+7A75	vad7	v	ad	7	vat7	HKILANG字典	
@@ -6728,14 +6728,14 @@
 突	通	U+7A81	tud8	t	ud	8	tʰut8	HKILANG字典	
 窃	簡	U+7A83	ciab7	c	iab	7	tsʰiap7	HKILANG字典	
 窄	通	U+7A84	zag7	z	ag	7	tsak7	HKILANG字典	
-窅	通	U+7A85	yiau3	y	iau	3	jiau3	HKILANG字典	
+窅	通	U+7A85	yau3	y	au	3	jau3	HKILANG字典	
 窆	通	U+7A86	bien3	b	ien	3	pien3	HKILANG字典	
 窈	通	U+7A88	miau3	m	iau	3	miau3	HKILANG字典	
 窊	通	U+7A8A	va1	v	a	1	va1	HKILANG字典	
 窋	通	U+7A8B	zod7	z	od	7	tsot7	HKILANG字典	
 窍	簡	U+7A8D	kiau5	k	iau	5	kʰiau5	HKILANG字典	
 窎	簡	U+7A8E	diau5	d	iau	5	tiau5	HKILANG字典	
-窑	簡	U+7A91	yiau2	y	iau	2	jiau2	HKILANG字典	
+窑	簡	U+7A91	yau2	y	au	2	jau2	HKILANG字典	
 窒	通	U+7A92	cid8	c	id	8	tsʰit8	HKILANG字典	
 窕	通	U+7A95	tiau5	t	iau	5	tʰiau5	HKILANG字典	
 窖	通	U+7A96	gau5	g	au	5	kau5	HKILANG字典	
@@ -6756,7 +6756,7 @@
 窭	簡	U+7AAD	ki3	k	i	3	kʰi3	HKILANG字典	貧~
 窭	簡	U+7AAD	leu2	l	eu	2	leu2	HKILANG字典	甌~
 窮	繁	U+7AAE	kiung2	k	iung	2	kʰiuŋ2	HKILANG字典	
-窯	繁	U+7AAF	yiau2	y	iau	2	jiau2	HKILANG字典	
+窯	繁	U+7AAF	yau2	y	au	2	jau2	HKILANG字典	
 窱	通	U+7AB1	tiau3	t	iau	3	tʰiau3	HKILANG字典	
 窳	通	U+7AB3	yi3	y	i	3	ji3	HKILANG字典	
 窴	通	U+7AB4	tien2	t	ien	2	tʰien2	HKILANG字典	
@@ -6829,7 +6829,7 @@
 笼	簡	U+7B3C	lung1	l	ung	1	luŋ1	HKILANG字典	
 笾	簡	U+7B3E	bien1	b	ien	1	pien1	HKILANG字典	
 筀	通	U+7B40	gui5	g	ui	5	kui5	HKILANG字典	
-筄	通	U+7B44	yiau5	y	iau	5	jiau5	HKILANG字典	
+筄	通	U+7B44	yau5	y	au	5	jau5	HKILANG字典	
 筅	通	U+7B45	sien3	s	ien	3	sien3	HKILANG字典	
 筆	繁	U+7B46	bid7	b	id	7	pit7	HKILANG字典	
 筇	通	U+7B47	kiung2	k	iung	2	kʰiuŋ2	HKILANG字典	
@@ -6850,7 +6850,7 @@
 筛	簡	U+7B5B	si1	s	i	1	si1	HKILANG字典	
 筜	簡	U+7B5C	dong1	d	ong	1	toŋ1	HKILANG字典	
 筝	簡	U+7B5D	zen1	z	en	1	tsen1	HKILANG字典	
-筠	通	U+7B60	yiun2	y	iun	2	jiun2	HKILANG字典	
+筠	通	U+7B60	yun2	y	un	2	jun2	HKILANG字典	
 筤	通	U+7B64	long2	l	ong	2	loŋ2	HKILANG字典	
 筥	通	U+7B65	gi3	g	i	3	ki3	HKILANG字典	
 筦	通	U+7B66	gon3	g	on	3	kon3	HKILANG字典	
@@ -6860,11 +6860,11 @@
 筮	通	U+7B6E	ci3	c	i	3	tsʰi3	HKILANG字典	
 筲	通	U+7B72	sau1	s	au	1	sau1	HKILANG字典	
 筴	繁	U+7B74	giab7	g	iab	7	kiap7	HKILANG字典	
-筵	通	U+7B75	yien2	y	ien	2	jien2	HKILANG字典	
+筵	通	U+7B75	yen2	y	en	2	jen2	HKILANG字典	
 筶	通	U+7B76	gau3	g	au	3	kau3	HKILANG字典	
 筷	通	U+7B77	kai5	k	ai	5	kʰai5	HKILANG字典	
 筹	簡	U+7B79	ciu2	c	iu	2	tsʰiu2	HKILANG字典	
-筼	簡	U+7B7C	yiun2	y	iun	2	jiun2	HKILANG字典	
+筼	簡	U+7B7C	yun2	y	un	2	jun2	HKILANG字典	
 签	簡	U+7B7E	ciam1	c	iam	1	tsʰiam1	HKILANG字典	
 简	簡	U+7B80	gan3	g	an	3	kan3	HKILANG字典	
 箂	通	U+7B82	loi2	l	oi	2	loi2	HKILANG字典	
@@ -6914,7 +6914,7 @@
 篌	通	U+7BCC	heu2	h	eu	2	heu2	HKILANG字典	
 篑	簡	U+7BD1	kui5	k	ui	5	kʰui5	HKILANG字典	
 篓	簡	U+7BD3	leu3	l	eu	3	leu3	HKILANG字典	
-篔	繁	U+7BD4	yiun2	y	iun	2	jiun2	HKILANG字典	
+篔	繁	U+7BD4	yun2	y	un	2	jun2	HKILANG字典	
 篘	繁	U+7BD8	ciu1	c	iu	1	tsʰiu1	HKILANG字典	
 篙	通	U+7BD9	gau1	g	au	1	kau1	HKILANG字典	
 篚	通	U+7BDA	fui3	f	ui	3	fui3	HKILANG字典	
@@ -6961,7 +6961,7 @@
 簫	繁	U+7C2B	siau1	s	iau	1	siau1	HKILANG字典	
 簰	通	U+7C30	pai2	p	ai	2	pʰai2	HKILANG字典	
 簳	通	U+7C33	gon5	g	on	5	kon5	HKILANG字典	
-簷	通	U+7C37	yiam2	y	iam	2	jiam2	HKILANG字典	
+簷	通	U+7C37	yam2	y	am	2	jam2	HKILANG字典	
 簸	通	U+7C38	bo5	b	o	5	po5	HKILANG字典	
 簹	繁	U+7C39	dong1	d	ong	1	toŋ1	HKILANG字典	
 簽	繁	U+7C3D	ciam1	c	iam	1	tsʰiam1	HKILANG字典	
@@ -7012,14 +7012,14 @@
 粞	通	U+7C9E	si1	s	i	1	si1	HKILANG字典	
 粟	通	U+7C9F	sug7	s	ug	7	suk7	HKILANG字典	
 粢	通	U+7CA2	zu1	z	u	1	tsu1	HKILANG字典	
-粤	簡	U+7CA4	yied8	y	ied	8	jiet8	HKILANG字典	
+粤	簡	U+7CA4	yed8	y	ed	8	jet8	HKILANG字典	
 粥	通	U+7CA5	zug7	z	ug	7	tsuk7	HKILANG字典	
 粪	簡	U+7CAA	bun5	b	un	5	pun5	HKILANG字典	
 粮	簡	U+7CAE	liong2	l	iong	2	lioŋ2	HKILANG字典	
 粱	通	U+7CB1	liong2	l	iong	2	lioŋ2	HKILANG字典	
 粲	通	U+7CB2	can3	c	an	3	tsʰan3	HKILANG字典	
 粳	通	U+7CB3	gang1	g	ang	1	kaŋ1	HKILANG字典	
-粵	繁	U+7CB5	yied8	y	ied	8	jiet8	HKILANG字典	
+粵	繁	U+7CB5	yed8	y	ed	8	jet8	HKILANG字典	
 粹	通	U+7CB9	cui5	c	ui	5	tsʰui5	HKILANG字典	
 粺	通	U+7CBA	pai5	p	ai	5	pʰai5	HKILANG字典	
 粻	通	U+7CBB	zong1	z	ong	1	tsoŋ1	HKILANG字典	
@@ -7060,7 +7060,7 @@
 紀	繁	U+7D00	gi5	g	i	5	ki5	HKILANG字典	~錄
 紂	繁	U+7D02	ciu5	c	iu	5	tsʰiu5	HKILANG字典	
 紃	繁	U+7D03	sun2	s	un	2	sun2	HKILANG字典	
-約	繁	U+7D04	yiog7	y	iog	7	jiok7	HKILANG字典	
+約	繁	U+7D04	yog7	y	og	7	jok7	HKILANG字典	
 紅	繁	U+7D05	fung2	f	ung	2	fuŋ2	HKILANG字典	
 紆	繁	U+7D06	vu1	v	u	1	vu1	HKILANG字典	
 紇	繁	U+7D07	ngied7	ng	ied	7	ŋiet7	HKILANG字典	
@@ -7081,7 +7081,7 @@
 紙	繁	U+7D19	zi3	z	i	3	tsi3	HKILANG字典	
 級	繁	U+7D1A	kib7	k	ib	7	kʰip7	HKILANG字典	
 紛	繁	U+7D1B	fun1	f	un	1	fun1	HKILANG字典	
-紜	繁	U+7D1C	yiun2	y	iun	2	jiun2	HKILANG字典	
+紜	繁	U+7D1C	yun2	y	un	2	jun2	HKILANG字典	
 紞	繁	U+7D1E	dam3	d	am	3	tam3	HKILANG字典	
 紟	繁	U+7D1F	kim1	k	im	1	kʰim1	HKILANG字典	
 素	通	U+7D20	su5	s	u	5	su5	HKILANG字典	
@@ -7124,7 +7124,7 @@
 絢	繁	U+7D62	hien5	h	ien	5	hien5	HKILANG字典	
 給	繁	U+7D66	gib7	g	ib	7	kip7	HKILANG字典	
 絧	繁	U+7D67	tung2	t	ung	2	tʰuŋ2	HKILANG字典	
-絨	繁	U+7D68	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+絨	繁	U+7D68	yung2	y	ung	2	juŋ2	HKILANG字典	
 絪	繁	U+7D6A	yin1	y	in	1	jin1	HKILANG字典	
 絫	通	U+7D6B	li3	l	i	3	li3	HKILANG字典	
 絮	通	U+7D6E	si5	s	i	5	si5	HKILANG字典	
@@ -7146,7 +7146,7 @@
 綈	繁	U+7D88	ti2	t	i	2	tʰi2	HKILANG字典	
 綌	繁	U+7D8C	hid7	h	id	7	hit7	HKILANG字典	
 綍	通	U+7D8D	fud7	f	ud	7	fut7	HKILANG字典	
-綎	繁	U+7D8E	yien2	y	ien	2	jien2	HKILANG字典	
+綎	繁	U+7D8E	yen2	y	en	2	jen2	HKILANG字典	
 綏	繁	U+7D8F	sui1	s	ui	1	sui1	HKILANG字典	
 綑	繁	U+7D91	kun3	k	un	3	kʰun3	HKILANG字典	
 經	繁	U+7D93	gang1	g	ang	1	kaŋ1	HKILANG字典	羅~（看風水用品）
@@ -7196,7 +7196,7 @@
 緝	繁	U+7DDD	cib7	c	ib	7	tsʰip7	HKILANG字典	
 緞	繁	U+7DDE	ton5	t	on	5	tʰon5	HKILANG字典	
 締	繁	U+7DE0	ti5	t	i	5	tʰi5	HKILANG字典	
-緣	繁	U+7DE3	yien2	y	ien	2	jien2	HKILANG字典	
+緣	繁	U+7DE3	yen2	y	en	2	jen2	HKILANG字典	
 緦	繁	U+7DE6	su1	s	u	1	su1	HKILANG字典	
 緧	通	U+7DE7	ciu2	c	iu	2	tsʰiu2	HKILANG字典	
 編	繁	U+7DE8	bien1	b	ien	1	pien1	HKILANG字典	
@@ -7221,18 +7221,18 @@
 縛	繁	U+7E1B	piog8	p	iog	8	pʰiok8	HKILANG字典	
 縝	繁	U+7E1D	zin3	z	in	3	tsin3	HKILANG字典	
 縞	繁	U+7E1E	gau3	g	au	3	kau3	HKILANG字典	
-縟	繁	U+7E1F	yiug8	y	iug	8	jiuk8	HKILANG字典	
+縟	繁	U+7E1F	yug8	y	ug	8	juk8	HKILANG字典	
 縠	通	U+7E20	gug7	g	ug	7	kuk7	HKILANG字典	
 縡	通	U+7E21	zai3	z	ai	3	tsai3	HKILANG字典	
 縢	通	U+7E22	ten2	t	en	2	tʰen2	HKILANG字典	
-縣	繁	U+7E23	yien5	y	ien	5	jien5	HKILANG字典	
+縣	繁	U+7E23	yen5	y	en	5	jen5	HKILANG字典	
 縩	通	U+7E29	cai5	c	ai	5	tsʰai5	HKILANG字典	
 縪	通	U+7E2A	bid7	b	id	7	pit7	HKILANG字典	
 縫	繁	U+7E2B	fung2	f	ung	2	fuŋ2	HKILANG字典	~紉
 縫	繁	U+7E2B	pung5	p	ung	5	pʰuŋ5	HKILANG字典	一條~
 縭	繁	U+7E2D	li2	l	i	2	li2	HKILANG字典	
 縮	繁	U+7E2E	sug7	s	ug	7	suk7	HKILANG字典	
-縯	繁	U+7E2F	yien5	y	ien	5	jien5	HKILANG字典	
+縯	繁	U+7E2F	yen5	y	en	5	jen5	HKILANG字典	
 縰	繁	U+7E30	sai3	s	ai	3	sai3	HKILANG字典	
 縱	繁	U+7E31	zung1	z	ung	1	tsuŋ1	HKILANG字典	~橫
 縱	繁	U+7E31	zung3	z	ung	3	tsuŋ3	HKILANG字典	~壞
@@ -7263,7 +7263,7 @@
 織	繁	U+7E54	zid7	z	id	7	tsit7	HKILANG字典	
 繕	繁	U+7E55	sien3	s	ien	3	sien3	HKILANG字典	
 繖	通	U+7E56	san3	s	an	3	san3	HKILANG字典	
-繘	通	U+7E58	yiud8	y	iud	8	jiut8	HKILANG字典	
+繘	通	U+7E58	yud8	y	ud	8	jut8	HKILANG字典	
 繙	通	U+7E59	fan1	f	an	1	fan1	HKILANG字典	
 繚	繁	U+7E5A	liau2	l	iau	2	liau2	HKILANG字典	
 繜	通	U+7E5C	zun1	z	un	1	tsun1	HKILANG字典	
@@ -7314,7 +7314,7 @@
 纣	簡	U+7EA3	ciu5	c	iu	5	tsʰiu5	HKILANG字典	
 纤	簡	U+7EA4	siam1	s	iam	1	siam1	HKILANG字典	
 纥	簡	U+7EA5	ngied7	ng	ied	7	ŋiet7	HKILANG字典	
-约	簡	U+7EA6	yiog7	y	iog	7	jiok7	HKILANG字典	
+约	簡	U+7EA6	yog7	y	og	7	jok7	HKILANG字典	
 级	簡	U+7EA7	kib7	k	ib	7	kʰip7	HKILANG字典	
 纨	簡	U+7EA8	fon2	f	on	2	fon2	HKILANG字典	
 纩	簡	U+7EA9	kong5	k	ong	5	kʰoŋ5	HKILANG字典	
@@ -7322,7 +7322,7 @@
 纪	簡	U+7EAA	gi5	g	i	5	ki5	HKILANG字典	~錄
 纫	簡	U+7EAB	ngiun5	ng	iun	5	ŋiun5	HKILANG字典	
 纬	簡	U+7EAC	vui3	v	ui	3	vui3	HKILANG字典	
-纭	簡	U+7EAD	yiun2	y	iun	2	jiun2	HKILANG字典	
+纭	簡	U+7EAD	yun2	y	un	2	jun2	HKILANG字典	
 纮	簡	U+7EAE	fen2	f	en	2	fen2	HKILANG字典	
 纯	簡	U+7EAF	sun2	s	un	2	sun2	HKILANG字典	
 纰	簡	U+7EB0	pi3	p	i	3	pʰi3	HKILANG字典	
@@ -7362,7 +7362,7 @@
 经	簡	U+7ECF	gin1	g	in	1	kin1	HKILANG字典	~濟、詩~
 绐	簡	U+7ED0	toi5	t	oi	5	tʰoi5	HKILANG字典	
 绑	簡	U+7ED1	bong3	b	ong	3	poŋ3	HKILANG字典	
-绒	簡	U+7ED2	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+绒	簡	U+7ED2	yung2	y	ung	2	juŋ2	HKILANG字典	
 结	簡	U+7ED3	gied7	g	ied	7	kiet7	HKILANG字典	
 绕	簡	U+7ED5	ngiau3	ng	iau	3	ŋiau3	HKILANG字典	
 绖	簡	U+7ED6	died7	d	ied	7	tiet7	HKILANG字典	
@@ -7424,10 +7424,10 @@
 缔	簡	U+7F14	ti5	t	i	5	tʰi5	HKILANG字典	
 缕	簡	U+7F15	leu3	l	eu	3	leu3	HKILANG字典	
 编	簡	U+7F16	bien1	b	ien	1	pien1	HKILANG字典	
-缘	簡	U+7F18	yien2	y	ien	2	jien2	HKILANG字典	
+缘	簡	U+7F18	yen2	y	en	2	jen2	HKILANG字典	
 缙	簡	U+7F19	zin5	z	in	5	tsin5	HKILANG字典	
 缚	簡	U+7F1A	piog8	p	iog	8	pʰiok8	HKILANG字典	
-缛	簡	U+7F1B	yiug8	y	iug	8	jiuk8	HKILANG字典	
+缛	簡	U+7F1B	yug8	y	ug	8	juk8	HKILANG字典	
 缜	簡	U+7F1C	zin3	z	in	3	tsin3	HKILANG字典	
 缝	簡	U+7F1D	fung2	f	ung	2	fuŋ2	HKILANG字典	~紉
 缝	簡	U+7F1D	pung5	p	ung	5	pʰuŋ5	HKILANG字典	一條~
@@ -7511,7 +7511,7 @@
 羇	通	U+7F87	gi1	g	i	1	ki1	HKILANG字典	
 羈	繁	U+7F88	gi1	g	i	1	ki1	HKILANG字典	
 羉	通	U+7F89	lan2	l	an	2	lan2	HKILANG字典	
-羊	通	U+7F8A	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+羊	通	U+7F8A	yong2	y	ong	2	joŋ2	HKILANG字典	
 羌	通	U+7F8C	giong1	g	iong	1	kioŋ1	HKILANG字典	
 羍	通	U+7F8D	dad7	d	ad	7	tat7	HKILANG字典	
 美	通	U+7F8E	mui1	m	ui	1	mui1	HKILANG字典	
@@ -7584,7 +7584,7 @@
 翽	繁	U+7FFD	fui5	f	ui	5	fui5	HKILANG字典	
 翾	通	U+7FFE	van2	v	an	2	van2	HKILANG字典	
 翿	通	U+7FFF	tau2	t	au	2	tʰau2	HKILANG字典	
-耀	通	U+8000	yiau5	y	iau	5	jiau5	HKILANG字典	
+耀	通	U+8000	yau5	y	au	5	jau5	HKILANG字典	
 老	通	U+8001	lau3	l	au	3	lau3	HKILANG字典	~人
 老	通	U+8001	lau5	l	au	5	lau5	HKILANG字典	~鼠
 考	通	U+8003	kau3	k	au	3	kʰau3	HKILANG字典	
@@ -7607,7 +7607,7 @@
 耖	通	U+8016	cau1	c	au	1	tsʰau1	HKILANG字典	
 耗	通	U+8017	hau5	h	au	5	hau5	HKILANG字典	
 耘	通	U+8018	vun2	v	un	2	vun2	HKILANG字典	~田
-耘	通	U+8018	yiun2	y	iun	2	jiun2	HKILANG字典	
+耘	通	U+8018	yun2	y	un	2	jun2	HKILANG字典	
 耙	通	U+8019	pa2	p	a	2	pʰa2	HKILANG字典	
 耜	通	U+801C	su5	s	u	5	su5	HKILANG字典	
 耞	通	U+801E	ga1	g	a	1	ka1	HKILANG字典	
@@ -7622,7 +7622,7 @@
 耳	通	U+8033	ngi3	ng	i	3	ŋi3	HKILANG字典	
 耴	通	U+8034	zab7	z	ab	7	tsap7	HKILANG字典	
 耵	通	U+8035	din3	d	in	3	tin3	HKILANG字典	
-耶	通	U+8036	yia2	y	ia	2	jia2	HKILANG字典	
+耶	通	U+8036	ya2	y	a	2	ja2	HKILANG字典	
 耷	通	U+8037	dab7	d	ab	7	tap7	HKILANG字典	
 耸	簡	U+8038	sung3	s	ung	3	suŋ3	HKILANG字典	
 耻	簡	U+803B	ci3	c	i	3	tsʰi3	HKILANG字典	
@@ -7672,10 +7672,10 @@
 肕	通	U+8095	ngiun5	ng	iun	5	ŋiun5	HKILANG字典	
 肖	通	U+8096	siau5	s	iau	5	siau5	HKILANG字典	
 肘	通	U+8098	ziu3	z	iu	3	tsiu3	HKILANG字典	
-肙	通	U+8099	yien1	y	ien	1	jien1	HKILANG字典	
+肙	通	U+8099	yen1	y	en	1	jen1	HKILANG字典	
 肚	通	U+809A	du3	d	u	3	tu3	HKILANG字典	
 肛	通	U+809B	gong1	g	ong	1	koŋ1	HKILANG字典	
-肜	通	U+809C	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+肜	通	U+809C	yung2	y	ung	2	juŋ2	HKILANG字典	
 肝	通	U+809D	gon1	g	on	1	kon1	HKILANG字典	
 肠	簡	U+80A0	cong2	c	ong	2	tsʰoŋ2	HKILANG字典	
 股	通	U+80A1	gu3	g	u	3	ku3	HKILANG字典	
@@ -7691,7 +7691,7 @@
 肯	通	U+80AF	hen3	h	en	3	hen3	HKILANG字典	（願意）
 肯	通	U+80AF	ken3	k	en	3	kʰen3	HKILANG字典	~定
 肱	通	U+80B1	gen1	g	en	1	ken1	HKILANG字典	
-育	通	U+80B2	yiug7	y	iug	7	jiuk7	HKILANG字典	
+育	通	U+80B2	yug7	y	ug	7	juk7	HKILANG字典	
 肴	簡	U+80B4	ngau2	ng	au	2	ŋau2	HKILANG字典	
 肵	通	U+80B5	ki2	k	i	2	kʰi2	HKILANG字典	
 肸	通	U+80B8	hid7	h	id	7	hit7	HKILANG字典	
@@ -7727,11 +7727,11 @@
 胡	通	U+80E1	fu2	f	u	2	fu2	HKILANG字典	
 胤	通	U+80E4	yin3	y	in	3	jin3	HKILANG字典	
 胥	通	U+80E5	si1	s	i	1	si1	HKILANG字典	
-胦	通	U+80E6	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+胦	通	U+80E6	yong1	y	ong	1	joŋ1	HKILANG字典	
 胧	簡	U+80E7	lung2	l	ung	2	luŋ2	HKILANG字典	
 胪	簡	U+80EA	lu2	l	u	2	lu2	HKILANG字典	
 胫	簡	U+80EB	gin5	g	in	5	kin5	HKILANG字典	
-胭	通	U+80ED	yien1	y	ien	1	jien1	HKILANG字典	
+胭	通	U+80ED	yen1	y	en	1	jen1	HKILANG字典	
 胯	通	U+80EF	ka1	k	a	1	kʰa1	HKILANG字典	
 胰	通	U+80F0	yi2	y	i	2	ji2	HKILANG字典	
 胱	通	U+80F1	gong1	g	ong	1	koŋ1	HKILANG字典	
@@ -7790,8 +7790,8 @@
 腊	通	U+814A	lab8	l	ab	8	lap8	HKILANG字典	（＝臘）
 腊	通	U+814A	sid7	s	id	7	sit7	HKILANG字典	（乾肉）
 腋	通	U+814B	yid8	y	id	8	jit8	HKILANG字典	
-腌	通	U+814C	yiab7	y	iab	7	jiap7	HKILANG字典	
-腌	簡	U+814C	yiam1	y	iam	1	jiam1	HKILANG字典	
+腌	通	U+814C	yab7	y	ab	7	jap7	HKILANG字典	
+腌	簡	U+814C	yam1	y	am	1	jam1	HKILANG字典	
 腍	通	U+814D	lem2	l	em	2	lem2	HKILANG字典	
 腎	繁	U+814E	kin1	k	in	1	kʰin1	HKILANG字典	鴨~
 腎	繁	U+814E	sin5	s	in	5	sin5	HKILANG字典	洗~
@@ -7816,7 +7816,7 @@
 腮	通	U+816E	soi1	s	oi	1	soi1	HKILANG字典	
 腯	通	U+816F	dud7	d	ud	7	tut7	HKILANG字典	（豬肥）
 腯	通	U+816F	tun3	t	un	3	tʰun3	HKILANG字典	肥~~
-腰	通	U+8170	yiau1	y	iau	1	jiau1	HKILANG字典	
+腰	通	U+8170	yau1	y	au	1	jau1	HKILANG字典	
 腱	通	U+8171	kien5	k	ien	5	kʰien5	HKILANG字典	
 腳	繁	U+8173	giog7	g	iog	7	kiok7	HKILANG字典	
 腴	通	U+8174	yi2	y	i	2	ji2	HKILANG字典	
@@ -7871,7 +7871,7 @@
 膿	繁	U+81BF	lung2	l	ung	2	luŋ2	HKILANG字典	
 臀	通	U+81C0	tun2	t	un	2	tʰun2	HKILANG字典	
 臂	通	U+81C2	bi5	b	i	5	pi5	HKILANG字典	
-臃	通	U+81C3	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+臃	通	U+81C3	yung3	y	ung	3	juŋ3	HKILANG字典	
 臄	通	U+81C4	kiog7	k	iog	7	kʰiok7	HKILANG字典	
 臆	通	U+81C6	yi5	y	i	5	ji5	HKILANG字典	
 臇	通	U+81C7	zun5	z	un	5	tsun5	HKILANG字典	
@@ -7908,7 +7908,7 @@
 臼	通	U+81FC	kiu1	k	iu	1	kʰiu1	HKILANG字典	
 臾	通	U+81FE	yi2	y	i	2	ji2	HKILANG字典	
 臿	通	U+81FF	cab7	c	ab	7	tsʰap7	HKILANG字典	
-舀	通	U+8200	yiau3	y	iau	3	jiau3	HKILANG字典	
+舀	通	U+8200	yau3	y	au	3	jau3	HKILANG字典	
 舁	通	U+8201	yi2	y	i	2	ji2	HKILANG字典	
 舂	通	U+8202	zung1	z	ung	1	tsuŋ1	HKILANG字典	
 舄	通	U+8204	sid7	s	id	7	sit7	HKILANG字典	
@@ -7968,7 +7968,7 @@
 艚	通	U+825A	cau2	c	au	2	tsʰau2	HKILANG字典	
 艛	通	U+825B	leu2	l	eu	2	leu2	HKILANG字典	
 艜	通	U+825C	dai5	d	ai	5	tai5	HKILANG字典	
-艞	通	U+825E	yiau5	y	iau	5	jiau5	HKILANG字典	
+艞	通	U+825E	yau5	y	au	5	jau5	HKILANG字典	
 艟	通	U+825F	tung2	t	ung	2	tʰuŋ2	HKILANG字典	
 艤	繁	U+8264	ngi5	ng	i	5	ŋi5	HKILANG字典	
 艦	繁	U+8266	lam5	l	am	5	lam5	HKILANG字典	
@@ -7981,9 +7981,9 @@
 艰	簡	U+8270	gan1	g	an	1	kan1	HKILANG字典	
 艱	繁	U+8271	gan1	g	an	1	kan1	HKILANG字典	
 色	通	U+8272	sed7	s	ed	7	set7	HKILANG字典	
-艳	簡	U+8273	yiam5	y	iam	5	jiam5	HKILANG字典	
+艳	簡	U+8273	yam5	y	am	5	jam5	HKILANG字典	
 艴	通	U+8274	fud7	f	ud	7	fut7	HKILANG字典	
-艷	繁	U+8277	yiam5	y	iam	5	jiam5	HKILANG字典	
+艷	繁	U+8277	yam5	y	am	5	jam5	HKILANG字典	
 艸	通	U+8278	cau3	c	au	3	tsʰau3	HKILANG字典	
 艺	簡	U+827A	ngi5	ng	i	5	ŋi5	HKILANG字典	
 艽	通	U+827D	giu1	g	iu	1	kiu1	HKILANG字典	
@@ -7991,7 +7991,7 @@
 艿	通	U+827F	yin2	y	in	2	jin2	HKILANG字典	
 节	簡	U+8282	zied7	z	ied	7	tsiet7	HKILANG字典	
 芃	通	U+8283	pung2	p	ung	2	pʰuŋ2	HKILANG字典	
-芄	通	U+8284	yien2	y	ien	2	jien2	HKILANG字典	
+芄	通	U+8284	yen2	y	en	2	jen2	HKILANG字典	
 芊	通	U+828A	cien1	c	ien	1	tsʰien1	HKILANG字典	
 芋	通	U+828B	vu3	v	u	3	vu3	HKILANG字典	
 芍	通	U+828D	sog7	s	og	7	sok7	HKILANG字典	
@@ -8025,9 +8025,9 @@
 芴	通	U+82B4	vud8	v	ud	8	vut8	HKILANG字典	
 芵	通	U+82B5	gied7	g	ied	7	kiet7	HKILANG字典	
 芷	通	U+82B7	zi3	z	i	3	tsi3	HKILANG字典	
-芸	通	U+82B8	yiun2	y	iun	2	jiun2	HKILANG字典	
+芸	通	U+82B8	yun2	y	un	2	jun2	HKILANG字典	
 芹	通	U+82B9	kiun2	k	iun	2	kʰiun2	HKILANG字典	
-芺	通	U+82BA	yiau3	y	iau	3	jiau3	HKILANG字典	
+芺	通	U+82BA	yau3	y	au	3	jau3	HKILANG字典	
 芻	繁	U+82BB	co1	c	o	1	tsʰo1	HKILANG字典	
 芼	通	U+82BC	mau3	m	au	3	mau3	HKILANG字典	
 芽	通	U+82BD	nga2	ng	a	2	ŋa2	HKILANG字典	
@@ -8040,7 +8040,7 @@
 苍	簡	U+82CD	cong1	c	ong	1	tsʰoŋ1	HKILANG字典	
 苎	簡	U+82CE	cu1	c	u	1	tsʰu1	HKILANG字典	
 苏	簡	U+82CF	su1	s	u	1	su1	HKILANG字典	
-苑	通	U+82D1	yien5	y	ien	5	jien5	HKILANG字典	
+苑	通	U+82D1	yen5	y	en	5	jen5	HKILANG字典	
 苒	通	U+82D2	ngiam3	ng	iam	3	ŋiam3	HKILANG字典	
 苓	通	U+82D3	lin2	l	in	2	lin2	HKILANG字典	
 苔	通	U+82D4	toi2	t	oi	2	tʰoi2	HKILANG字典	
@@ -8055,7 +8055,7 @@
 苡	通	U+82E1	yi3	y	i	3	ji3	HKILANG字典	
 苣	通	U+82E3	ki5	k	i	5	kʰi5	HKILANG字典	
 苤	通	U+82E4	pi1	p	i	1	pʰi1	HKILANG字典	
-若	通	U+82E5	yiog8	y	iog	8	jiok8	HKILANG字典	
+若	通	U+82E5	yog8	y	og	8	jok8	HKILANG字典	
 苦	通	U+82E6	fu3	f	u	3	fu3	HKILANG字典	~瓜
 苦	通	U+82E6	ku3	k	u	3	kʰu3	HKILANG字典	辛~
 苧	繁	U+82E7	cu1	c	u	1	tsʰu1	HKILANG字典	
@@ -8089,7 +8089,7 @@
 茕	簡	U+8315	kiun2	k	iun	2	kʰiun2	HKILANG字典	
 茖	通	U+8316	ged7	g	ed	7	ket7	HKILANG字典	
 茗	通	U+8317	men3	m	en	3	men3	HKILANG字典	
-茙	通	U+8319	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+茙	通	U+8319	yung2	y	ung	2	juŋ2	HKILANG字典	
 茛	通	U+831B	gen5	g	en	5	ken5	HKILANG字典	
 茜	通	U+831C	cien5	c	ien	5	tsʰien5	HKILANG字典	
 茢	通	U+8322	lied8	l	ied	8	liet8	HKILANG字典	
@@ -8108,7 +8108,7 @@
 茵	通	U+8335	yin1	y	in	1	jin1	HKILANG字典	
 茶	通	U+8336	ca2	c	a	2	tsʰa2	HKILANG字典	
 茷	通	U+8337	fad8	f	ad	8	fat8	HKILANG字典	
-茸	通	U+8338	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+茸	通	U+8338	yung2	y	ung	2	juŋ2	HKILANG字典	
 茹	通	U+8339	yi2	y	i	2	ji2	HKILANG字典	
 茺	通	U+833A	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
 茼	通	U+833C	tung2	t	ung	2	tʰuŋ2	HKILANG字典	
@@ -8151,7 +8151,7 @@
 荪	簡	U+836A	sun1	s	un	1	sun1	HKILANG字典	
 荫	簡	U+836B	yim5	y	im	5	jim5	HKILANG字典	
 荭	簡	U+836D	fung2	f	ung	2	fuŋ2	HKILANG字典	
-药	簡	U+836F	yiog8	y	iog	8	jiok8	HKILANG字典	
+药	簡	U+836F	yog8	y	og	8	jok8	HKILANG字典	
 荳	通	U+8373	teu5	t	eu	5	tʰeu5	HKILANG字典	
 荷	通	U+8377	ho2	h	o	2	ho2	HKILANG字典	
 荷	通	U+8377	ho5	h	o	5	ho5	HKILANG字典	
@@ -8174,7 +8174,7 @@
 莖	繁	U+8396	gin3	g	in	3	kin3	HKILANG字典	
 莘	通	U+8398	sin1	s	in	1	sin1	HKILANG字典	
 莙	通	U+8399	kiun2	k	iun	2	kʰiun2	HKILANG字典	
-莚	通	U+839A	yien2	y	ien	2	jien2	HKILANG字典	
+莚	通	U+839A	yen2	y	en	2	jen2	HKILANG字典	
 莛	通	U+839B	tin2	t	in	2	tʰin2	HKILANG字典	
 莝	通	U+839D	co5	c	o	5	tsʰo5	HKILANG字典	
 莞	通	U+839E	gon3	g	on	3	kon3	HKILANG字典	東~
@@ -8233,7 +8233,7 @@
 菲	通	U+83F2	fui1	f	ui	1	fui1	HKILANG字典	
 菴	繁	U+83F4	am1		am	1	am1	HKILANG字典	
 菶	通	U+83F6	fung3	f	ung	3	fuŋ3	HKILANG字典	
-菸	繁	U+83F8	yien1	y	ien	1	jien1	HKILANG字典	
+菸	繁	U+83F8	yen1	y	en	1	jen1	HKILANG字典	
 菹	通	U+83F9	zu1	z	u	1	tsu1	HKILANG字典	
 菻	通	U+83FB	lim3	l	im	3	lim3	HKILANG字典	
 菼	通	U+83FC	tam2	t	am	2	tʰam2	HKILANG字典	
@@ -8254,7 +8254,7 @@
 萚	簡	U+841A	tog8	t	og	8	tʰok8	HKILANG字典	
 萝	簡	U+841D	lo2	l	o	2	lo2	HKILANG字典	
 萤	簡	U+8424	yin2	y	in	2	jin2	HKILANG字典	
-营	簡	U+8425	yiang2	y	iang	2	jiaŋ2	HKILANG字典	露~
+营	簡	U+8425	yang2	y	ang	2	jaŋ2	HKILANG字典	露~
 营	簡	U+8425	yin2	y	in	2	jin2	HKILANG字典	~養
 萦	簡	U+8426	yin2	y	in	2	jin2	HKILANG字典	
 萧	簡	U+8427	siau1	s	iau	1	siau1	HKILANG字典	
@@ -8269,7 +8269,7 @@
 萼	通	U+843C	ngog8	ng	og	8	ŋok8	HKILANG字典	
 落	通	U+843D	log8	l	og	8	lok8	HKILANG字典	
 葆	通	U+8446	bau3	b	au	3	pau3	HKILANG字典	
-葉	繁	U+8449	yiab8	y	iab	8	jiap8	HKILANG字典	
+葉	繁	U+8449	yab8	y	ab	8	jap8	HKILANG字典	
 葍	通	U+844D	fug7	f	ug	7	fuk7	HKILANG字典	
 葎	通	U+844E	lud8	l	ud	8	lut8	HKILANG字典	
 葐	通	U+8450	pun2	p	un	2	pʰun2	HKILANG字典	
@@ -8288,7 +8288,7 @@
 葬	通	U+846C	zong5	z	ong	5	tsoŋ5	HKILANG字典	
 葭	通	U+846D	ga1	g	a	1	ka1	HKILANG字典	
 葮	通	U+846E	ton5	t	on	5	tʰon5	HKILANG字典	
-葯	繁	U+846F	yiog8	y	iog	8	jiok8	HKILANG字典	
+葯	繁	U+846F	yog8	y	og	8	jok8	HKILANG字典	
 葱	簡	U+8471	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
 葳	通	U+8473	vui1	v	ui	1	vui1	HKILANG字典	
 葵	通	U+8475	kui2	k	ui	2	kʰui2	HKILANG字典	
@@ -8296,12 +8296,12 @@
 葷	繁	U+8477	fun1	f	un	1	fun1	HKILANG字典	
 葸	通	U+8478	si1	s	i	1	si1	HKILANG字典	
 葺	通	U+847A	cib7	c	ib	7	tsʰip7	HKILANG字典	
-葽	通	U+847D	yiau1	y	iau	1	jiau1	HKILANG字典	
+葽	通	U+847D	yau1	y	au	1	jau1	HKILANG字典	
 蒂	通	U+8482	di5	d	i	5	ti5	HKILANG字典	
 蒉	簡	U+8489	kui5	k	ui	5	kʰui5	HKILANG字典	
 蒋	簡	U+848B	ziong3	z	iong	3	tsioŋ3	HKILANG字典	
 蒌	簡	U+848C	leu2	l	eu	2	leu2	HKILANG字典	
-蒏	簡	U+848F	yiun3	y	iun	3	jiun3	HKILANG字典	
+蒏	簡	U+848F	yun3	y	un	3	jun3	HKILANG字典	
 蒐	繁	U+8490	seu1	s	eu	1	seu1	HKILANG字典	
 蒔	繁	U+8494	si5	s	i	5	si5	HKILANG字典	
 蒙	通	U+8499	mung2	m	ung	2	muŋ2	HKILANG字典	
@@ -8327,12 +8327,12 @@
 蓂	通	U+84C2	men2	m	en	2	men2	HKILANG字典	
 蓄	通	U+84C4	cug7	c	ug	7	tsʰuk7	HKILANG字典	
 蓆	繁	U+84C6	ciag8	c	iag	8	tsʰiak8	HKILANG字典	
-蓉	通	U+84C9	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+蓉	通	U+84C9	yung2	y	ung	2	juŋ2	HKILANG字典	
 蓊	通	U+84CA	vung3	v	ung	3	vuŋ3	HKILANG字典	
 蓋	繁	U+84CB	goi5	g	oi	5	koi5	HKILANG字典	
 蓌	通	U+84CC	co5	c	o	5	tsʰo5	HKILANG字典	
 蓍	通	U+84CD	si1	s	i	1	si1	HKILANG字典	
-蓐	通	U+84D0	yiug8	y	iug	8	jiuk8	HKILANG字典	
+蓐	通	U+84D0	yug8	y	ug	8	juk8	HKILANG字典	
 蓑	通	U+84D1	so1	s	o	1	so1	HKILANG字典	
 蓓	通	U+84D3	pui5	p	ui	5	pʰui5	HKILANG字典	
 蓝	簡	U+84DD	lam2	l	am	2	lam2	HKILANG字典	
@@ -8378,7 +8378,7 @@
 蔤	通	U+8524	med8	m	ed	8	met8	HKILANG字典	
 蔥	繁	U+8525	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	
 蔦	繁	U+8526	ngiau3	ng	iau	3	ŋiau3	HKILANG字典	
-蔫	通	U+852B	yien1	y	ien	1	jien1	HKILANG字典	
+蔫	通	U+852B	yen1	y	en	1	jen1	HKILANG字典	
 蔬	通	U+852C	so1	s	o	1	so1	HKILANG字典	
 蔭	繁	U+852D	yim5	y	im	5	jim5	HKILANG字典	
 蔯	繁	U+852F	cin2	c	in	2	tsʰin2	HKILANG字典	
@@ -8390,9 +8390,9 @@
 蕃	通	U+8543	fan1	f	an	1	fan1	HKILANG字典	
 蕈	通	U+8548	cim3	c	im	3	tsʰim3	HKILANG字典	
 蕉	通	U+8549	ziau1	z	iau	1	tsiau1	HKILANG字典	
-蕊	通	U+854A	yiui1	y	iui	1	jiui1	HKILANG字典	
+蕊	通	U+854A	yui1	y	ui	1	jui1	HKILANG字典	
 蕎	繁	U+854E	kiau2	k	iau	2	kʰiau2	HKILANG字典	
-蕓	繁	U+8553	yiun2	y	iun	2	jiun2	HKILANG字典	
+蕓	繁	U+8553	yun2	y	un	2	jun2	HKILANG字典	
 蕕	繁	U+8555	yiu2	y	iu	2	jiu2	HKILANG字典	
 蕖	通	U+8556	ki2	k	i	2	kʰi2	HKILANG字典	
 蕘	繁	U+8558	ngiau2	ng	iau	2	ŋiau2	HKILANG字典	
@@ -8420,7 +8420,7 @@
 蕾	通	U+857E	lui2	l	ui	2	lui2	HKILANG字典	芭~
 蕾	通	U+857E	lui3	l	ui	3	lui3	HKILANG字典	花~
 薀	繁	U+8580	vun3	v	un	3	vun3	HKILANG字典	
-薁	通	U+8581	yiug7	y	iug	7	jiuk7	HKILANG字典	
+薁	通	U+8581	yug7	y	ug	7	juk7	HKILANG字典	
 薄	通	U+8584	pog8	p	og	8	pʰok8	HKILANG字典	
 薅	通	U+8585	gau1	g	au	1	kau1	HKILANG字典	
 薆	繁	U+8586	oi5		oi	5	oi5	HKILANG字典	
@@ -8454,7 +8454,7 @@
 薯	通	U+85AF	su2	s	u	2	su2	HKILANG字典	
 薰	通	U+85B0	hiun1	h	iun	1	hiun1	HKILANG字典	
 薱	通	U+85B1	dui5	d	ui	5	tui5	HKILANG字典	
-薳	繁	U+85B3	yien3	y	ien	3	jien3	HKILANG字典	
+薳	繁	U+85B3	yen3	y	en	3	jen3	HKILANG字典	
 薴	繁	U+85B4	len2	l	en	2	len2	HKILANG字典	
 薶	通	U+85B6	mai2	m	ai	2	mai2	HKILANG字典	
 薷	通	U+85B7	yi2	y	i	2	ji2	HKILANG字典	
@@ -8482,7 +8482,7 @@
 藞	通	U+85DE	la3	l	a	3	la3	HKILANG字典	
 藟	通	U+85DF	lui3	l	ui	3	lui3	HKILANG字典	
 藤	通	U+85E4	ten2	t	en	2	tʰen2	HKILANG字典	
-藥	繁	U+85E5	yiog8	y	iog	8	jiok8	HKILANG字典	
+藥	繁	U+85E5	yog8	y	og	8	jok8	HKILANG字典	
 藦	通	U+85E6	mo2	m	o	2	mo2	HKILANG字典	
 藨	通	U+85E8	biau1	b	iau	1	piau1	HKILANG字典	
 藩	通	U+85E9	fan2	f	an	2	fan2	HKILANG字典	
@@ -8508,7 +8508,7 @@
 蘋	繁	U+860B	pin2	p	in	2	pʰin2	HKILANG字典	
 蘑	通	U+8611	mo2	m	o	2	mo2	HKILANG字典	
 蘗	通	U+8617	pid7	p	id	7	pʰit7	HKILANG字典	
-蘘	通	U+8618	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+蘘	通	U+8618	yong2	y	ong	2	joŋ2	HKILANG字典	
 蘙	通	U+8619	yi5	y	i	5	ji5	HKILANG字典	
 蘚	繁	U+861A	sien3	s	ien	3	sien3	HKILANG字典	
 蘡	通	U+8621	yin1	y	in	1	jin1	HKILANG字典	
@@ -8571,7 +8571,7 @@
 蚋	通	U+868B	lui5	l	ui	5	lui5	HKILANG字典	
 蚌	通	U+868C	pong1	p	ong	1	pʰoŋ1	HKILANG字典	
 蚍	通	U+868D	pi2	p	i	2	pʰi2	HKILANG字典	
-蚎	通	U+868E	yied8	y	ied	8	jiet8	HKILANG字典	
+蚎	通	U+868E	yed8	y	ed	8	jet8	HKILANG字典	
 蚑	通	U+8691	ki2	k	i	2	kʰi2	HKILANG字典	
 蚓	通	U+8693	yin3	y	in	3	jin3	HKILANG字典	
 蚕	簡	U+8695	cam2	c	am	2	tsʰam2	HKILANG字典	
@@ -8615,7 +8615,7 @@
 蛑	通	U+86D1	meu2	m	eu	2	meu2	HKILANG字典	
 蛓	通	U+86D3	cu5	c	u	5	tsʰu5	HKILANG字典	
 蛔	通	U+86D4	fui2	f	ui	2	fui2	HKILANG字典	
-蛘	通	U+86D8	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+蛘	通	U+86D8	yong2	y	ong	2	joŋ2	HKILANG字典	
 蛙	通	U+86D9	va1	v	a	1	va1	HKILANG字典	
 蛛	通	U+86DB	du1	d	u	1	tu1	HKILANG字典	
 蛜	通	U+86DC	yi1	y	i	1	ji1	HKILANG字典	
@@ -8635,7 +8635,7 @@
 蛷	通	U+86F7	kiu2	k	iu	2	kʰiu2	HKILANG字典	
 蛸	通	U+86F8	sau1	s	au	1	sau1	HKILANG字典	蠨~
 蛸	通	U+86F8	siau1	s	iau	1	siau1	HKILANG字典	螵~
-蛹	通	U+86F9	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+蛹	通	U+86F9	yung3	y	ung	3	juŋ3	HKILANG字典	
 蛺	繁	U+86FA	giab7	g	iab	7	kiap7	HKILANG字典	
 蛻	繁	U+86FB	tui5	t	ui	5	tʰui5	HKILANG字典	
 蛾	通	U+86FE	ngo2	ng	o	2	ŋo2	HKILANG字典	
@@ -8653,7 +8653,7 @@
 蜍	通	U+870D	su2	s	u	2	su2	HKILANG字典	
 蜎	通	U+870E	gien1	g	ien	1	kien1	HKILANG字典	
 蜑	通	U+8711	tan5	t	an	5	tʰan5	HKILANG字典	
-蜒	通	U+8712	yien2	y	ien	2	jien2	HKILANG字典	
+蜒	通	U+8712	yen2	y	en	2	jen2	HKILANG字典	
 蜓	通	U+8713	tin2	t	in	2	tʰin2	HKILANG字典	
 蜕	簡	U+8715	tui5	t	ui	5	tʰui5	HKILANG字典	
 蜗	簡	U+8717	vo1	v	o	1	vo1	HKILANG字典	
@@ -8692,10 +8692,10 @@
 蝓	通	U+8753	yi2	y	i	2	ji2	HKILANG字典	
 蝕	繁	U+8755	sid8	s	id	8	sit8	HKILANG字典	
 蝗	通	U+8757	fong2	f	ong	2	foŋ2	HKILANG字典	
-蝘	通	U+8758	yien3	y	ien	3	jien3	HKILANG字典	
+蝘	通	U+8758	yen3	y	en	3	jen3	HKILANG字典	
 蝙	通	U+8759	bien1	b	ien	1	pien1	HKILANG字典	
 蝛	通	U+875B	vui1	v	ui	1	vui1	HKILANG字典	
-蝝	通	U+875D	yien2	y	ien	2	jien2	HKILANG字典	
+蝝	通	U+875D	yen2	y	en	2	jen2	HKILANG字典	
 蝟	繁	U+875F	vui5	v	ui	5	vui5	HKILANG字典	
 蝠	通	U+8760	fug7	f	ug	7	fuk7	HKILANG字典	
 蝡	通	U+8761	ngion1	ng	ion	1	ŋion1	HKILANG字典	
@@ -8709,7 +8709,7 @@
 蝫	通	U+876B	zu1	z	u	1	tsu1	HKILANG字典	
 蝭	通	U+876D	ti2	t	i	2	tʰi2	HKILANG字典	
 蝮	通	U+876E	fug7	f	ug	7	fuk7	HKILANG字典	
-蝯	通	U+876F	yien2	y	ien	2	jien2	HKILANG字典	
+蝯	通	U+876F	yen2	y	en	2	jen2	HKILANG字典	
 蝲	通	U+8772	la2	l	a	2	la2	HKILANG字典	～䗁
 蝴	通	U+8774	fu2	f	u	2	fu2	HKILANG字典	
 蝶	通	U+8776	tiab8	t	iab	8	tʰiap8	HKILANG字典	
@@ -8725,7 +8725,7 @@
 螇	通	U+8787	hi1	h	i	1	hi1	HKILANG字典	
 螈	通	U+8788	ngien2	ng	ien	2	ŋien2	HKILANG字典	
 螉	通	U+8789	vung1	v	ung	1	vuŋ1	HKILANG字典	
-融	通	U+878D	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+融	通	U+878D	yung2	y	ung	2	juŋ2	HKILANG字典	
 螓	通	U+8793	cin2	c	in	2	tsʰin2	HKILANG字典	
 螔	通	U+8794	yi2	y	i	2	ji2	HKILANG字典	
 螗	通	U+8797	tong2	t	ong	2	tʰoŋ2	HKILANG字典	
@@ -8802,7 +8802,7 @@
 蠣	繁	U+8823	li5	l	i	5	li5	HKILANG字典	
 蠩	通	U+8829	zu1	z	u	1	tsu1	HKILANG字典	
 蠪	通	U+882A	lung2	l	ung	2	luŋ2	HKILANG字典	
-蠮	通	U+882E	yied7	y	ied	7	jiet7	HKILANG字典	
+蠮	通	U+882E	yed7	y	ed	7	jet7	HKILANG字典	
 蠯	通	U+882F	pi2	p	i	2	pʰi2	HKILANG字典	
 蠱	繁	U+8831	gu3	g	u	3	ku3	HKILANG字典	
 蠲	通	U+8832	gien1	g	ien	1	kien1	HKILANG字典	
@@ -8822,7 +8822,7 @@
 衋	通	U+884B	sid7	s	id	7	sit7	HKILANG字典	
 行	通	U+884C	hang2	h	ang	2	haŋ2	HKILANG字典	~運
 行	通	U+884C	hong2	h	ong	2	hoŋ2	HKILANG字典	銀~
-衍	通	U+884D	yien3	y	ien	3	jien3	HKILANG字典	
+衍	通	U+884D	yen3	y	en	3	jen3	HKILANG字典	
 衎	通	U+884E	kon5	k	on	5	kʰon5	HKILANG字典	
 衒	通	U+8852	hien5	h	ien	5	hien5	HKILANG字典	
 術	繁	U+8853	sud8	s	ud	8	sut8	HKILANG字典	
@@ -8856,7 +8856,7 @@
 衾	通	U+887E	kim1	k	im	1	kʰim1	HKILANG字典	
 衿	通	U+887F	kim1	k	im	1	kʰim1	HKILANG字典	
 袀	通	U+8880	giun1	g	iun	1	kiun1	HKILANG字典	
-袁	通	U+8881	yien2	y	ien	2	jien2	HKILANG字典	
+袁	通	U+8881	yen2	y	en	2	jen2	HKILANG字典	
 袂	通	U+8882	mi5	m	i	5	mi5	HKILANG字典	
 袄	簡	U+8884	au3		au	3	au3	HKILANG字典	
 袅	簡	U+8885	ngiau3	ng	iau	3	ŋiau3	HKILANG字典	
@@ -8926,7 +8926,7 @@
 裶	通	U+88F6	fui1	f	ui	1	fui1	HKILANG字典	
 裸	通	U+88F8	lo3	l	o	3	lo3	HKILANG字典	
 裹	通	U+88F9	go3	g	o	3	ko3	HKILANG字典	
-裺	通	U+88FA	yiam3	y	iam	3	jiam3	HKILANG字典	
+裺	通	U+88FA	yam3	y	am	3	jam3	HKILANG字典	
 裻	通	U+88FB	dug7	d	ug	7	tuk7	HKILANG字典	
 裼	通	U+88FC	tid7	t	id	7	tʰit7	HKILANG字典	
 製	繁	U+88FD	ze5	z	e	5	tse5	HKILANG字典	
@@ -8937,12 +8937,12 @@
 褊	通	U+890A	bien3	b	ien	3	pien3	HKILANG字典	
 褌	繁	U+890C	gun1	g	un	1	kun1	HKILANG字典	
 褐	通	U+8910	hod7	h	od	7	hot7	HKILANG字典	
-褑	通	U+8911	yien5	y	ien	5	jien5	HKILANG字典	
+褑	通	U+8911	yen5	y	en	5	jen5	HKILANG字典	
 褒	通	U+8912	bau1	b	au	1	pau1	HKILANG字典	
 褓	通	U+8913	bau3	b	au	3	pau3	HKILANG字典	
 褕	通	U+8915	yi2	y	i	2	ji2	HKILANG字典	
 褖	通	U+8916	ton5	t	on	5	tʰon5	HKILANG字典	
-褗	通	U+8917	yien3	y	ien	3	jien3	HKILANG字典	
+褗	通	U+8917	yen3	y	en	3	jen3	HKILANG字典	
 褘	繁	U+8918	vui3	v	ui	3	vui3	HKILANG字典	
 褙	通	U+8919	boi5	b	oi	5	poi5	HKILANG字典	
 褚	通	U+891A	cu1	c	u	1	tsʰu1	HKILANG字典	
@@ -8950,7 +8950,7 @@
 褛	簡	U+891B	leu3	l	eu	3	leu3	HKILANG字典	衣衫襤~
 褡	通	U+8921	dab7	d	ab	7	tap7	HKILANG字典	
 褢	通	U+8922	fai2	f	ai	2	fai2	HKILANG字典	
-褥	通	U+8925	yiug8	y	iug	8	jiuk8	HKILANG字典	
+褥	通	U+8925	yug8	y	ug	8	juk8	HKILANG字典	
 褦	通	U+8926	lai5	l	ai	5	lai5	HKILANG字典	
 褧	通	U+8927	gen3	g	en	3	ken3	HKILANG字典	
 褪	通	U+892A	tun5	t	un	5	tʰun5	HKILANG字典	
@@ -9006,8 +9006,8 @@
 襻	通	U+897B	pan5	p	an	5	pʰan5	HKILANG字典	
 襾	通	U+897E	a5		a	5	a5	HKILANG字典	
 西	通	U+897F	si1	s	i	1	si1	HKILANG字典	
-要	通	U+8981	yiau1	y	iau	1	jiau1	HKILANG字典	~求
-要	通	U+8981	yiau5	y	iau	5	jiau5	HKILANG字典	需~
+要	通	U+8981	yau1	y	au	1	jau1	HKILANG字典	~求
+要	通	U+8981	yau5	y	au	5	jau5	HKILANG字典	需~
 覂	通	U+8982	fung3	f	ung	3	fuŋ3	HKILANG字典	
 覃	通	U+8983	tam2	t	am	2	tʰam2	HKILANG字典	
 覆	通	U+8986	fug7	f	ug	7	fuk7	HKILANG字典	
@@ -9126,7 +9126,7 @@
 詘	繁	U+8A58	kiud7	k	iud	7	kʰiut7	HKILANG字典	
 詛	繁	U+8A5B	zu3	z	u	3	tsu3	HKILANG字典	
 詞	繁	U+8A5E	cu2	c	u	2	tsʰu2	HKILANG字典	
-詠	繁	U+8A60	yiun3	y	iun	3	jiun3	HKILANG字典	
+詠	繁	U+8A60	yun3	y	un	3	jun3	HKILANG字典	
 詡	繁	U+8A61	hi3	h	i	3	hi3	HKILANG字典	
 詢	繁	U+8A62	sun2	s	un	2	sun2	HKILANG字典	
 詣	繁	U+8A63	ngi5	ng	i	5	ŋi5	HKILANG字典	
@@ -9177,7 +9177,7 @@
 誨	繁	U+8AA8	fui5	f	ui	5	fui5	HKILANG字典	
 說	繁	U+8AAA	sod7	s	od	7	sot7	HKILANG字典	~話
 說	繁	U+8AAA	soi5	s	oi	5	soi5	HKILANG字典	~服
-說	繁	U+8AAA	yied8	y	ied	8	jiet8	HKILANG字典	（＝悅）
+說	繁	U+8AAA	yed8	y	ed	8	jet8	HKILANG字典	（＝悅）
 誰	繁	U+8AB0	sui2	s	ui	2	sui2	HKILANG字典	
 課	繁	U+8AB2	ko5	k	o	5	kʰo5	HKILANG字典	
 誶	繁	U+8AB6	sui5	s	ui	5	sui5	HKILANG字典	
@@ -9216,7 +9216,7 @@
 諮	繁	U+8AEE	zu1	z	u	1	tsu1	HKILANG字典	
 諯	繁	U+8AEF	zon1	z	on	1	tson1	HKILANG字典	
 諱	繁	U+8AF1	vui3	v	ui	3	vui3	HKILANG字典	
-諲	繁	U+8AF2	yien1	y	ien	1	jien1	HKILANG字典	
+諲	繁	U+8AF2	yen1	y	en	1	jen1	HKILANG字典	
 諳	繁	U+8AF3	am1		am	1	am1	HKILANG字典	
 諴	繁	U+8AF4	ham2	h	am	2	ham2	HKILANG字典	
 諵	通	U+8AF5	lam2	l	am	2	lam2	HKILANG字典	
@@ -9227,7 +9227,7 @@
 諼	繁	U+8AFC	sien1	s	ien	1	sien1	HKILANG字典	
 諾	繁	U+8AFE	log7	l	og	7	lok7	HKILANG字典	
 謀	繁	U+8B00	meu2	m	eu	2	meu2	HKILANG字典	
-謁	繁	U+8B01	yied7	y	ied	7	jiet7	HKILANG字典	
+謁	繁	U+8B01	yed7	y	ed	7	jet7	HKILANG字典	
 謂	繁	U+8B02	vui5	v	ui	5	vui5	HKILANG字典	
 謄	繁	U+8B04	ten2	t	en	2	tʰen2	HKILANG字典	
 謅	繁	U+8B05	ciu1	c	iu	1	tsʰiu1	HKILANG字典	
@@ -9247,7 +9247,7 @@
 講	繁	U+8B1B	gong3	g	ong	3	koŋ3	HKILANG字典	
 謝	繁	U+8B1D	cia5	c	ia	5	tsʰia5	HKILANG字典	
 謞	通	U+8B1E	kog7	k	og	7	kʰok7	HKILANG字典	
-謠	繁	U+8B20	yiau2	y	iau	2	jiau2	HKILANG字典	
+謠	繁	U+8B20	yau2	y	au	2	jau2	HKILANG字典	
 謦	通	U+8B26	kin5	k	in	5	kʰin5	HKILANG字典	
 謧	通	U+8B27	li2	l	i	2	li2	HKILANG字典	
 謨	繁	U+8B28	mu2	m	u	2	mu2	HKILANG字典	
@@ -9299,7 +9299,7 @@
 讀	繁	U+8B80	teu5	t	eu	5	tʰeu5	HKILANG字典	句~
 讀	繁	U+8B80	tug8	t	ug	8	tʰuk8	HKILANG字典	~書
 變	繁	U+8B8A	bien5	b	ien	5	pien5	HKILANG字典	
-讌	繁	U+8B8C	yien5	y	ien	5	jien5	HKILANG字典	
+讌	繁	U+8B8C	yen5	y	en	5	jen5	HKILANG字典	
 讒	繁	U+8B92	cam2	c	am	2	tsʰam2	HKILANG字典	
 讓	繁	U+8B93	ngiong5	ng	iong	5	ŋioŋ5	HKILANG字典	
 讕	繁	U+8B95	lan2	l	an	2	lan2	HKILANG字典	
@@ -9390,7 +9390,7 @@
 诳	簡	U+8BF3	kong2	k	ong	2	kʰoŋ2	HKILANG字典	
 说	簡	U+8BF4	sod7	s	od	7	sot7	HKILANG字典	~話
 说	簡	U+8BF4	soi5	s	oi	5	soi5	HKILANG字典	~服
-说	簡	U+8BF4	yied8	y	ied	8	jiet8	HKILANG字典	（＝悅）
+说	簡	U+8BF4	yed8	y	ed	8	jet8	HKILANG字典	（＝悅）
 诵	簡	U+8BF5	sung5	s	ung	5	suŋ5	HKILANG字典	
 诶	簡	U+8BF6	e1		e	1	e1	HKILANG字典	
 请	簡	U+8BF7	ciang3	c	iang	3	tsʰiaŋ3	HKILANG字典	~客
@@ -9422,7 +9422,7 @@
 谏	簡	U+8C0F	gan5	g	an	5	kan5	HKILANG字典	
 谐	簡	U+8C10	hai2	h	ai	2	hai2	HKILANG字典	
 谑	簡	U+8C11	ngiog7	ng	iog	7	ŋiok7	HKILANG字典	
-谒	簡	U+8C12	yied7	y	ied	7	jiet7	HKILANG字典	
+谒	簡	U+8C12	yed7	y	ed	7	jet7	HKILANG字典	
 谓	簡	U+8C13	vui5	v	ui	5	vui5	HKILANG字典	
 谔	簡	U+8C14	ngog8	ng	og	8	ŋok8	HKILANG字典	
 谕	簡	U+8C15	yi5	y	i	5	ji5	HKILANG字典	
@@ -9439,7 +9439,7 @@
 谠	簡	U+8C20	dong3	d	ong	3	toŋ3	HKILANG字典	
 谡	簡	U+8C21	sug7	s	ug	7	suk7	HKILANG字典	
 谢	簡	U+8C22	cia5	c	ia	5	tsʰia5	HKILANG字典	
-谣	簡	U+8C23	yiau2	y	iau	2	jiau2	HKILANG字典	
+谣	簡	U+8C23	yau2	y	au	2	jau2	HKILANG字典	
 谤	簡	U+8C24	bong5	b	ong	5	poŋ5	HKILANG字典	
 谥	簡	U+8C25	si5	s	i	5	si5	HKILANG字典	
 谦	簡	U+8C26	kiam1	k	iam	1	kʰiam1	HKILANG字典	
@@ -9472,7 +9472,7 @@
 豌	通	U+8C4C	van1	v	an	1	van1	HKILANG字典	
 豎	繁	U+8C4E	su5	s	u	5	su5	HKILANG字典	
 豐	繁	U+8C50	fung1	f	ung	1	fuŋ1	HKILANG字典	
-豔	繁	U+8C54	yiam5	y	iam	5	jiam5	HKILANG字典	
+豔	繁	U+8C54	yam5	y	am	5	jam5	HKILANG字典	
 豕	通	U+8C55	ci3	c	i	3	tsʰi3	HKILANG字典	
 豗	通	U+8C57	foi1	f	oi	1	foi1	HKILANG字典	
 豚	通	U+8C5A	tun2	t	un	2	tʰun2	HKILANG字典	
@@ -9583,7 +9583,7 @@
 贊	繁	U+8D0A	zan5	z	an	5	tsan5	HKILANG字典	
 贋	繁	U+8D0B	ngan5	ng	an	5	ŋan5	HKILANG字典	
 贍	繁	U+8D0D	sam5	s	am	5	sam5	HKILANG字典	
-贏	繁	U+8D0F	yiang2	y	iang	2	jiaŋ2	HKILANG字典	
+贏	繁	U+8D0F	yang2	y	ang	2	jaŋ2	HKILANG字典	
 贐	繁	U+8D10	zin5	z	in	5	tsin5	HKILANG字典	
 贓	繁	U+8D13	zong1	z	ong	1	tsoŋ1	HKILANG字典	
 贔	繁	U+8D14	bi1	b	i	1	pi1	HKILANG字典	
@@ -9661,7 +9661,7 @@
 赞	簡	U+8D5E	zan5	z	an	5	tsan5	HKILANG字典	
 赠	簡	U+8D60	zen5	z	en	5	tsen5	HKILANG字典	
 赡	簡	U+8D61	sam5	s	am	5	sam5	HKILANG字典	
-赢	簡	U+8D62	yiang2	y	iang	2	jiaŋ2	HKILANG字典	
+赢	簡	U+8D62	yang2	y	ang	2	jaŋ2	HKILANG字典	
 赣	簡	U+8D63	gam5	g	am	5	kam5	HKILANG字典	~江
 赣	簡	U+8D63	gung5	g	ung	5	kuŋ5	HKILANG字典	（姓）
 赤	通	U+8D64	cag7	c	ag	7	tsʰak7	HKILANG字典	
@@ -9680,7 +9680,7 @@
 趁	通	U+8D81	cin5	c	in	5	tsʰin5	HKILANG字典	
 趄	通	U+8D84	zu1	z	u	1	tsu1	HKILANG字典	
 超	通	U+8D85	cau1	c	au	1	tsʰau1	HKILANG字典	
-越	通	U+8D8A	yied8	y	ied	8	jiet8	HKILANG字典	
+越	通	U+8D8A	yed8	y	ed	8	jet8	HKILANG字典	
 趋	簡	U+8D8B	ci1	c	i	1	tsʰi1	HKILANG字典	
 趍	通	U+8D8D	ci2	c	i	2	tsʰi2	HKILANG字典	
 趑	通	U+8D91	zu1	z	u	1	tsu1	HKILANG字典	
@@ -9694,9 +9694,9 @@
 趨	繁	U+8DA8	ci1	c	i	1	tsʰi1	HKILANG字典	
 趪	通	U+8DAA	vong2	v	ong	2	voŋ2	HKILANG字典	
 趫	通	U+8DAB	kiau2	k	iau	2	kʰiau2	HKILANG字典	
-趭	通	U+8DAD	yiau5	y	iau	5	jiau5	HKILANG字典	
+趭	通	U+8DAD	yau5	y	au	5	jau5	HKILANG字典	
 趮	通	U+8DAE	cau5	c	au	5	tsʰau5	HKILANG字典	
-趯	通	U+8DAF	yiog7	y	iog	7	jiok7	HKILANG字典	
+趯	通	U+8DAF	yog7	y	og	7	jok7	HKILANG字典	
 趱	簡	U+8DB1	zan3	z	an	3	tsan3	HKILANG字典	
 趲	繁	U+8DB2	zan3	z	an	3	tsan3	HKILANG字典	
 足	通	U+8DB3	zug7	z	ug	7	tsuk7	HKILANG字典	
@@ -9710,7 +9710,7 @@
 趾	通	U+8DBE	zi3	z	i	3	tsi3	HKILANG字典	
 趿	通	U+8DBF	sab7	s	ab	7	sap7	HKILANG字典	
 跁	通	U+8DC1	pa2	p	a	2	pʰa2	HKILANG字典	
-跃	簡	U+8DC3	yiog7	y	iog	7	jiok7	HKILANG字典	
+跃	簡	U+8DC3	yog7	y	og	7	jok7	HKILANG字典	
 跄	簡	U+8DC4	cong1	c	ong	1	tsʰoŋ1	HKILANG字典	
 跅	通	U+8DC5	tog8	t	og	8	tʰok8	HKILANG字典	
 跆	通	U+8DC6	toi2	t	oi	2	tʰoi2	HKILANG字典	
@@ -9762,7 +9762,7 @@
 踆	通	U+8E06	zun1	z	un	1	tsun1	HKILANG字典	
 踉	通	U+8E09	liong2	l	iong	2	lioŋ2	HKILANG字典	跳~
 踉	通	U+8E09	long2	l	ong	2	loŋ2	HKILANG字典	~蹌
-踊	通	U+8E0A	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+踊	通	U+8E0A	yung3	y	ung	3	juŋ3	HKILANG字典	
 踌	簡	U+8E0C	ciu2	c	iu	2	tsʰiu2	HKILANG字典	
 踏	通	U+8E0F	ab8		ab	8	ap8	HKILANG字典	
 踏	通	U+8E0F	tab8	t	ab	8	tʰap8	HKILANG字典	
@@ -9789,7 +9789,7 @@
 踰	繁	U+8E30	yi2	y	i	2	ji2	HKILANG字典	
 踱	通	U+8E31	tog8	t	og	8	tʰok8	HKILANG字典	
 踳	通	U+8E33	cun3	c	un	3	tsʰun3	HKILANG字典	
-踴	繁	U+8E34	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+踴	繁	U+8E34	yung3	y	ung	3	juŋ3	HKILANG字典	
 踵	通	U+8E35	zung3	z	ung	3	tsuŋ3	HKILANG字典	
 踶	通	U+8E36	ti2	t	i	2	tʰi2	HKILANG字典	
 踹	通	U+8E39	cai3	c	ai	3	tsʰai3	HKILANG字典	
@@ -9843,7 +9843,7 @@
 躉	繁	U+8E89	dun3	d	un	3	tun3	HKILANG字典	
 躊	繁	U+8E8A	ciu2	c	iu	2	tsʰiu2	HKILANG字典	
 躋	繁	U+8E8B	zi5	z	i	5	tsi5	HKILANG字典	
-躍	繁	U+8E8D	yiog7	y	iog	7	jiok7	HKILANG字典	
+躍	繁	U+8E8D	yog7	y	og	7	jok7	HKILANG字典	
 躏	簡	U+8E8F	lin5	l	in	5	lin5	HKILANG字典	
 躐	通	U+8E90	liab8	l	iab	8	liap8	HKILANG字典	
 躑	繁	U+8E91	cid7	c	id	7	tsʰit7	HKILANG字典	
@@ -9884,11 +9884,11 @@
 軟	繁	U+8EDF	ngion1	ng	ion	1	ŋion1	HKILANG字典	
 軥	通	U+8EE5	geu1	g	eu	1	keu1	HKILANG字典	
 軫	繁	U+8EEB	zin3	z	in	3	tsin3	HKILANG字典	
-軵	通	U+8EF5	yiung3	y	iung	3	jiuŋ3	HKILANG字典	
+軵	通	U+8EF5	yung3	y	ung	3	juŋ3	HKILANG字典	
 軷	繁	U+8EF7	pad8	p	ad	8	pʰat8	HKILANG字典	
 軸	繁	U+8EF8	cug8	c	ug	8	tsʰuk8	HKILANG字典	
 軹	繁	U+8EF9	zi3	z	i	3	tsi3	HKILANG字典	
-軺	繁	U+8EFA	yiau2	y	iau	2	jiau2	HKILANG字典	
+軺	繁	U+8EFA	yau2	y	au	2	jau2	HKILANG字典	
 軻	繁	U+8EFB	ko1	k	o	1	kʰo1	HKILANG字典	
 軼	繁	U+8EFC	yid8	y	id	8	jit8	HKILANG字典	
 軾	繁	U+8EFE	sid7	s	id	7	sit7	HKILANG字典	
@@ -9936,7 +9936,7 @@
 輿	繁	U+8F3F	yi2	y	i	2	ji2	HKILANG字典	
 轂	繁	U+8F42	gug7	g	ug	7	kuk7	HKILANG字典	
 轄	繁	U+8F44	had7	h	ad	7	hat7	HKILANG字典	
-轅	繁	U+8F45	yien2	y	ien	2	jien2	HKILANG字典	
+轅	繁	U+8F45	yen2	y	en	2	jen2	HKILANG字典	
 轆	繁	U+8F46	lug8	l	ug	8	luk8	HKILANG字典	
 轇	繁	U+8F47	gau1	g	au	1	kau1	HKILANG字典	
 轉	繁	U+8F49	zon3	z	on	3	tson3	HKILANG字典	~運
@@ -9977,7 +9977,7 @@
 轶	簡	U+8F76	yid8	y	id	8	jit8	HKILANG字典	
 轸	簡	U+8F78	zin3	z	in	3	tsin3	HKILANG字典	
 轹	簡	U+8F79	lid8	l	id	8	lit8	HKILANG字典	
-轺	簡	U+8F7A	yiau2	y	iau	2	jiau2	HKILANG字典	
+轺	簡	U+8F7A	yau2	y	au	2	jau2	HKILANG字典	
 轻	簡	U+8F7B	kiang1	k	iang	1	kʰiaŋ1	HKILANG字典	~重
 轼	簡	U+8F7C	sid7	s	id	7	sit7	HKILANG字典	
 载	簡	U+8F7D	zai3	z	ai	3	tsai3	HKILANG字典	一年半~
@@ -10004,7 +10004,7 @@
 辑	簡	U+8F91	cib7	c	ib	7	tsʰip7	HKILANG字典	
 输	簡	U+8F93	su1	s	u	1	su1	HKILANG字典	
 辔	簡	U+8F94	bi5	b	i	5	pi5	HKILANG字典	
-辕	簡	U+8F95	yien2	y	ien	2	jien2	HKILANG字典	
+辕	簡	U+8F95	yen2	y	en	2	jen2	HKILANG字典	
 辖	簡	U+8F96	had7	h	ad	7	hat7	HKILANG字典	
 辗	簡	U+8F97	zien3	z	ien	3	tsien3	HKILANG字典	
 辘	簡	U+8F98	lug8	l	ug	8	luk8	HKILANG字典	
@@ -10023,7 +10023,7 @@
 辮	繁	U+8FAE	bien1	b	ien	1	pien1	HKILANG字典	
 辯	繁	U+8FAF	pien5	p	ien	5	pʰien5	HKILANG字典	
 辰	通	U+8FB0	sin2	s	in	2	sin2	HKILANG字典	
-辱	通	U+8FB1	yiug8	y	iug	8	jiuk8	HKILANG字典	
+辱	通	U+8FB1	yug8	y	ug	8	juk8	HKILANG字典	
 農	繁	U+8FB2	lung2	l	ung	2	luŋ2	HKILANG字典	
 辵	通	U+8FB5	ciog7	c	iog	7	tsʰiok7	HKILANG字典	
 边	簡	U+8FB9	bien1	b	ien	1	pien1	HKILANG字典	
@@ -10039,7 +10039,7 @@
 迋	通	U+8FCB	vong5	v	ong	5	voŋ5	HKILANG字典	
 迍	通	U+8FCD	zun1	z	un	1	tsun1	HKILANG字典	
 迎	通	U+8FCE	ngiang2	ng	iang	2	ŋiaŋ2	HKILANG字典	
-运	簡	U+8FD0	yiun5	y	iun	5	jiun5	HKILANG字典	
+运	簡	U+8FD0	yun5	y	un	5	jun5	HKILANG字典	
 近	通	U+8FD1	kiun1	k	iun	1	kʰiun1	HKILANG字典	住得~
 近	通	U+8FD1	kiun5	k	iun	5	kʰiun5	HKILANG字典	~來
 迒	通	U+8FD2	hong2	h	ong	2	hoŋ2	HKILANG字典	
@@ -10052,7 +10052,7 @@
 这	簡	U+8FD9	ngia3	ng	ia	3	ŋia3	HKILANG字典	
 这	簡	U+8FD9	za3	z	a	3	tsa3	HKILANG字典	
 进	簡	U+8FDB	zin5	z	in	5	tsin5	HKILANG字典	
-远	簡	U+8FDC	yien3	y	ien	3	jien3	HKILANG字典	
+远	簡	U+8FDC	yen3	y	en	3	jen3	HKILANG字典	
 违	簡	U+8FDD	vui2	v	ui	2	vui2	HKILANG字典	
 连	簡	U+8FDE	lien2	l	ien	2	lien2	HKILANG字典	
 迟	簡	U+8FDF	ci2	c	i	2	tsʰi2	HKILANG字典	
@@ -10128,7 +10128,7 @@
 遄	通	U+9044	zon1	z	on	1	tson1	HKILANG字典	
 遇	通	U+9047	ngi5	ng	i	5	ŋi5	HKILANG字典	
 遊	繁	U+904A	yiu2	y	iu	2	jiu2	HKILANG字典	
-運	繁	U+904B	yiun5	y	iun	5	jiun5	HKILANG字典	
+運	繁	U+904B	yun5	y	un	5	jun5	HKILANG字典	
 遍	通	U+904D	bien5	b	ien	5	pien5	HKILANG字典	
 過	繁	U+904E	go5	g	o	5	ko5	HKILANG字典	
 遏	通	U+904F	od7		od	7	ot7	HKILANG字典	
@@ -10141,15 +10141,15 @@
 違	繁	U+9055	vui2	v	ui	2	vui2	HKILANG字典	
 遗	簡	U+9057	vui2	v	ui	2	vui2	HKILANG字典	
 遘	通	U+9058	geu5	g	eu	5	keu5	HKILANG字典	
-遙	繁	U+9059	yiau2	y	iau	2	jiau2	HKILANG字典	
+遙	繁	U+9059	yau2	y	au	2	jau2	HKILANG字典	
 遛	通	U+905B	liu2	l	iu	2	liu2	HKILANG字典	
 遜	繁	U+905C	sun5	s	un	5	sun5	HKILANG字典	
 遝	通	U+905D	tab7	t	ab	7	tʰap7	HKILANG字典	
 遞	繁	U+905E	ti5	t	i	5	tʰi5	HKILANG字典	
-遠	繁	U+9060	yien3	y	ien	3	jien3	HKILANG字典	
+遠	繁	U+9060	yen3	y	en	3	jen3	HKILANG字典	
 遢	通	U+9062	tab7	t	ab	7	tʰap7	HKILANG字典	
 遣	通	U+9063	kien3	k	ien	3	kʰien3	HKILANG字典	
-遥	簡	U+9065	yiau2	y	iau	2	jiau2	HKILANG字典	
+遥	簡	U+9065	yau2	y	au	2	jau2	HKILANG字典	
 遨	通	U+9068	ngau2	ng	au	2	ŋau2	HKILANG字典	
 適	繁	U+9069	sid7	s	id	7	sit7	HKILANG字典	
 遭	通	U+906D	zau1	z	au	1	tsau1	HKILANG字典	
@@ -10162,13 +10162,13 @@
 遶	通	U+9076	ngiau3	ng	iau	3	ŋiau3	HKILANG字典	
 遷	繁	U+9077	cien1	c	ien	1	tsʰien1	HKILANG字典	
 選	繁	U+9078	sien3	s	ien	3	sien3	HKILANG字典	
-遹	通	U+9079	yiud8	y	iud	8	jiut8	HKILANG字典	
+遹	通	U+9079	yud8	y	ud	8	jut8	HKILANG字典	
 遺	繁	U+907A	vui2	v	ui	2	vui2	HKILANG字典	
 遻	通	U+907B	ngu5	ng	u	5	ŋu5	HKILANG字典	
 遼	繁	U+907C	liau2	l	iau	2	liau2	HKILANG字典	
 遽	通	U+907D	gi3	g	i	3	ki3	HKILANG字典	
 避	通	U+907F	pi5	p	i	5	pʰi5	HKILANG字典	
-邀	通	U+9080	yiau1	y	iau	1	jiau1	HKILANG字典	
+邀	通	U+9080	yau1	y	au	1	jau1	HKILANG字典	
 邁	繁	U+9081	mai5	m	ai	5	mai5	HKILANG字典	
 邂	通	U+9082	hai5	h	ai	5	hai5	HKILANG字典	
 邃	通	U+9083	sui5	s	ui	5	sui5	HKILANG字典	
@@ -10186,7 +10186,7 @@
 邑	通	U+9091	yib7	y	ib	7	jip7	HKILANG字典	
 邓	簡	U+9093	ten5	t	en	5	tʰen5	HKILANG字典	
 邔	通	U+9094	ki3	k	i	3	kʰi3	HKILANG字典	
-邕	通	U+9095	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+邕	通	U+9095	yung1	y	ung	1	juŋ1	HKILANG字典	
 邘	通	U+9098	yi2	y	i	2	ji2	HKILANG字典	
 邙	通	U+9099	mong2	m	ong	2	moŋ2	HKILANG字典	
 邛	通	U+909B	kiung2	k	iung	2	kʰiuŋ2	HKILANG字典	
@@ -10215,7 +10215,7 @@
 邽	通	U+90BD	gui1	g	ui	1	kui1	HKILANG字典	
 邾	通	U+90BE	zu1	z	u	1	tsu1	HKILANG字典	
 邿	通	U+90BF	si1	s	i	1	si1	HKILANG字典	
-郁	通	U+90C1	yiug7	y	iug	7	jiuk7	HKILANG字典	
+郁	通	U+90C1	yug7	y	ug	7	juk7	HKILANG字典	
 郁	簡	U+90C1	vud7	v	ud	7	vut7	HKILANG字典	
 郃	通	U+90C3	hab8	h	ab	8	hap8	HKILANG字典	
 郅	通	U+90C5	zid7	z	id	7	tsit7	HKILANG字典	
@@ -10226,8 +10226,8 @@
 郏	簡	U+90CF	giab7	g	iab	7	kiap7	HKILANG字典	
 郐	簡	U+90D0	kai5	k	ai	5	kʰai5	HKILANG字典	
 郑	簡	U+90D1	cang5	c	ang	5	tsʰaŋ5	HKILANG字典	
-郓	簡	U+90D3	yiun5	y	iun	5	jiun5	HKILANG字典	
-郔	通	U+90D4	yien2	y	ien	2	jien2	HKILANG字典	
+郓	簡	U+90D3	yun5	y	un	5	jun5	HKILANG字典	
+郔	通	U+90D4	yen2	y	en	2	jen2	HKILANG字典	
 郕	通	U+90D5	sin2	s	in	2	sin2	HKILANG字典	
 郚	通	U+90DA	ng2		ng	2	ŋ̍2	HKILANG字典	
 郛	通	U+90DB	fu1	f	u	1	fu1	HKILANG字典	
@@ -10238,7 +10238,7 @@
 郢	通	U+90E2	cin3	c	in	3	tsʰin3	HKILANG字典	
 郤	通	U+90E4	hid7	h	id	7	hit7	HKILANG字典	
 郦	簡	U+90E6	lid8	l	id	8	lit8	HKILANG字典	
-郧	簡	U+90E7	yiun2	y	iun	2	jiun2	HKILANG字典	
+郧	簡	U+90E7	yun2	y	un	2	jun2	HKILANG字典	
 部	通	U+90E8	pu5	p	u	5	pʰu5	HKILANG字典	
 郪	通	U+90EA	ci1	c	i	1	tsʰi1	HKILANG字典	
 郫	通	U+90EB	pi2	p	i	2	pʰi2	HKILANG字典	
@@ -10252,14 +10252,14 @@
 郵	繁	U+90F5	yiu2	y	iu	2	jiu2	HKILANG字典	
 郸	簡	U+90F8	dan1	d	an	1	tan1	HKILANG字典	
 都	通	U+90FD	du1	d	u	1	tu1	HKILANG字典	
-郾	通	U+90FE	yien3	y	ien	3	jien3	HKILANG字典	
+郾	通	U+90FE	yen3	y	en	3	jen3	HKILANG字典	
 郿	通	U+90FF	mi2	m	i	2	mi2	HKILANG字典	
-鄀	通	U+9100	yiog8	y	iog	8	jiok8	HKILANG字典	
+鄀	通	U+9100	yog8	y	og	8	jok8	HKILANG字典	
 鄂	通	U+9102	ngog8	ng	og	8	ŋok8	HKILANG字典	
 鄃	通	U+9103	yi1	y	i	1	ji1	HKILANG字典	
 鄄	通	U+9104	gien5	g	ien	5	kien5	HKILANG字典	
 鄅	通	U+9105	yi3	y	i	3	ji3	HKILANG字典	
-鄆	繁	U+9106	yiun5	y	iun	5	jiun5	HKILANG字典	
+鄆	繁	U+9106	yun5	y	un	5	jun5	HKILANG字典	
 鄇	通	U+9107	heu2	h	eu	2	heu2	HKILANG字典	
 鄉	繁	U+9109	hiong1	h	iong	1	hioŋ1	HKILANG字典	
 鄋	通	U+910B	seu1	s	eu	1	seu1	HKILANG字典	
@@ -10268,15 +10268,15 @@
 鄑	通	U+9111	zi1	z	i	1	tsi1	HKILANG字典	
 鄒	繁	U+9112	zeu1	z	eu	1	tseu1	HKILANG字典	
 鄔	繁	U+9114	vu1	v	u	1	vu1	HKILANG字典	
-鄖	繁	U+9116	yiun2	y	iun	2	jiun2	HKILANG字典	
-鄘	通	U+9118	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+鄖	繁	U+9116	yun2	y	un	2	jun2	HKILANG字典	
+鄘	通	U+9118	yung2	y	ung	2	juŋ2	HKILANG字典	
 鄙	通	U+9119	pi3	p	i	3	pʰi3	HKILANG字典	
 鄚	通	U+911A	mog7	m	og	7	mok7	HKILANG字典	
 鄜	通	U+911C	fu1	f	u	1	fu1	HKILANG字典	
 鄝	通	U+911D	liau3	l	iau	3	liau3	HKILANG字典	
 鄞	通	U+911E	ngiun2	ng	iun	2	ŋiun2	HKILANG字典	
 鄟	繁	U+911F	zon1	z	on	1	tson1	HKILANG字典	
-鄢	通	U+9122	yien1	y	ien	1	jien1	HKILANG字典	
+鄢	通	U+9122	yen1	y	en	1	jen1	HKILANG字典	
 鄣	通	U+9123	zong1	z	ong	1	tsoŋ1	HKILANG字典	
 鄤	通	U+9124	man5	m	an	5	man5	HKILANG字典	
 鄧	繁	U+9127	ten5	t	en	5	tʰen5	HKILANG字典	
@@ -10333,7 +10333,7 @@
 酾	簡	U+917E	si1	s	i	1	si1	HKILANG字典	
 酿	簡	U+917F	ngiong5	ng	iong	5	ŋioŋ5	HKILANG字典	
 醁	通	U+9181	lug8	l	ug	8	luk8	HKILANG字典	
-醃	繁	U+9183	yiam1	y	iam	1	jiam1	HKILANG字典	
+醃	繁	U+9183	yam1	y	am	1	jam1	HKILANG字典	
 醄	通	U+9184	tau2	t	au	2	tʰau2	HKILANG字典	
 醅	通	U+9185	pui2	p	ui	2	pʰui2	HKILANG字典	
 醆	通	U+9186	zan3	z	an	3	tsan3	HKILANG字典	
@@ -10348,7 +10348,7 @@
 醓	通	U+9193	tam3	t	am	3	tʰam3	HKILANG字典	
 醜	繁	U+919C	ciu3	c	iu	3	tsʰiu3	HKILANG字典	
 醞	繁	U+919E	vun5	v	un	5	vun5	HKILANG字典	
-醟	繁	U+919F	yiun3	y	iun	3	jiun3	HKILANG字典	
+醟	繁	U+919F	yun3	y	un	3	jun3	HKILANG字典	
 醡	通	U+91A1	za5	z	a	5	tsa5	HKILANG字典	
 醢	通	U+91A2	hoi3	h	oi	3	hoi3	HKILANG字典	
 醣	繁	U+91A3	tong2	t	ong	2	tʰoŋ2	HKILANG字典	
@@ -10383,8 +10383,8 @@
 重	通	U+91CD	cung1	c	ung	1	tsʰuŋ1	HKILANG字典	~量
 重	通	U+91CD	cung2	c	ung	2	tsʰuŋ2	HKILANG字典	~陽
 重	通	U+91CD	cung5	c	ung	5	tsʰuŋ5	HKILANG字典	~視
-野	通	U+91CE	yia1	y	ia	1	jia1	HKILANG字典	~雞
-野	通	U+91CE	yia3	y	ia	3	jia3	HKILANG字典	田~、~心
+野	通	U+91CE	ya1	y	a	1	ja1	HKILANG字典	~雞
+野	通	U+91CE	ya3	y	a	3	ja3	HKILANG字典	田~、~心
 量	通	U+91CF	liong2	l	iong	2	lioŋ2	HKILANG字典	~米、商~
 量	通	U+91CF	liong5	l	iong	5	lioŋ5	HKILANG字典	力~、~力而為
 釐	繁	U+91D0	li2	l	i	2	li2	HKILANG字典	
@@ -10408,7 +10408,7 @@
 鈀	繁	U+9200	pa2	p	a	2	pʰa2	HKILANG字典	
 鈁	繁	U+9201	fong1	f	ong	1	foŋ1	HKILANG字典	
 鈄	繁	U+9204	deu3	d	eu	3	teu3	HKILANG字典	
-鈆	繁	U+9206	yien2	y	ien	2	jien2	HKILANG字典	
+鈆	繁	U+9206	yen2	y	en	2	jen2	HKILANG字典	
 鈇	繁	U+9207	fu1	f	u	1	fu1	HKILANG字典	
 鈉	繁	U+9209	lab8	l	ab	8	lap8	HKILANG字典	
 鈍	繁	U+920D	tun5	t	un	5	tʰun5	HKILANG字典	
@@ -10440,8 +10440,8 @@
 鉒	通	U+9252	zu5	z	u	5	tsu5	HKILANG字典	
 鉔	繁	U+9254	zab7	z	ab	7	tsap7	HKILANG字典	
 鉗	繁	U+9257	kiam2	k	iam	2	kʰiam2	HKILANG字典	
-鉛	繁	U+925B	yien2	y	ien	2	jien2	HKILANG字典	
-鉞	繁	U+925E	yied8	y	ied	8	jiet8	HKILANG字典	
+鉛	繁	U+925B	yen2	y	en	2	jen2	HKILANG字典	
+鉞	繁	U+925E	yed8	y	ed	8	jet8	HKILANG字典	
 鉣	通	U+9263	giab7	g	iab	7	kiap7	HKILANG字典	
 鉤	繁	U+9264	geu1	g	eu	1	keu1	HKILANG字典	
 鉦	繁	U+9266	zin1	z	in	1	tsin1	HKILANG字典	
@@ -10457,13 +10457,13 @@
 銖	繁	U+9296	su2	s	u	2	su2	HKILANG字典	
 銘	繁	U+9298	min3	m	in	3	min3	HKILANG字典	
 銚	繁	U+929A	tiau5	t	iau	5	tʰiau5	HKILANG字典	（姓）
-銚	繁	U+929A	yiau2	y	iau	2	jiau2	HKILANG字典	（炊器）
+銚	繁	U+929A	yau2	y	au	2	jau2	HKILANG字典	（炊器）
 銛	繁	U+929B	siam2	s	iam	2	siam2	HKILANG字典	
 銜	繁	U+929C	ham2	h	am	2	ham2	HKILANG字典	
 銬	繁	U+92AC	keu5	k	eu	5	kʰeu5	HKILANG字典	
 銮	簡	U+92AE	lan2	l	an	2	lan2	HKILANG字典	
 銲	通	U+92B2	hon5	h	on	5	hon5	HKILANG字典	
-銳	繁	U+92B3	yiui5	y	iui	5	jiui5	HKILANG字典	
+銳	繁	U+92B3	yui5	y	ui	5	jui5	HKILANG字典	
 銶	繁	U+92B6	kiu2	k	iu	2	kʰiu2	HKILANG字典	
 銷	繁	U+92B7	siau1	s	iau	1	siau1	HKILANG字典	
 銹	繁	U+92B9	siu5	s	iu	5	siu5	HKILANG字典	
@@ -10474,9 +10474,9 @@
 鋃	繁	U+92C3	long2	l	ong	2	loŋ2	HKILANG字典	
 鋄	通	U+92C4	man5	m	an	5	man5	HKILANG字典	
 鋅	繁	U+92C5	sin1	s	in	1	sin1	HKILANG字典	
-鋆	通	U+92C6	yiun2	y	iun	2	jiun2	HKILANG字典	
+鋆	通	U+92C6	yun2	y	un	2	jun2	HKILANG字典	
 鋈	通	U+92C8	vog7	v	og	7	vok7	HKILANG字典	
-鋊	通	U+92CA	yiug8	y	iug	8	jiuk8	HKILANG字典	
+鋊	通	U+92CA	yug8	y	ug	8	juk8	HKILANG字典	
 鋋	通	U+92CB	tin3	t	in	3	tʰin3	HKILANG字典	
 鋏	繁	U+92CF	giab7	g	iab	7	kiap7	HKILANG字典	
 鋒	繁	U+92D2	fung1	f	ung	1	fuŋ1	HKILANG字典	
@@ -10506,7 +10506,7 @@
 錛	繁	U+931B	bun1	b	un	1	pun1	HKILANG字典	
 錞	繁	U+931E	dui5	d	ui	5	tui5	HKILANG字典	（矛戟柄末的套）
 錞	繁	U+931E	sun2	s	un	2	sun2	HKILANG字典	錞于（樂器）
-錟	繁	U+931F	yiam3	y	iam	3	jiam3	HKILANG字典	
+錟	繁	U+931F	yam3	y	am	3	jam3	HKILANG字典	
 錠	繁	U+9320	tin5	t	in	5	tʰin5	HKILANG字典	
 錡	繁	U+9321	ki3	k	i	3	kʰi3	HKILANG字典	
 錢	繁	U+9322	cien2	c	ien	2	tsʰien2	HKILANG字典	
@@ -10528,7 +10528,7 @@
 鍍	繁	U+934D	tu5	t	u	5	tʰu5	HKILANG字典	
 鍐	通	U+9350	zung1	z	ung	1	tsuŋ1	HKILANG字典	
 鍔	繁	U+9354	ngog8	ng	og	8	ŋok8	HKILANG字典	
-鍚	繁	U+935A	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+鍚	繁	U+935A	yong2	y	ong	2	joŋ2	HKILANG字典	
 鍛	繁	U+935B	ton5	t	on	5	tʰon5	HKILANG字典	
 鍠	繁	U+9360	fong2	f	ong	2	foŋ2	HKILANG字典	
 鍤	繁	U+9364	cab7	c	ab	7	tsʰap7	HKILANG字典	
@@ -10538,7 +10538,7 @@
 鍬	繁	U+936C	ciau1	c	iau	1	tsʰiau1	HKILANG字典	
 鍭	繁	U+936D	heu2	h	eu	2	heu2	HKILANG字典	
 鍰	繁	U+9370	fon2	f	on	2	fon2	HKILANG字典	
-鍱	通	U+9371	yiab8	y	iab	8	jiap8	HKILANG字典	
+鍱	通	U+9371	yab8	y	ab	8	jap8	HKILANG字典	
 鍵	繁	U+9375	kien5	k	ien	5	kʰien5	HKILANG字典	
 鍼	繁	U+937C	zim1	z	im	1	tsim1	HKILANG字典	
 鍾	繁	U+937E	zung1	z	ung	1	tsuŋ1	HKILANG字典	
@@ -10546,7 +10546,7 @@
 鎊	繁	U+938A	pong2	p	ong	2	pʰoŋ2	HKILANG字典	
 鎍	繁	U+938D	sog7	s	og	7	sok7	HKILANG字典	
 鎏	通	U+938F	liu2	l	iu	2	liu2	HKILANG字典	
-鎔	繁	U+9394	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+鎔	繁	U+9394	yung2	y	ung	2	juŋ2	HKILANG字典	
 鎖	繁	U+9396	so3	s	o	3	so3	HKILANG字典	
 鎗	通	U+9397	ciong1	c	iong	1	tsʰioŋ1	HKILANG字典	
 鎚	繁	U+939A	cui2	c	ui	2	tsʰui2	HKILANG字典	
@@ -10575,7 +10575,7 @@
 鏚	繁	U+93DA	cid7	c	id	7	tsʰit7	HKILANG字典	
 鏜	繁	U+93DC	tong1	t	ong	1	tʰoŋ1	HKILANG字典	
 鏝	繁	U+93DD	man5	m	an	5	man5	HKILANG字典	
-鏞	繁	U+93DE	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+鏞	繁	U+93DE	yung2	y	ung	2	juŋ2	HKILANG字典	
 鏟	繁	U+93DF	can3	c	an	3	tsʰan3	HKILANG字典	
 鏡	繁	U+93E1	giang5	g	iang	5	kiaŋ5	HKILANG字典	
 鏢	繁	U+93E2	biau1	b	iau	1	piau1	HKILANG字典	
@@ -10623,7 +10623,7 @@
 鑭	繁	U+946D	lan2	l	an	2	lan2	HKILANG字典	
 鑮	通	U+946E	pog8	p	og	8	pʰok8	HKILANG字典	
 鑯	通	U+946F	ciam1	c	iam	1	tsʰiam1	HKILANG字典	
-鑰	繁	U+9470	yiog7	y	iog	7	jiok7	HKILANG字典	
+鑰	繁	U+9470	yog7	y	og	7	jok7	HKILANG字典	
 鑱	繁	U+9471	cam2	c	am	2	tsʰam2	HKILANG字典	
 鑲	繁	U+9472	siong1	s	iong	1	sioŋ1	HKILANG字典	
 鑴	繁	U+9474	gui1	g	ui	1	kui1	HKILANG字典	
@@ -10641,7 +10641,7 @@
 钐	簡	U+9490	cam5	c	am	5	tsʰam5	HKILANG字典	
 钑	簡	U+9491	sab7	s	ab	7	sap7	HKILANG字典	
 钓	簡	U+9493	diau5	d	iau	5	tiau5	HKILANG字典	
-钖	簡	U+9496	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+钖	簡	U+9496	yong2	y	ong	2	joŋ2	HKILANG字典	
 钗	簡	U+9497	cai1	c	ai	1	tsʰai1	HKILANG字典	
 钙	簡	U+9499	goi5	g	oi	5	koi5	HKILANG字典	
 钝	簡	U+949D	tun5	t	un	5	tʰun5	HKILANG字典	
@@ -10650,7 +10650,7 @@
 钠	簡	U+94A0	lab8	l	ab	8	lap8	HKILANG字典	
 钢	簡	U+94A2	gong5	g	ong	5	koŋ5	HKILANG字典	
 钤	簡	U+94A4	kiam2	k	iam	2	kʰiam2	HKILANG字典	
-钥	簡	U+94A5	yiog7	y	iog	7	jiok7	HKILANG字典	
+钥	簡	U+94A5	yog7	y	og	7	jok7	HKILANG字典	
 钦	簡	U+94A6	kim1	k	im	1	kʰim1	HKILANG字典	
 钧	簡	U+94A7	giun1	g	iun	1	kiun1	HKILANG字典	
 钨	簡	U+94A8	vu1	v	u	1	vu1	HKILANG字典	
@@ -10666,7 +10666,7 @@
 钴	簡	U+94B4	gu3	g	u	3	ku3	HKILANG字典	
 钵	簡	U+94B5	bad7	b	ad	7	pat7	HKILANG字典	
 钹	簡	U+94B9	pad8	p	ad	8	pʰat8	HKILANG字典	
-钺	簡	U+94BA	yied8	y	ied	8	jiet8	HKILANG字典	
+钺	簡	U+94BA	yed8	y	ed	8	jet8	HKILANG字典	
 钻	簡	U+94BB	zon5	z	on	5	tson5	HKILANG字典	
 钻	簡	U+94BB	zon1	z	on	1	tson1	HKILANG字典	（穿過）
 钾	簡	U+94BE	gab7	g	ab	7	kap7	HKILANG字典	
@@ -10676,7 +10676,7 @@
 铂	簡	U+94C2	pag8	p	ag	8	pʰak8	HKILANG字典	
 铃	簡	U+94C3	lang2	l	ang	2	laŋ2	HKILANG字典	
 铄	簡	U+94C4	siog7	s	iog	7	siok7	HKILANG字典	
-铅	簡	U+94C5	yien2	y	ien	2	jien2	HKILANG字典	
+铅	簡	U+94C5	yen2	y	en	2	jen2	HKILANG字典	
 铇	簡	U+94C7	pau2	p	au	2	pʰau2	HKILANG字典	
 铉	簡	U+94C9	hien3	h	ien	3	hien3	HKILANG字典	
 铍	簡	U+94CD	pi1	p	i	1	pʰi1	HKILANG字典	
@@ -10697,7 +10697,7 @@
 铨	簡	U+94E8	cien2	c	ien	2	tsʰien2	HKILANG字典	
 铩	簡	U+94E9	sai5	s	ai	5	sai5	HKILANG字典	
 铫	簡	U+94EB	tiau5	t	iau	5	tʰiau5	HKILANG字典	（姓）
-铫	簡	U+94EB	yiau2	y	iau	2	jiau2	HKILANG字典	（炊器）
+铫	簡	U+94EB	yau2	y	au	2	jau2	HKILANG字典	（炊器）
 铭	簡	U+94ED	min3	m	in	3	min3	HKILANG字典	
 铮	簡	U+94EE	zen1	z	en	1	tsen1	HKILANG字典	
 铰	簡	U+94F0	gau5	g	au	5	kau5	HKILANG字典	
@@ -10719,7 +10719,7 @@
 锊	簡	U+950A	lod7	l	od	7	lot7	HKILANG字典	
 锋	簡	U+950B	fung1	f	ung	1	fuŋ1	HKILANG字典	
 锌	簡	U+950C	sin1	s	in	1	sin1	HKILANG字典	
-锐	簡	U+9510	yiui5	y	iui	5	jiui5	HKILANG字典	
+锐	簡	U+9510	yui5	y	ui	5	jui5	HKILANG字典	
 锑	簡	U+9511	tai1	t	ai	1	tʰai1	HKILANG字典	
 锒	簡	U+9512	long2	l	ong	2	loŋ2	HKILANG字典	
 锓	簡	U+9513	cim1	c	im	1	tsʰim1	HKILANG字典	
@@ -10739,7 +10739,7 @@
 锦	簡	U+9526	gim3	g	im	3	kim3	HKILANG字典	
 锧	簡	U+9527	zid7	z	id	7	tsit7	HKILANG字典	
 锩	簡	U+9529	kien5	k	ien	5	kʰien5	HKILANG字典	
-锬	簡	U+952C	yiam3	y	iam	3	jiam3	HKILANG字典	
+锬	簡	U+952C	yam3	y	am	3	jam3	HKILANG字典	
 锭	簡	U+952D	tin5	t	in	5	tʰin5	HKILANG字典	
 键	簡	U+952E	kien5	k	ien	5	kʰien5	HKILANG字典	
 锯	簡	U+952F	gi5	g	i	5	ki5	HKILANG字典	
@@ -10769,11 +10769,11 @@
 镑	簡	U+9551	pong2	p	ong	2	pʰoŋ2	HKILANG字典	
 镒	簡	U+9552	yid7	y	id	7	jit7	HKILANG字典	
 镔	簡	U+9554	bin1	b	in	1	pin1	HKILANG字典	
-镕	簡	U+9555	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+镕	簡	U+9555	yung2	y	ung	2	juŋ2	HKILANG字典	
 镖	簡	U+9556	biau1	b	iau	1	piau1	HKILANG字典	
 镗	簡	U+9557	tong1	t	ong	1	tʰoŋ1	HKILANG字典	
 镘	簡	U+9558	man5	m	an	5	man5	HKILANG字典	
-镛	簡	U+955B	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+镛	簡	U+955B	yung2	y	ung	2	juŋ2	HKILANG字典	
 镜	簡	U+955C	giang5	g	iang	5	kiaŋ5	HKILANG字典	
 镝	簡	U+955D	did7	d	id	7	tit7	HKILANG字典	
 镞	簡	U+955E	cug8	c	ug	8	tsʰuk8	HKILANG字典	
@@ -10801,14 +10801,14 @@
 門	繁	U+9580	mun2	m	un	2	mun2	HKILANG字典	
 閂	繁	U+9582	con1	c	on	1	tsʰon1	HKILANG字典	
 閃	繁	U+9583	sam3	s	am	3	sam3	HKILANG字典	
-閆	繁	U+9586	yiam2	y	iam	2	jiam2	HKILANG字典	
+閆	繁	U+9586	yam2	y	am	2	jam2	HKILANG字典	
 閈	繁	U+9588	hon5	h	on	5	hon5	HKILANG字典	
 閉	繁	U+9589	bi5	b	i	5	pi5	HKILANG字典	
 開	繁	U+958B	hoi1	h	oi	1	hoi1	HKILANG字典	~門
 開	繁	U+958B	koi1	k	oi	1	kʰoi1	HKILANG字典	~始
 閌	繁	U+958C	kong5	k	ong	5	kʰoŋ5	HKILANG字典	
 閎	繁	U+958E	fen2	f	en	2	fen2	HKILANG字典	
-閏	繁	U+958F	yiun5	y	iun	5	jiun5	HKILANG字典	
+閏	繁	U+958F	yun5	y	un	5	jun5	HKILANG字典	
 閑	繁	U+9591	han2	h	an	2	han2	HKILANG字典	
 閒	繁	U+9592	han2	h	an	2	han2	HKILANG字典	
 間	繁	U+9593	gan1	g	an	1	kan1	HKILANG字典	中~、房~
@@ -10828,12 +10828,12 @@
 閫	繁	U+95AB	kun3	k	un	3	kʰun3	HKILANG字典	
 閬	繁	U+95AC	long5	l	ong	5	loŋ5	HKILANG字典	
 閭	繁	U+95AD	li1	l	i	1	li1	HKILANG字典	
-閱	繁	U+95B1	yied8	y	ied	8	jiet8	HKILANG字典	
+閱	繁	U+95B1	yed8	y	ed	8	jet8	HKILANG字典	
 閶	繁	U+95B6	cong1	c	ong	1	tsʰoŋ1	HKILANG字典	
-閹	繁	U+95B9	yiam1	y	iam	1	jiam1	HKILANG字典	
-閻	繁	U+95BB	yiam2	y	iam	2	jiam2	HKILANG字典	
+閹	繁	U+95B9	yam1	y	am	1	jam1	HKILANG字典	
+閻	繁	U+95BB	yam2	y	am	2	jam2	HKILANG字典	
 閼	繁	U+95BC	od7		od	7	ot7	HKILANG字典	夭~
-閼	繁	U+95BC	yien1	y	ien	1	jien1	HKILANG字典	~氏
+閼	繁	U+95BC	yen1	y	en	1	jen1	HKILANG字典	~氏
 閽	繁	U+95BD	fun1	f	un	1	fun1	HKILANG字典	
 閾	繁	U+95BE	ved7	v	ed	7	vet7	HKILANG字典	
 閿	繁	U+95BF	vun2	v	un	2	vun2	HKILANG字典	
@@ -10842,7 +10842,7 @@
 闆	繁	U+95C6	ban3	b	an	3	pan3	HKILANG字典	
 闇	繁	U+95C7	am5		am	5	am5	HKILANG字典	
 闈	繁	U+95C8	vui2	v	ui	2	vui2	HKILANG字典	
-闉	繁	U+95C9	yien1	y	ien	1	jien1	HKILANG字典	
+闉	繁	U+95C9	yen1	y	en	1	jen1	HKILANG字典	
 闊	繁	U+95CA	fad7	f	ad	7	fat7	HKILANG字典	
 闋	繁	U+95CB	ked7	k	ed	7	kʰet7	HKILANG字典	
 闌	繁	U+95CC	lan2	l	an	2	lan2	HKILANG字典	
@@ -10867,12 +10867,12 @@
 门	簡	U+95E8	mun2	m	un	2	mun2	HKILANG字典	
 闩	簡	U+95E9	con1	c	on	1	tsʰon1	HKILANG字典	
 闪	簡	U+95EA	sam3	s	am	3	sam3	HKILANG字典	
-闫	簡	U+95EB	yiam2	y	iam	2	jiam2	HKILANG字典	
+闫	簡	U+95EB	yam2	y	am	2	jam2	HKILANG字典	
 闬	簡	U+95EC	hon5	h	on	5	hon5	HKILANG字典	
 闭	簡	U+95ED	bi5	b	i	5	pi5	HKILANG字典	
 问	簡	U+95EE	mun5	m	un	5	mun5	HKILANG字典	
 闯	簡	U+95EF	cim3	c	im	3	tsʰim3	HKILANG字典	
-闰	簡	U+95F0	yiun5	y	iun	5	jiun5	HKILANG字典	
+闰	簡	U+95F0	yun5	y	un	5	jun5	HKILANG字典	
 闱	簡	U+95F1	vui2	v	ui	2	vui2	HKILANG字典	
 闲	簡	U+95F2	han2	h	an	2	han2	HKILANG字典	
 闳	簡	U+95F3	fen2	f	en	2	fen2	HKILANG字典	
@@ -10894,19 +10894,19 @@
 阂	簡	U+9602	ngoi5	ng	oi	5	ŋoi5	HKILANG字典	
 阃	簡	U+9603	kun3	k	un	3	kʰun3	HKILANG字典	
 阄	簡	U+9604	kiu1	k	iu	1	kʰiu1	HKILANG字典	
-阅	簡	U+9605	yied8	y	ied	8	jiet8	HKILANG字典	
+阅	簡	U+9605	yed8	y	ed	8	jet8	HKILANG字典	
 阆	簡	U+9606	long5	l	ong	5	loŋ5	HKILANG字典	
 阇	簡	U+9607	du1	d	u	1	tu1	HKILANG字典	（城門上的臺）
 阇	簡	U+9607	sa1	s	a	1	sa1	HKILANG字典	~梨
 阈	簡	U+9608	ved7	v	ed	7	vet7	HKILANG字典	
-阉	簡	U+9609	yiam1	y	iam	1	jiam1	HKILANG字典	
+阉	簡	U+9609	yam1	y	am	1	jam1	HKILANG字典	
 阊	簡	U+960A	cong1	c	ong	1	tsʰoŋ1	HKILANG字典	
 阋	簡	U+960B	hid7	h	id	7	hit7	HKILANG字典	
 阌	簡	U+960C	vun2	v	un	2	vun2	HKILANG字典	
 阍	簡	U+960D	fun1	f	un	1	fun1	HKILANG字典	
-阎	簡	U+960E	yiam2	y	iam	2	jiam2	HKILANG字典	
+阎	簡	U+960E	yam2	y	am	2	jam2	HKILANG字典	
 阏	簡	U+960F	od7		od	7	ot7	HKILANG字典	夭~
-阏	簡	U+960F	yien1	y	ien	1	jien1	HKILANG字典	~氏
+阏	簡	U+960F	yen1	y	en	1	jen1	HKILANG字典	~氏
 阐	簡	U+9610	cien3	c	ien	3	tsʰien3	HKILANG字典	
 阑	簡	U+9611	lan2	l	an	2	lan2	HKILANG字典	
 阒	簡	U+9612	hid7	h	id	7	hit7	HKILANG字典	
@@ -10930,14 +10930,14 @@
 阯	通	U+962F	zi3	z	i	3	tsi3	HKILANG字典	
 阱	通	U+9631	ziang3	z	iang	3	tsiaŋ3	HKILANG字典	
 防	通	U+9632	fong2	f	ong	2	foŋ2	HKILANG字典	
-阳	簡	U+9633	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+阳	簡	U+9633	yong2	y	ong	2	joŋ2	HKILANG字典	
 阴	簡	U+9634	yim1	y	im	1	jim1	HKILANG字典	
 阵	簡	U+9635	cin5	c	in	5	tsʰin5	HKILANG字典	
 阶	簡	U+9636	gai1	g	ai	1	kai1	HKILANG字典	
 阹	通	U+9639	ki1	k	i	1	kʰi1	HKILANG字典	
 阻	通	U+963B	zo3	z	o	3	tso3	HKILANG字典	
 阼	通	U+963C	cu5	c	u	5	tsʰu5	HKILANG字典	
-阽	通	U+963D	yiam2	y	iam	2	jiam2	HKILANG字典	
+阽	通	U+963D	yam2	y	am	2	jam2	HKILANG字典	
 阿	通	U+963F	a1		a	1	a1	HKILANG字典	~叔
 阿	通	U+963F	o1		o	1	o1	HKILANG字典	~諛奉承
 陀	通	U+9640	to2	t	o	2	tʰo2	HKILANG字典	
@@ -10964,11 +10964,11 @@
 陞	繁	U+965E	sin1	s	in	1	sin1	HKILANG字典	
 陟	通	U+965F	zid7	z	id	7	tsit7	HKILANG字典	
 陡	通	U+9661	deu3	d	eu	3	teu3	HKILANG字典	
-院	通	U+9662	yien5	y	ien	5	jien5	HKILANG字典	
+院	通	U+9662	yen5	y	en	5	jen5	HKILANG字典	
 陣	繁	U+9663	cin5	c	in	5	tsʰin5	HKILANG字典	
 除	通	U+9664	cu2	c	u	2	tsʰu2	HKILANG字典	
 陧	簡	U+9667	ngiab7	ng	iab	7	ŋiap7	HKILANG字典	
-陨	簡	U+9668	yiun3	y	iun	3	jiun3	HKILANG字典	
+陨	簡	U+9668	yun3	y	un	3	jun3	HKILANG字典	
 险	簡	U+9669	hiam3	h	iam	3	hiam3	HKILANG字典	
 陪	通	U+966A	pui2	p	ui	2	pʰui2	HKILANG字典	
 陬	通	U+966C	zeu1	z	eu	1	tseu1	HKILANG字典	
@@ -10979,11 +10979,11 @@
 陴	通	U+9674	bi1	b	i	1	pi1	HKILANG字典	
 陵	通	U+9675	lin2	l	in	2	lin2	HKILANG字典	
 陶	通	U+9676	tau2	t	au	2	tʰau2	HKILANG字典	~醉
-陶	通	U+9676	yiau2	y	iau	2	jiau2	HKILANG字典	陶陶（和樂貌）
+陶	通	U+9676	yau2	y	au	2	jau2	HKILANG字典	陶陶（和樂貌）
 陷	通	U+9677	ham3	h	am	3	ham3	HKILANG字典	
 陸	繁	U+9678	lug8	l	ug	8	luk8	HKILANG字典	
 陼	通	U+967C	du3	d	u	3	tu3	HKILANG字典	
-陽	繁	U+967D	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+陽	繁	U+967D	yong2	y	ong	2	joŋ2	HKILANG字典	
 陾	通	U+967E	yin2	y	in	2	jin2	HKILANG字典	
 隄	通	U+9684	ti2	t	i	2	tʰi2	HKILANG字典	
 隅	通	U+9685	ngi2	ng	i	2	ŋi2	HKILANG字典	
@@ -10995,10 +10995,10 @@
 隍	通	U+968D	fong2	f	ong	2	foŋ2	HKILANG字典	
 階	繁	U+968E	gai1	g	ai	1	kai1	HKILANG字典	
 随	簡	U+968F	sui2	s	ui	2	sui2	HKILANG字典	
-隐	簡	U+9690	yiun3	y	iun	3	jiun3	HKILANG字典	
+隐	簡	U+9690	yun3	y	un	3	jun3	HKILANG字典	
 隒	通	U+9692	hiam3	h	iam	3	hiam3	HKILANG字典	
 隔	通	U+9694	gag7	g	ag	7	kak7	HKILANG字典	
-隕	繁	U+9695	yiun3	y	iun	3	jiun3	HKILANG字典	
+隕	繁	U+9695	yun3	y	un	3	jun3	HKILANG字典	
 隗	通	U+9697	ngui5	ng	ui	5	ŋui5	HKILANG字典	
 隘	通	U+9698	ai5		ai	5	ai5	HKILANG字典	
 隙	通	U+9699	hid7	h	id	7	hit7	HKILANG字典	
@@ -11009,7 +11009,7 @@
 險	繁	U+96AA	hiam3	h	iam	3	hiam3	HKILANG字典	
 隮	繁	U+96AE	zi1	z	i	1	tsi1	HKILANG字典	
 隰	通	U+96B0	sib7	s	ib	7	sip7	HKILANG字典	
-隱	繁	U+96B1	yiun3	y	iun	3	jiun3	HKILANG字典	
+隱	繁	U+96B1	yun3	y	un	3	jun3	HKILANG字典	
 隳	通	U+96B3	fui1	f	ui	1	fui1	HKILANG字典	
 隴	繁	U+96B4	lung1	l	ung	1	luŋ1	HKILANG字典	
 隶	簡	U+96B6	li5	l	i	5	li5	HKILANG字典	
@@ -11030,7 +11030,7 @@
 雊	通	U+96CA	geu5	g	eu	5	keu5	HKILANG字典	
 雋	繁	U+96CB	zun5	z	un	5	tsun5	HKILANG字典	
 雌	通	U+96CC	cu1	c	u	1	tsʰu1	HKILANG字典	
-雍	通	U+96CD	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+雍	通	U+96CD	yung1	y	ung	1	juŋ1	HKILANG字典	
 雏	簡	U+96CF	co1	c	o	1	tsʰo1	HKILANG字典	
 雒	通	U+96D2	log8	l	og	8	lok8	HKILANG字典	
 雓	通	U+96D3	yi2	y	i	2	ji2	HKILANG字典	
@@ -11042,7 +11042,7 @@
 雚	通	U+96DA	gon5	g	on	5	kon5	HKILANG字典	
 雛	繁	U+96DB	co1	c	o	1	tsʰo1	HKILANG字典	
 雜	繁	U+96DC	cab8	c	ab	8	tsʰap8	HKILANG字典	
-雝	通	U+96DD	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+雝	通	U+96DD	yung1	y	ung	1	juŋ1	HKILANG字典	
 雞	繁	U+96DE	gai1	g	ai	1	kai1	HKILANG字典	
 雟	通	U+96DF	hi1	h	i	1	hi1	HKILANG字典	
 離	繁	U+96E2	li2	l	i	2	li2	HKILANG字典	
@@ -11054,7 +11054,7 @@
 雯	通	U+96EF	vun2	v	un	2	vun2	HKILANG字典	
 雰	通	U+96F0	fun1	f	un	1	fun1	HKILANG字典	
 雱	通	U+96F1	pong2	p	ong	2	pʰoŋ2	HKILANG字典	
-雲	繁	U+96F2	yiun2	y	iun	2	jiun2	HKILANG字典	
+雲	繁	U+96F2	yun2	y	un	2	jun2	HKILANG字典	
 雳	簡	U+96F3	lid8	l	id	8	lit8	HKILANG字典	
 零	通	U+96F6	lang2	l	ang	2	laŋ2	HKILANG字典	~星、~度
 零	通	U+96F6	lin2	l	in	2	lin2	HKILANG字典	凋~
@@ -11122,9 +11122,9 @@
 靠	通	U+9760	kau5	k	au	5	kʰau5	HKILANG字典	
 靡	通	U+9761	mi2	m	i	2	mi2	HKILANG字典	
 面	通	U+9762	mien5	m	ien	5	mien5	HKILANG字典	
-靥	簡	U+9765	yiab8	y	iab	8	jiap8	HKILANG字典	
+靥	簡	U+9765	yab8	y	ab	8	jap8	HKILANG字典	
 靦	繁	U+9766	tien3	t	ien	3	tʰien3	HKILANG字典	
-靨	繁	U+9768	yiab8	y	iab	8	jiap8	HKILANG字典	
+靨	繁	U+9768	yab8	y	ab	8	jap8	HKILANG字典	
 革	通	U+9769	gag7	g	ag	7	kak7	HKILANG字典	
 靪	通	U+976A	den1	d	en	1	ten1	HKILANG字典	
 靮	通	U+976E	did7	d	id	7	tit7	HKILANG字典	
@@ -11140,7 +11140,7 @@
 靿	通	U+977F	au5		au	5	au5	HKILANG字典	
 鞃	通	U+9783	fen2	f	en	2	fen2	HKILANG字典	
 鞄	通	U+9784	pau2	p	au	2	pʰau2	HKILANG字典	
-鞅	通	U+9785	yiong3	y	iong	3	jioŋ3	HKILANG字典	
+鞅	通	U+9785	yong3	y	ong	3	joŋ3	HKILANG字典	
 鞋	通	U+978B	hai2	h	ai	2	hai2	HKILANG字典	
 鞍	通	U+978D	on1		on	1	on1	HKILANG字典	
 鞏	繁	U+978F	giung3	g	iung	3	kiuŋ3	HKILANG字典	
@@ -11176,7 +11176,7 @@
 韐	通	U+97D0	giab7	g	iab	7	kiap7	HKILANG字典	
 韓	繁	U+97D3	hon2	h	on	2	hon2	HKILANG字典	
 韔	通	U+97D4	cong3	c	ong	3	tsʰoŋ3	HKILANG字典	
-韗	通	U+97D7	yiun5	y	iun	5	jiun5	HKILANG字典	
+韗	通	U+97D7	yun5	y	un	5	jun5	HKILANG字典	
 韘	通	U+97D8	ngiab7	ng	iab	7	ŋiap7	HKILANG字典	
 韙	繁	U+97D9	vui3	v	ui	3	vui3	HKILANG字典	
 韜	繁	U+97DC	tau1	t	au	1	tʰau1	HKILANG字典	
@@ -11195,12 +11195,12 @@
 韰	通	U+97F0	hai5	h	ai	5	hai5	HKILANG字典	
 韱	通	U+97F1	siam2	s	iam	2	siam2	HKILANG字典	
 音	通	U+97F3	yim1	y	im	1	jim1	HKILANG字典	
-韵	簡	U+97F5	yiun5	y	iun	5	jiun5	HKILANG字典	
+韵	簡	U+97F5	yun5	y	un	5	jun5	HKILANG字典	
 韶	通	U+97F6	sau2	s	au	2	sau2	HKILANG字典	
 韸	通	U+97F8	pung2	p	ung	2	pʰuŋ2	HKILANG字典	
-韻	繁	U+97FB	yiun5	y	iun	5	jiun5	HKILANG字典	
+韻	繁	U+97FB	yun5	y	un	5	jun5	HKILANG字典	
 響	繁	U+97FF	hiong3	h	iong	3	hioŋ3	HKILANG字典	
-頁	繁	U+9801	yiab8	y	iab	8	jiap8	HKILANG字典	
+頁	繁	U+9801	yab8	y	ab	8	jap8	HKILANG字典	
 頂	繁	U+9802	dang3	d	ang	3	taŋ3	HKILANG字典	屋~
 頂	繁	U+9802	din3	d	in	3	tin3	HKILANG字典	~級
 頃	繁	U+9803	ken3	k	en	3	kʰen3	HKILANG字典	
@@ -11239,7 +11239,7 @@
 額	繁	U+984D	ngiag7	ng	iag	7	ŋiak7	HKILANG字典	
 顎	繁	U+984E	ngog8	ng	og	8	ŋok8	HKILANG字典	
 顏	繁	U+984F	ngan2	ng	an	2	ŋan2	HKILANG字典	
-顒	繁	U+9852	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+顒	繁	U+9852	yung2	y	ung	2	juŋ2	HKILANG字典	
 顓	繁	U+9853	zon1	z	on	1	tson1	HKILANG字典	
 顗	繁	U+9857	koi3	k	oi	3	kʰoi3	HKILANG字典	
 願	繁	U+9858	ngien5	ng	ien	5	ŋien5	HKILANG字典	
@@ -11255,7 +11255,7 @@
 顰	繁	U+9870	pin2	p	in	2	pʰin2	HKILANG字典	
 顱	繁	U+9871	lu2	l	u	2	lu2	HKILANG字典	
 顴	繁	U+9874	kien2	k	ien	2	kʰien2	HKILANG字典	
-页	簡	U+9875	yiab8	y	iab	8	jiap8	HKILANG字典	
+页	簡	U+9875	yab8	y	ab	8	jap8	HKILANG字典	
 顶	簡	U+9876	dang3	d	ang	3	taŋ3	HKILANG字典	屋~
 顶	簡	U+9876	din3	d	in	3	tin3	HKILANG字典	~級
 顷	簡	U+9877	ken3	k	en	3	kʰen3	HKILANG字典	
@@ -11290,7 +11290,7 @@
 颖	簡	U+9896	yin3	y	in	3	jin3	HKILANG字典	
 颗	簡	U+9897	ko3	k	o	3	kʰo3	HKILANG字典	
 题	簡	U+9898	ti2	t	i	2	tʰi2	HKILANG字典	
-颙	簡	U+9899	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+颙	簡	U+9899	yung2	y	ung	2	juŋ2	HKILANG字典	
 颚	簡	U+989A	ngog8	ng	og	8	ŋok8	HKILANG字典	
 颛	簡	U+989B	zon1	z	on	1	tson1	HKILANG字典	
 颜	簡	U+989C	ngan2	ng	an	2	ŋan2	HKILANG字典	
@@ -11312,8 +11312,8 @@
 颳	繁	U+98B3	gad7	g	ad	7	kat7	HKILANG字典	
 颶	繁	U+98B6	ki3	k	i	3	kʰi3	HKILANG字典	
 颸	繁	U+98B8	su1	s	u	1	su1	HKILANG字典	
-颺	繁	U+98BA	yiong2	y	iong	2	jioŋ2	HKILANG字典	
-颻	繁	U+98BB	yiau2	y	iau	2	jiau2	HKILANG字典	
+颺	繁	U+98BA	yong2	y	ong	2	joŋ2	HKILANG字典	
+颻	繁	U+98BB	yau2	y	au	2	jau2	HKILANG字典	
 颼	繁	U+98BC	seu1	s	eu	1	seu1	HKILANG字典	
 颾	繁	U+98BE	sau1	s	au	1	sau1	HKILANG字典	
 颿	通	U+98BF	fam2	f	am	2	fam2	HKILANG字典	
@@ -11321,13 +11321,13 @@
 飂	通	U+98C2	liau5	l	iau	5	liau5	HKILANG字典	
 飄	繁	U+98C4	piau1	p	iau	1	pʰiau1	HKILANG字典	
 风	簡	U+98CE	fung1	f	ung	1	fuŋ1	HKILANG字典	
-飏	簡	U+98CF	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+飏	簡	U+98CF	yong2	y	ong	2	joŋ2	HKILANG字典	
 飑	簡	U+98D1	pau2	p	au	2	pʰau2	HKILANG字典	
 飒	簡	U+98D2	sab7	s	ab	7	sap7	HKILANG字典	
 飓	簡	U+98D3	ki3	k	i	3	kʰi3	HKILANG字典	
 飔	簡	U+98D4	su1	s	u	1	su1	HKILANG字典	
 飕	簡	U+98D5	seu1	s	eu	1	seu1	HKILANG字典	
-飖	簡	U+98D6	yiau2	y	iau	2	jiau2	HKILANG字典	
+飖	簡	U+98D6	yau2	y	au	2	jau2	HKILANG字典	
 飘	簡	U+98D8	piau1	p	iau	1	pʰiau1	HKILANG字典	
 飛	繁	U+98DB	bui1	b	ui	1	pui1	HKILANG字典	~起來、曉~
 飛	繁	U+98DB	fui1	f	ui	1	fui1	HKILANG字典	~機
@@ -11358,9 +11358,9 @@
 餅	繁	U+9905	biang3	b	iang	3	piaŋ3	HKILANG字典	
 餈	繁	U+9908	ci2	c	i	2	tsʰi2	HKILANG字典	
 餉	繁	U+9909	hiong3	h	iong	3	hioŋ3	HKILANG字典	
-養	繁	U+990A	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+養	繁	U+990A	yong1	y	ong	1	joŋ1	HKILANG字典	
 餌	繁	U+990C	ngi3	ng	i	3	ŋi3	HKILANG字典	
-餍	簡	U+990D	yiam3	y	iam	3	jiam3	HKILANG字典	
+餍	簡	U+990D	yam3	y	am	3	jam3	HKILANG字典	
 餐	通	U+9910	con1	c	on	1	tsʰon1	HKILANG字典	
 餑	繁	U+9911	pud8	p	ud	8	pʰut8	HKILANG字典	
 餒	繁	U+9912	lui1	l	ui	1	lui1	HKILANG字典	
@@ -11394,7 +11394,7 @@
 餽	通	U+993D	kui5	k	ui	5	kʰui5	HKILANG字典	
 餾	繁	U+993E	liu5	l	iu	5	liu5	HKILANG字典	
 餿	繁	U+993F	seu1	s	eu	1	seu1	HKILANG字典	
-饁	繁	U+9941	yiab7	y	iab	7	jiap7	HKILANG字典	
+饁	繁	U+9941	yab7	y	ab	7	jap7	HKILANG字典	
 饅	繁	U+9945	man2	m	an	2	man2	HKILANG字典	
 饇	通	U+9947	yi5	y	i	5	ji5	HKILANG字典	
 饈	繁	U+9948	siu1	s	iu	1	siu1	HKILANG字典	
@@ -11404,13 +11404,13 @@
 饐	通	U+9950	yi5	y	i	5	ji5	HKILANG字典	
 饑	繁	U+9951	gi1	g	i	1	ki1	HKILANG字典	
 饒	繁	U+9952	ngiau2	ng	iau	2	ŋiau2	HKILANG字典	
-饔	通	U+9954	yiung1	y	iung	1	jiuŋ1	HKILANG字典	
+饔	通	U+9954	yung1	y	ung	1	juŋ1	HKILANG字典	
 饕	通	U+9955	tau1	t	au	1	tʰau1	HKILANG字典	
 饗	繁	U+9957	hiong3	h	iong	3	hioŋ3	HKILANG字典	
 饘	繁	U+9958	zien1	z	ien	1	tsien1	HKILANG字典	
 饙	通	U+9959	fun1	f	un	1	fun1	HKILANG字典	
 饛	通	U+995B	mung2	m	ung	2	muŋ2	HKILANG字典	
-饜	繁	U+995C	yiam3	y	iam	3	jiam3	HKILANG字典	
+饜	繁	U+995C	yam3	y	am	3	jam3	HKILANG字典	
 饞	繁	U+995E	cam2	c	am	2	tsʰam2	HKILANG字典	
 饟	繁	U+995F	hiong3	h	iong	3	hioŋ3	HKILANG字典	
 饤	簡	U+9964	dang5	d	ang	5	taŋ5	HKILANG字典	
@@ -11446,7 +11446,7 @@
 馈	簡	U+9988	kui5	k	ui	5	kʰui5	HKILANG字典	
 馊	簡	U+998A	seu1	s	eu	1	seu1	HKILANG字典	
 馋	簡	U+998B	cam2	c	am	2	tsʰam2	HKILANG字典	
-馌	簡	U+998C	yiab7	y	iab	7	jiap7	HKILANG字典	
+馌	簡	U+998C	yab7	y	ab	7	jap7	HKILANG字典	
 馏	簡	U+998F	liu5	l	iu	5	liu5	HKILANG字典	
 馐	簡	U+9990	siu1	s	iu	1	siu1	HKILANG字典	
 馑	簡	U+9991	giun3	g	iun	3	kiun3	HKILANG字典	
@@ -11491,7 +11491,7 @@
 駟	繁	U+99DF	si5	s	i	5	si5	HKILANG字典	
 駢	繁	U+99E2	pin2	p	in	2	pʰin2	HKILANG字典	
 駣	通	U+99E3	tau2	t	au	2	tʰau2	HKILANG字典	
-駥	通	U+99E5	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+駥	通	U+99E5	yung2	y	ung	2	juŋ2	HKILANG字典	
 駬	通	U+99EC	ngi3	ng	i	3	ŋi3	HKILANG字典	
 駭	繁	U+99ED	hai5	h	ai	5	hai5	HKILANG字典	
 駮	通	U+99EE	bog7	b	og	7	pok7	HKILANG字典	
@@ -11514,7 +11514,7 @@
 騎	繁	U+9A0E	ki2	k	i	2	kʰi2	HKILANG字典	
 騏	繁	U+9A0F	ki2	k	i	2	kʰi2	HKILANG字典	
 騑	繁	U+9A11	fui1	f	ui	1	fui1	HKILANG字典	
-騕	通	U+9A15	yiau3	y	iau	3	jiau3	HKILANG字典	
+騕	通	U+9A15	yau3	y	au	3	jau3	HKILANG字典	
 騖	繁	U+9A16	vu5	v	u	5	vu5	HKILANG字典	
 騙	繁	U+9A19	pien5	p	ien	5	pʰien5	HKILANG字典	
 騠	繁	U+9A20	ti2	t	i	2	tʰi2	HKILANG字典	
@@ -11670,7 +11670,7 @@
 鬚	繁	U+9B1A	si1	s	i	1	si1	HKILANG字典	
 鬢	繁	U+9B22	bin5	b	in	5	pin5	HKILANG字典	
 鬣	通	U+9B23	liab8	l	iab	8	liap8	HKILANG字典	
-鬤	通	U+9B24	yiong2	y	iong	2	jioŋ2	HKILANG字典	
+鬤	通	U+9B24	yong2	y	ong	2	joŋ2	HKILANG字典	
 鬥	繁	U+9B25	deu5	d	eu	5	teu5	HKILANG字典	
 鬧	繁	U+9B27	lau5	l	au	5	lau5	HKILANG字典	
 鬨	繁	U+9B28	fung5	f	ung	5	fuŋ5	HKILANG字典	
@@ -11689,7 +11689,7 @@
 魃	通	U+9B43	pad8	p	ad	8	pʰat8	HKILANG字典	
 魄	通	U+9B44	pag7	p	ag	7	pʰak7	HKILANG字典	
 魅	通	U+9B45	mui5	m	ui	5	mui5	HKILANG字典	
-魇	簡	U+9B47	yiam3	y	iam	3	jiam3	HKILANG字典	
+魇	簡	U+9B47	yam3	y	am	3	jam3	HKILANG字典	
 魈	通	U+9B48	siau1	s	iau	1	siau1	HKILANG字典	
 魉	簡	U+9B49	liong3	l	iong	3	lioŋ3	HKILANG字典	
 魋	通	U+9B4B	cui2	c	ui	2	tsʰui2	HKILANG字典	~結
@@ -11702,7 +11702,7 @@
 魒	通	U+9B52	piau1	p	iau	1	pʰiau1	HKILANG字典	
 魔	通	U+9B54	mo2	m	o	2	mo2	HKILANG字典	
 魕	通	U+9B55	gi1	g	i	1	ki1	HKILANG字典	
-魘	繁	U+9B58	yiam3	y	iam	3	jiam3	HKILANG字典	
+魘	繁	U+9B58	yam3	y	am	3	jam3	HKILANG字典	
 魙	通	U+9B59	ciam5	c	iam	5	tsʰiam5	HKILANG字典	
 魚	繁	U+9B5A	ng2		ng	2	ŋ̍2	HKILANG字典	
 魛	繁	U+9B5B	dau1	d	au	1	tau1	HKILANG字典	
@@ -11759,7 +11759,7 @@
 鰆	繁	U+9C06	cun1	c	un	1	tsʰun1	HKILANG字典	
 鰈	繁	U+9C08	tiab8	t	iab	8	tʰiap8	HKILANG字典	
 鰉	繁	U+9C09	fong2	f	ong	2	foŋ2	HKILANG字典	
-鰋	繁	U+9C0B	yien3	y	ien	3	jien3	HKILANG字典	
+鰋	繁	U+9C0B	yen3	y	en	3	jen3	HKILANG字典	
 鰍	繁	U+9C0D	ciu1	c	iu	1	tsʰiu1	HKILANG字典	
 鰒	繁	U+9C12	fug7	f	ug	7	fuk7	HKILANG字典	
 鰓	繁	U+9C13	soi1	s	oi	1	soi1	HKILANG字典	
@@ -11769,8 +11769,8 @@
 鰣	繁	U+9C23	si2	s	i	2	si2	HKILANG字典	
 鰥	繁	U+9C25	gan1	g	an	1	kan1	HKILANG字典	
 鰨	繁	U+9C28	tab7	t	ab	7	tʰap7	HKILANG字典	
-鰩	繁	U+9C29	yiau2	y	iau	2	jiau2	HKILANG字典	
-鰫	繁	U+9C2B	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+鰩	繁	U+9C29	yau2	y	au	2	jau2	HKILANG字典	
+鰫	繁	U+9C2B	yung2	y	ung	2	juŋ2	HKILANG字典	
 鰭	繁	U+9C2D	ki2	k	i	2	kʰi2	HKILANG字典	
 鰱	繁	U+9C31	lien2	l	ien	2	lien2	HKILANG字典	
 鰲	繁	U+9C32	ngau2	ng	au	2	ŋau2	HKILANG字典	
@@ -11855,7 +11855,7 @@
 鳍	簡	U+9CCD	ki2	k	i	2	kʰi2	HKILANG字典	
 鳎	簡	U+9CCE	tab7	t	ab	7	tʰap7	HKILANG字典	
 鳏	簡	U+9CCF	gan1	g	an	1	kan1	HKILANG字典	
-鳐	簡	U+9CD0	yiau2	y	iau	2	jiau2	HKILANG字典	
+鳐	簡	U+9CD0	yau2	y	au	2	jau2	HKILANG字典	
 鳒	簡	U+9CD2	giam1	g	iam	1	kiam1	HKILANG字典	
 鳔	簡	U+9CD4	piau5	p	iau	5	pʰiau5	HKILANG字典	
 鳖	簡	U+9CD6	bied7	b	ied	7	piet7	HKILANG字典	
@@ -11875,7 +11875,7 @@
 鳲	繁	U+9CF2	si1	s	i	1	si1	HKILANG字典	
 鳳	繁	U+9CF3	fung5	f	ung	5	fuŋ5	HKILANG字典	
 鳴	繁	U+9CF4	min2	m	in	2	min2	HKILANG字典	
-鳶	繁	U+9CF6	yien1	y	ien	1	jien1	HKILANG字典	
+鳶	繁	U+9CF6	yen1	y	en	1	jen1	HKILANG字典	
 鳷	繁	U+9CF7	zi1	z	i	1	tsi1	HKILANG字典	
 鳻	通	U+9CFB	fun1	f	un	1	fun1	HKILANG字典	
 鳿	通	U+9CFF	ngiug8	ng	iug	8	ŋiuk8	HKILANG字典	
@@ -11889,14 +11889,14 @@
 鴕	繁	U+9D15	to2	t	o	2	tʰo2	HKILANG字典	
 鴗	繁	U+9D17	lib8	l	ib	8	lip8	HKILANG字典	
 鴘	通	U+9D18	pien5	p	ien	5	pʰien5	HKILANG字典	
-鴛	繁	U+9D1B	yien1	y	ien	1	jien1	HKILANG字典	
+鴛	繁	U+9D1B	yen1	y	en	1	jen1	HKILANG字典	
 鴝	繁	U+9D1D	ki2	k	i	2	kʰi2	HKILANG字典	
 鴞	繁	U+9D1E	hiau1	h	iau	1	hiau1	HKILANG字典	
 鴟	繁	U+9D1F	ci1	c	i	1	tsʰi1	HKILANG字典	
 鴠	通	U+9D20	dan5	d	an	5	tan5	HKILANG字典	
 鴣	繁	U+9D23	gu1	g	u	1	ku1	HKILANG字典	
 鴥	繁	U+9D25	lud8	l	ud	8	lut8	HKILANG字典	
-鴦	繁	U+9D26	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+鴦	繁	U+9D26	yong1	y	ong	1	joŋ1	HKILANG字典	
 鴨	繁	U+9D28	ab7		ab	7	ap7	HKILANG字典	
 鴮	繁	U+9D2E	vu1	v	u	1	vu1	HKILANG字典	
 鴰	繁	U+9D30	gad7	g	ad	7	kat7	HKILANG字典	
@@ -11913,7 +11913,7 @@
 鵊	繁	U+9D4A	kiab8	k	iab	8	kʰiap8	HKILANG字典	
 鵌	通	U+9D4C	tu2	t	u	2	tʰu2	HKILANG字典	
 鵑	繁	U+9D51	gien1	g	ien	1	kien1	HKILANG字典	
-鵒	繁	U+9D52	yiug8	y	iug	8	jiuk8	HKILANG字典	
+鵒	繁	U+9D52	yug8	y	ug	8	juk8	HKILANG字典	
 鵓	繁	U+9D53	pud8	p	ud	8	pʰut8	HKILANG字典	
 鵙	通	U+9D59	ged7	g	ed	7	ket7	HKILANG字典	
 鵚	繁	U+9D5A	tug7	t	ug	7	tʰuk7	HKILANG字典	
@@ -11928,7 +11928,7 @@
 鵰	繁	U+9D70	diau1	d	iau	1	tiau1	HKILANG字典	
 鵲	繁	U+9D72	siag7	s	iag	7	siak7	HKILANG字典	
 鵴	通	U+9D74	kiug7	k	iug	7	kʰiuk7	HKILANG字典	
-鵷	繁	U+9D77	yien1	y	ien	1	jien1	HKILANG字典	
+鵷	繁	U+9D77	yen1	y	en	1	jen1	HKILANG字典	
 鵻	通	U+9D7B	zui1	z	ui	1	tsui1	HKILANG字典	
 鵽	通	U+9D7D	dod7	d	od	7	tot7	HKILANG字典	
 鶀	通	U+9D80	ki2	k	i	2	kʰi2	HKILANG字典	
@@ -11943,7 +11943,7 @@
 鶚	繁	U+9D9A	ngog8	ng	og	8	ŋok8	HKILANG字典	
 鶛	通	U+9D9B	gai1	g	ai	1	kai1	HKILANG字典	
 鶡	繁	U+9DA1	hod7	h	od	7	hot7	HKILANG字典	
-鶢	通	U+9DA2	yien1	y	ien	1	jien1	HKILANG字典	
+鶢	通	U+9DA2	yen1	y	en	1	jen1	HKILANG字典	
 鶨	通	U+9DA8	ton5	t	on	5	tʰon5	HKILANG字典	
 鶩	繁	U+9DA9	vu5	v	u	5	vu5	HKILANG字典	
 鶪	繁	U+9DAA	gied7	g	ied	7	kiet7	HKILANG字典	
@@ -11958,13 +11958,13 @@
 鶻	繁	U+9DBB	gud7	g	ud	7	kut7	HKILANG字典	
 鶼	繁	U+9DBC	giam1	g	iam	1	kiam1	HKILANG字典	
 鷁	繁	U+9DC1	yid7	y	id	7	jit7	HKILANG字典	
-鷂	繁	U+9DC2	yiau5	y	iau	5	jiau5	HKILANG字典	
+鷂	繁	U+9DC2	yau5	y	au	5	jau5	HKILANG字典	
 鷃	通	U+9DC3	an5		an	5	an5	HKILANG字典	
 鷇	通	U+9DC7	keu5	k	eu	5	kʰeu5	HKILANG字典	
 鷊	繁	U+9DCA	ngiag7	ng	iag	7	ŋiak7	HKILANG字典	
 鷏	通	U+9DCF	tien2	t	ien	2	tʰien2	HKILANG字典	
 鷓	繁	U+9DD3	za5	z	a	5	tsa5	HKILANG字典	
-鷕	通	U+9DD5	yiau5	y	iau	5	jiau5	HKILANG字典	
+鷕	通	U+9DD5	yau5	y	au	5	jau5	HKILANG字典	
 鷖	繁	U+9DD6	yi1	y	i	1	ji1	HKILANG字典	
 鷗	繁	U+9DD7	iu1		iu	1	iu1	HKILANG字典	
 鷙	繁	U+9DD9	zi5	z	i	5	tsi5	HKILANG字典	
@@ -11978,7 +11978,7 @@
 鷯	繁	U+9DEF	liau2	l	iau	2	liau2	HKILANG字典	
 鷲	繁	U+9DF2	ciu5	c	iu	5	tsʰiu5	HKILANG字典	
 鷴	繁	U+9DF4	han2	h	an	2	han2	HKILANG字典	
-鷸	繁	U+9DF8	yiud8	y	iud	8	jiut8	HKILANG字典	
+鷸	繁	U+9DF8	yud8	y	ud	8	jut8	HKILANG字典	
 鷹	繁	U+9DF9	yin1	y	in	1	jin1	HKILANG字典	
 鷺	繁	U+9DFA	lu5	l	u	5	lu5	HKILANG字典	
 鷽	繁	U+9DFD	hog8	h	og	8	hok8	HKILANG字典	
@@ -12001,7 +12001,7 @@
 鸟	簡	U+9E1F	ngiau3	ng	iau	3	ŋiau3	HKILANG字典	~巢
 鸠	簡	U+9E20	giu1	g	iu	1	kiu1	HKILANG字典	
 鸡	簡	U+9E21	gai1	g	ai	1	kai1	HKILANG字典	
-鸢	簡	U+9E22	yien1	y	ien	1	jien1	HKILANG字典	
+鸢	簡	U+9E22	yen1	y	en	1	jen1	HKILANG字典	
 鸣	簡	U+9E23	min2	m	in	2	min2	HKILANG字典	
 鸤	簡	U+9E24	si1	s	i	1	si1	HKILANG字典	
 鸥	簡	U+9E25	iu1		iu	1	iu1	HKILANG字典	
@@ -12014,11 +12014,11 @@
 鸬	簡	U+9E2C	lu2	l	u	2	lu2	HKILANG字典	
 鸭	簡	U+9E2D	ab7		ab	7	ap7	HKILANG字典	
 鸮	簡	U+9E2E	hiau1	h	iau	1	hiau1	HKILANG字典	
-鸯	簡	U+9E2F	yiong1	y	iong	1	jioŋ1	HKILANG字典	
+鸯	簡	U+9E2F	yong1	y	ong	1	joŋ1	HKILANG字典	
 鸰	簡	U+9E30	lin2	l	in	2	lin2	HKILANG字典	
 鸱	簡	U+9E31	ci1	c	i	1	tsʰi1	HKILANG字典	
 鸲	簡	U+9E32	ki2	k	i	2	kʰi2	HKILANG字典	
-鸳	簡	U+9E33	yien1	y	ien	1	jien1	HKILANG字典	
+鸳	簡	U+9E33	yen1	y	en	1	jen1	HKILANG字典	
 鸴	簡	U+9E34	hog8	h	og	8	hok8	HKILANG字典	
 鸵	簡	U+9E35	to2	t	o	2	tʰo2	HKILANG字典	
 鸶	簡	U+9E36	su1	s	u	1	su1	HKILANG字典	
@@ -12035,7 +12035,7 @@
 鹄	簡	U+9E44	fug7	f	ug	7	fuk7	HKILANG字典	鴻~（鳥名）
 鹄	簡	U+9E44	gug7	g	ug	7	kuk7	HKILANG字典	中~
 鹅	簡	U+9E45	ngo2	ng	o	2	ŋo2	HKILANG字典	
-鹆	簡	U+9E46	yiug8	y	iug	8	jiuk8	HKILANG字典	
+鹆	簡	U+9E46	yug8	y	ug	8	juk8	HKILANG字典	
 鹇	簡	U+9E47	han2	h	an	2	han2	HKILANG字典	
 鹈	簡	U+9E48	ti2	t	i	2	tʰi2	HKILANG字典	
 鹉	簡	U+9E49	vu1	v	u	1	vu1	HKILANG字典	
@@ -12045,7 +12045,7 @@
 鹏	簡	U+9E4F	pen2	p	en	2	pʰen2	HKILANG字典	
 鹑	簡	U+9E51	cun1	c	un	1	tsʰun1	HKILANG字典	
 鹒	簡	U+9E52	gang1	g	ang	1	kaŋ1	HKILANG字典	
-鹓	簡	U+9E53	yien1	y	ien	1	jien1	HKILANG字典	
+鹓	簡	U+9E53	yen1	y	en	1	jen1	HKILANG字典	
 鹔	簡	U+9E54	sug7	s	ug	7	suk7	HKILANG字典	
 鹕	簡	U+9E55	fu2	f	u	2	fu2	HKILANG字典	
 鹖	簡	U+9E56	hod7	h	od	7	hot7	HKILANG字典	
@@ -12054,7 +12054,7 @@
 鹙	簡	U+9E59	ciu1	c	iu	1	tsʰiu1	HKILANG字典	
 鹜	簡	U+9E5C	vu5	v	u	5	vu5	HKILANG字典	
 鹝	簡	U+9E5D	ngiag7	ng	iag	7	ŋiak7	HKILANG字典	
-鹞	簡	U+9E5E	yiau5	y	iau	5	jiau5	HKILANG字典	
+鹞	簡	U+9E5E	yau5	y	au	5	jau5	HKILANG字典	
 鹠	簡	U+9E60	liu2	l	iu	2	liu2	HKILANG字典	
 鹡	簡	U+9E61	zid7	z	id	7	tsit7	HKILANG字典	
 鹢	簡	U+9E62	yid7	y	id	7	jit7	HKILANG字典	
@@ -12067,7 +12067,7 @@
 鹩	簡	U+9E69	liau2	l	iau	2	liau2	HKILANG字典	
 鹪	簡	U+9E6A	ziau1	z	iau	1	tsiau1	HKILANG字典	
 鹫	簡	U+9E6B	ciu5	c	iu	5	tsʰiu5	HKILANG字典	
-鹬	簡	U+9E6C	yiud8	y	iud	8	jiut8	HKILANG字典	
+鹬	簡	U+9E6C	yud8	y	ud	8	jut8	HKILANG字典	
 鹭	簡	U+9E6D	lu5	l	u	5	lu5	HKILANG字典	
 鹯	簡	U+9E6F	zien1	z	ien	1	tsien1	HKILANG字典	
 鹰	簡	U+9E70	yin1	y	in	1	jin1	HKILANG字典	
@@ -12077,7 +12077,7 @@
 鹹	繁	U+9E79	ham2	h	am	2	ham2	HKILANG字典	
 鹺	繁	U+9E7A	co2	c	o	2	tsʰo2	HKILANG字典	
 鹼	繁	U+9E7C	gan3	g	an	3	kan3	HKILANG字典	
-鹽	繁	U+9E7D	yiam2	y	iam	2	jiam2	HKILANG字典	
+鹽	繁	U+9E7D	yam2	y	am	2	jam2	HKILANG字典	
 鹾	簡	U+9E7E	co2	c	o	2	tsʰo2	HKILANG字典	
 鹿	通	U+9E7F	lug8	l	ug	8	luk8	HKILANG字典	
 麀	通	U+9E80	yiu2	y	iu	2	jiu2	HKILANG字典	
@@ -12110,7 +12110,7 @@
 麸	簡	U+9EB8	fu1	f	u	1	fu1	HKILANG字典	
 麻	通	U+9EBB	ma2	m	a	2	ma2	HKILANG字典	
 麼	繁	U+9EBC	mo1	m	o	1	mo1	HKILANG字典	
-麼	繁	U+9EBC	yiau1	y	iau	1	jiau1	HKILANG字典	
+麼	繁	U+9EBC	yau1	y	au	1	jau1	HKILANG字典	
 麾	通	U+9EBE	fui1	f	ui	1	fui1	HKILANG字典	
 黂	通	U+9EC2	fun2	f	un	2	fun2	HKILANG字典	
 黃	繁	U+9EC3	vong2	v	ong	2	voŋ2	HKILANG字典	
@@ -12131,7 +12131,7 @@
 點	繁	U+9EDE	diam3	d	iam	3	tiam3	HKILANG字典	
 黟	通	U+9EDF	yi2	y	i	2	ji2	HKILANG字典	
 黠	通	U+9EE0	gied7	g	ied	7	kiet7	HKILANG字典	
-黡	簡	U+9EE1	yiam3	y	iam	3	jiam3	HKILANG字典	
+黡	簡	U+9EE1	yam3	y	am	3	jam3	HKILANG字典	
 黥	通	U+9EE5	gin1	g	in	1	kin1	HKILANG字典	
 黦	通	U+9EE6	vud7	v	ud	7	vut7	HKILANG字典	
 黧	通	U+9EE7	li2	l	i	2	li2	HKILANG字典	
@@ -12144,7 +12144,7 @@
 黲	繁	U+9EF2	cam3	c	am	3	tsʰam3	HKILANG字典	
 黴	繁	U+9EF4	mi2	m	i	2	mi2	HKILANG字典	
 黴	繁	U+9EF4	moi1	m	oi	1	moi1	HKILANG字典	
-黶	繁	U+9EF6	yiam3	y	iam	3	jiam3	HKILANG字典	
+黶	繁	U+9EF6	yam3	y	am	3	jam3	HKILANG字典	
 黷	繁	U+9EF7	tug8	t	ug	8	tʰuk8	HKILANG字典	
 黹	通	U+9EF9	zi3	z	i	3	tsi3	HKILANG字典	
 黺	通	U+9EFA	fun3	f	un	3	fun3	HKILANG字典	
@@ -12165,7 +12165,7 @@
 鼓	通	U+9F13	gu3	g	u	3	ku3	HKILANG字典	
 鼕	繁	U+9F15	tung2	t	ung	2	tʰuŋ2	HKILANG字典	
 鼖	通	U+9F16	fun2	f	un	2	fun2	HKILANG字典	
-鼘	通	U+9F18	yien1	y	ien	1	jien1	HKILANG字典	
+鼘	通	U+9F18	yen1	y	en	1	jen1	HKILANG字典	
 鼙	通	U+9F19	pi2	p	i	2	pʰi2	HKILANG字典	
 鼛	通	U+9F1B	gau1	g	au	1	kau1	HKILANG字典	
 鼞	通	U+9F1E	tong2	t	ong	2	tʰoŋ2	HKILANG字典	
@@ -12178,10 +12178,10 @@
 鼬	通	U+9F2C	yiu5	y	iu	5	jiu5	HKILANG字典	
 鼯	通	U+9F2F	ng2		ng	2	ŋ̍2	HKILANG字典	
 鼲	通	U+9F32	fun2	f	un	2	fun2	HKILANG字典	
-鼴	繁	U+9F34	yien3	y	ien	3	jien3	HKILANG字典	
+鼴	繁	U+9F34	yen3	y	en	3	jen3	HKILANG字典	
 鼵	通	U+9F35	tud8	t	ud	8	tʰut8	HKILANG字典	
 鼷	通	U+9F37	hi1	h	i	1	hi1	HKILANG字典	
-鼹	簡	U+9F39	yien3	y	ien	3	jien3	HKILANG字典	
+鼹	簡	U+9F39	yen3	y	en	3	jen3	HKILANG字典	
 鼻	通	U+9F3B	pi5	p	i	5	pʰi5	HKILANG字典	
 鼾	通	U+9F3E	hon2	h	on	2	hon2	HKILANG字典	
 齁	通	U+9F41	geu1	g	eu	1	keu1	HKILANG字典	
@@ -12245,7 +12245,7 @@
 龛	簡	U+9F9B	kam1	k	am	1	kʰam1	HKILANG字典	
 龜	繁	U+9F9C	gui1	g	ui	1	kui1	HKILANG字典	
 龟	簡	U+9F9F	gui1	g	ui	1	kui1	HKILANG字典	
-龠	通	U+9FA0	yiog7	y	iog	7	jiok7	HKILANG字典	
+龠	通	U+9FA0	yog7	y	og	7	jok7	HKILANG字典	
 龢	通	U+9FA2	fo2	f	o	2	fo2	HKILANG字典	
 𠇹	簡	U+201F9	gang5	g	ang	5	kaŋ5	HKILANG字典	
 𠋆	簡	U+202C6	cin5	c	in	5	tsʰin5	HKILANG字典	
@@ -12370,7 +12370,7 @@
 𫑡	簡	U+2B461	mang2	m	ang	2	maŋ2	HKILANG字典	
 𫓧	簡	U+2B4E7	fu1	f	u	1	fu1	HKILANG字典	
 𫓩	簡	U+2B4E9	cung2	c	ung	2	tsʰuŋ2	HKILANG字典	
-𫓪	簡	U+2B4EA	yien2	y	ien	2	jien2	HKILANG字典	
+𫓪	簡	U+2B4EA	yen2	y	en	2	jen2	HKILANG字典	
 𫓬	簡	U+2B4EC	zab7	z	ab	7	tsap7	HKILANG字典	
 𫓹	簡	U+2B4F9	gi1	g	i	1	ki1	HKILANG字典	
 𫔂	簡	U+2B502	ti2	t	i	2	tʰi2	HKILANG字典	
@@ -12405,8 +12405,8 @@
 𫚑	簡	U+2B691	bid7	b	id	7	pit7	HKILANG字典	
 𫚖	簡	U+2B696	ci3	c	i	3	tsʰi3	HKILANG字典	
 𫚙	簡	U+2B699	pu2	p	u	2	pʰu2	HKILANG字典	
-𫚢	簡	U+2B6A2	yien3	y	ien	3	jien3	HKILANG字典	
-𫚦	簡	U+2B6A6	yiung2	y	iung	2	jiuŋ2	HKILANG字典	
+𫚢	簡	U+2B6A2	yen3	y	en	3	jen3	HKILANG字典	
+𫚦	簡	U+2B6A6	yung2	y	ung	2	juŋ2	HKILANG字典	
 𫚧	簡	U+2B6A7	ciu2	c	iu	2	tsʰiu2	HKILANG字典	
 𫛛	簡	U+2B6DB	zi1	z	i	1	tsi1	HKILANG字典	
 𫛞	簡	U+2B6DE	gied7	g	ied	7	kiet7	HKILANG字典	
@@ -12444,18 +12444,18 @@
 𬘓	簡	U+2C613	sun2	s	un	2	sun2	HKILANG字典	
 𬘘	簡	U+2C618	dam3	d	am	3	tam3	HKILANG字典	
 𬘡	簡	U+2C621	yin1	y	in	1	jin1	HKILANG字典	
-𬘩	簡	U+2C629	yien2	y	ien	2	jien2	HKILANG字典	
+𬘩	簡	U+2C629	yen2	y	en	2	jen2	HKILANG字典	
 𬘫	簡	U+2C62B	fan2	f	an	2	fan2	HKILANG字典	
 𬘬	簡	U+2C62C	cien5	c	ien	5	tsʰien5	HKILANG字典	（青赤色）
 𬘬	簡	U+2C62C	zen1	z	en	1	tsen1	HKILANG字典	（屈曲）
 𬘭	簡	U+2C62D	cim1	c	im	1	tsʰim1	HKILANG字典	
-𬙂	簡	U+2C642	yien5	y	ien	5	jien5	HKILANG字典	
+𬙂	簡	U+2C642	yen5	y	en	5	jen5	HKILANG字典	
 𬙊	簡	U+2C64A	med8	m	ed	8	met8	HKILANG字典	
 𬙋	簡	U+2C64B	siong1	s	iong	1	sioŋ1	HKILANG字典	
 𬟽	簡	U+2C7FD	dung5	d	ung	5	tuŋ5	HKILANG字典	
 𬣙	簡	U+2C8D9	hi1	h	i	1	hi1	HKILANG字典	
 𬣡	簡	U+2C8E1	cien5	c	ien	5	tsʰien5	HKILANG字典	
-𬤇	簡	U+2C907	yien1	y	ien	1	jien1	HKILANG字典	
+𬤇	簡	U+2C907	yen1	y	en	1	jen1	HKILANG字典	
 𬤊	簡	U+2C90A	si5	s	i	5	si5	HKILANG字典	
 𬤝	簡	U+2C91D	fui5	f	ui	5	fui5	HKILANG字典	
 𬨂	簡	U+2CA02	ki2	k	i	2	kʰi2	HKILANG字典	
@@ -12470,7 +12470,7 @@
 𬭚	簡	U+2CB5A	sun2	s	un	2	sun2	HKILANG字典	錞于（樂器）
 𬭤	簡	U+2CB64	heu2	h	eu	2	heu2	HKILANG字典	
 𬭭	簡	U+2CB6D	cid7	c	id	7	tsʰit7	HKILANG字典	
-𬮱	簡	U+2CBB1	yien1	y	ien	1	jien1	HKILANG字典	
+𬮱	簡	U+2CBB1	yen1	y	en	1	jen1	HKILANG字典	
 𬯀	簡	U+2CBC0	zi1	z	i	1	tsi1	HKILANG字典	
 𬳵	簡	U+2CCF5	pi1	p	i	1	pʰi1	HKILANG字典	
 𬳿	簡	U+2CCFF	tu2	t	u	2	tʰu2	HKILANG字典	
