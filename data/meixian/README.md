@@ -6,7 +6,7 @@
 
 - **六調**：1 陰平 44、2 陽平 11、3 上聲 31、4 去聲 52、5 陰入 1、6 陽入 5；本表按調類換算為 1、2、3、5、7、8。
 - **聲母 18**（含零聲母）：`b p m f v / d t n l / g k ng h / z c s`；母本尖音 `ji-/qi-/xi-`（`[tsi-/tsʰi-/si-]`）依臺灣《客家語拼音方案》寫 `zi-/ci-/si-`；隔音符號 `y-` 還原為零聲母 `i-`。
-- **韻母 71**，另含成音節鼻音 `m`（`[m̩]`）、`n`（`[n̩]`）：`z c s` 後舌尖元音 `[ɿ]` 寫 `ii`（資 `zii1`）；`[ɛ]`（原書 `ê` 系列）寫 `e`，`[ə]`（原書 `e` 系列 `em/en/eb/ed` 四韻）依方案寫 `er`（`erm/ern/erb/erd`），與 `[ɛ]` 分立（砧 `zem1` vs 針 `zerm1`、北 `bed7` vs 質 `zerd7`）。
+- **韻母 71**，另含成音節鼻音 `m`（`[m̩]`）、`n`（`[n̩]`）：`z c s` 後舌尖元音 `[ɿ]` 寫 `ii`（資 `zii1`）；`[ɛ]`（原書 `ê` 系列）寫 `e`，`[ə]`（原書 `e` 系列 `em/en/eb/ed` 四韻，僅拼 `z c s`）依臺灣客拼四縣腔習慣寫 `ii`（`iim/iin/iib/iid`），與 `[ɛ]` 分立（砧 `zem1` vs 針 `ziim1`、北 `bed7` vs 質 `ziid7`）。
 - **音拼雙核**：每條同時比對母本梅縣拼音與方括號 `[IPA]`，校正極少數排印誤植（如 `zi/ji` 混排、入聲誤標舒聲調）。
 - `來源` 兩個取值：`單字詞條`（正文單字目為主）、`詞條`（多字詞條逐位對齊）。
 - `註釋`：多音字每讀附例詞（`~` 代本字），取自單字條例詞與對齊多字詞條；無例詞者摘簡要辨義。
@@ -18,8 +18,8 @@
 - **聲母（17，含零聲母）**：b p m f v　d t n l　g k ng h　z c s　∅
 - **韻母（71）**
   - 陰聲：a e i ii o u ai au eu ia ie io iu oi ua ui uo iai iau uai
-  - 陽聲：am an ang em en erm ern im in on ong un ung iam ian iang ien ion iong iun iung uan uang uon uong
-  - 入聲：ab ad ag eb ed erb erd ib id od og ud ug iab iad iag ied iog iug uad uag ued uid uog
+  - 陽聲：am an ang em en im in on ong un ung iam ian iang ien iim iin ion iong iun iung uan uang uon uong
+  - 入聲：ab ad ag eb ed ib id od og ud ug iab iad iag ied iib iid iog iug uad uag ued uid uog
   - 聲化：m n
 
 **聲調**（六調）
