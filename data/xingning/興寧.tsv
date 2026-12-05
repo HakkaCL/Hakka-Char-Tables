@@ -2,6 +2,7 @@
 㐒	通	U+3412	zha1	zh	a	1	tʂa1	同音字表	
 㖤	通	U+35A4	hang3	h	ang	3	haŋ3	同音字表	虎聲
 㗇	通	U+35C7	ha1	h	a	1	ha1	同音字表	
+㘃	通	U+3603	nia5	n	ia	5	nia5	同音字表	~佢、~杈
 㜺	通	U+373A	zan3	z	an	3	tsan3	單字詞條	
 㞗	通	U+3797	dud8	d	ud	8	tut8	同音字表	俗稱性交的動作
 㞘	通	U+3798	dug7	d	ug	7	tuk7	同音字表	底部
@@ -368,7 +369,6 @@
 倒	通	U+5012	dau3	d	au	3	tau3	同音字表	~來、~瓤
 倒	通	U+5012	dau5	d	au	5	tau5	同音字表	~捽、~角
 倔	通	U+5014	kid7	k	id	7	kʰit7	同音字表	
-倕	通	U+5015	nia1	n	ia	1	nia1	單字詞條	
 倘	通	U+5018	tong3	t	ong	3	tʰɔŋ3	同音字表	
 倚	通	U+501A	rhii3	rh	ii	3	ʐʅ3	同音字表	
 倜	通	U+501C	cia1	c	ia	1	tsʰia1	同音字表	~里
@@ -1226,7 +1226,6 @@
 喊	通	U+558A	hang5	h	ang	5	haŋ5	同音字表	
 喍	通	U+558D	co5	c	o	5	tsʰɔ5	單字詞條	
 喏	通	U+558F	nog7	n	og	7	nɔk7	同音字表	
-喑	通	U+5591	iong1		iong	1	iɔŋ1	單字詞條	
 喒	通	U+5592	gud8	g	ud	8	kut8	單字詞條	
 喔	通	U+5594	o1		o	1	ɔ1	同音字表	嘆詞
 喔	通	U+5594	vog7	v	og	7	vɔk7	同音字表	
@@ -1253,7 +1252,6 @@
 嚳	繁	U+56B3	kug7	k	ug	7	kʰuk7	同音字表	
 喾	簡	U+55BE	kug7	k	ug	7	kʰuk7	同音字表	
 嗄	通	U+55C4	sa1	s	a	1	sa1	同音字表	嗓音嘶啞
-嗌	通	U+55CC	nia5	n	ia	5	nia5	同音字表	~佢、~權
 嗍	通	U+55CD	sog7	s	og	7	sɔk7	同音字表	
 嗐	通	U+55D0	hoi5	h	oi	5	hɔi5	同音字表	
 嗒	通	U+55D2	dag7	d	ag	7	tak7	同音字表	
@@ -5025,7 +5023,7 @@
 碴	通	U+78B4	za1	z	a	1	tsa1	同音字表	
 碹	通	U+78B9	son2	s	on	2	sɔn2	同音字表	
 磁	通	U+78C1	cii2	c	ii	2	tsʰɿ2	同音字表	
-磅	通	U+78C5	bong5	b	ong	5	pɔŋ5	同音字表	嗑~、嗑~古
+磅	通	U+78C5	bong5	b	ong	5	pɔŋ5	同音字表	嗌~、嗌~古
 磅	通	U+78C5	pong2	p	ong	2	pʰɔŋ2	同音字表	
 磊	通	U+78CA	lui3	l	ui	3	lui3	同音字表	
 磋	通	U+78CB	co1	c	o	1	tsʰɔ1	同音字表	
@@ -5839,7 +5837,7 @@
 骯	繁	U+9AAF	vo2	v	o	2	vɔ2	同音字表	
 肮	簡	U+80AE	ong1		ong	1	ɔŋ1	同音字表	~牙里
 肮	簡	U+80AE	vo2	v	o	2	vɔ2	同音字表	
-肯	通	U+80AF	hien3	h	ien	3	hien3	同音字表	白讀；倕~、你~去
+肯	通	U+80AF	hien3	h	ien	3	hien3	同音字表	白讀；𠊎~、你~去
 肯	通	U+80AF	kien3	k	ien	3	kʰien3	同音字表	文讀
 肯	通	U+80AF	ngien3	ng	ien	3	ŋien3	同音字表	
 育	通	U+80B2	rhug7	rh	ug	7	ʐuk7	同音字表	
@@ -9112,4 +9110,6 @@
 龜	繁	U+9F9C	gui1	g	ui	1	kui1	同音字表	
 龟	簡	U+9F9F	gui1	g	ui	1	kui1	同音字表	
 龠	通	U+9FA0	rhog7	rh	og	7	ʐɔk7	同音字表	
+𠊎	通	U+2028E	ngai2	ng	ai	2	ŋai2	單字詞條	
+𡂫	通	U+210AB	pung1	p	ung	1	pʰuŋ1	單字詞條	
 𢬿	通	U+22B3F	gang3	g	ang	3	kaŋ3	單字詞條	

@@ -1,7 +1,12 @@
 #字	字形	UCODE	客拼	聲母	韻母	聲調	音標	來源	註釋
 㘭	通	U+362D	o1		o	1	ɔ1	單字詞條	
+㚢	通	U+36A2	n2		n	2	n̩2	單字詞條	~兜人、~等人
+㚢	通	U+36A2	ngi2	ng	i	2	ŋi2	單字詞條	~個、~兜人
+㚢	通	U+36A2	ngia1	ng	ia	1	ŋia1	詞條	~個
+㚢	通	U+36A2	ngie1	ng	ie	1	ŋiɛ1	詞條	~個
 㞘	通	U+3798	dug7	d	ug	7	tuk7	詞條	
 㧙	通	U+39D9	bid7	b	id	7	pit7	詞條	
+㨀	通	U+3A00	bin3	b	in	3	pin3	單字詞條	
 㶬	通	U+3DAC	nad7	n	ad	7	nat7	單字詞條	
 䌰	繁	U+4330	nag7	n	ag	7	nak7	單字詞條	
 𦈙	簡	U+26219	nag7	n	ag	7	nak7	單字詞條	
@@ -171,9 +176,9 @@
 侷	繁	U+4FB7	giug8	g	iug	8	kiuk8	單字詞條	
 局	簡	U+5C40	giug8	g	iug	8	kiuk8	單字詞條	
 便	通	U+4FBF	pien5	p	ien	5	pʰiɛn5	單字詞條	
-係	繁	U+4FC2	he5	h	e	5	hɛ5	單字詞條	倕~客家人、攸~唔舒服
+係	繁	U+4FC2	he5	h	e	5	hɛ5	單字詞條	㚢~唔舒服、㚢~廣府人
 係	繁	U+4FC2	me5	m	e	5	mɛ5	詞條	係唔~
-系	簡	U+7CFB	he5	h	e	5	hɛ5	單字詞條	倕~客家人、攸~唔舒服
+系	簡	U+7CFB	he5	h	e	5	hɛ5	單字詞條	㚢~唔舒服、㚢~廣府人
 系	簡	U+7CFB	me5	m	e	5	mɛ5	詞條	係唔~
 俐	通	U+4FD0	li5	l	i	5	li5	詞條	
 俗	通	U+4FD7	siug8	s	iug	8	siuk8	詞條	
@@ -188,8 +193,6 @@
 修	通	U+4FEE	siu1	s	iu	1	siu1	詞條	
 倒	通	U+5012	dau3	d	au	3	tau3	單字詞條	~味、~樵
 倒	通	U+5012	dau5	d	au	5	tau5	詞條	~找、~捋
-倕	通	U+5015	nga1	ng	a	1	ŋa1	詞條	~個
-倕	通	U+5015	ngai2	ng	ai	2	ŋai2	單字詞條	~係客家人、~個
 倚	通	U+501A	i3		i	3	i3	詞條	
 借	通	U+501F	zia5	z	ia	5	tsia5	詞條	
 倩	通	U+5029	ziang1	z	iang	1	tsiaŋ1	單字詞條	
@@ -660,8 +663,8 @@
 啰	簡	U+5570	lo1	l	o	1	lɔ1	詞條	苞~、驚~~
 啰	簡	U+5570	lo2	l	o	2	lɔ2	詞條	~□
 啰	簡	U+5570	lo5	l	o	5	lɔ5	詞條	絮哩唆~
-啱	通	U+5571	ngam1	ng	am	1	ŋam1	單字詞條	倕着唔~、倕覺得好~
-啱	通	U+5571	ngam2	ng	am	2	ŋam2	詞條	~噆、~~啱啱
+啱	通	U+5571	ngam1	ng	am	1	ŋam1	單字詞條	𠊎着唔~、𠊎覺得好~
+啱	通	U+5571	ngam2	ng	am	2	ŋam2	詞條	~嚵、~~啱啱
 啱	通	U+5571	ngam5	ng	am	5	ŋam5	詞條	啱~家娘、啱啱~~
 啵	通	U+5575	bo2	b	o	2	pɔ2	詞條	淰~~
 啵	通	U+5575	bo5	b	o	5	pɔ5	詞條	大~~
@@ -737,7 +740,6 @@
 噁	繁	U+5641	og8		og	8	ɔk8	單字詞條	看~得出麼
 恶	簡	U+6076	og8		og	8	ɔk8	單字詞條	看~得出麼
 噃	通	U+5643	bo5	b	o	5	pɔ5	詞條	
-噆	通	U+5646	cam2	c	am	2	tsʰam2	詞條	
 噌	通	U+564C	cen1	c	en	1	tsʰɛn1	單字詞條	
 噍	通	U+564D	ciau5	c	iau	5	tsʰiau5	單字詞條	~脷欸、~舌頭
 噍	通	U+564D	ziau2	z	iau	2	tsiau2	詞條	咭咭~~
@@ -759,6 +761,7 @@
 嚊	通	U+568A	pi5	p	i	5	pʰi5	單字詞條	
 嚓	通	U+5693	cad7	c	ad	7	tsʰat7	詞條	
 嚗	通	U+5697	pau5	p	au	5	pʰau5	單字詞條	
+嚵	通	U+56B5	cam2	c	am	2	tsʰam2	詞條	
 嚶	繁	U+56B6	ang1		ang	1	aŋ1	詞條	
 嘤	簡	U+5624	ang1		ang	1	aŋ1	詞條	
 嚷	通	U+56B7	nong1	n	ong	1	nɔŋ1	詞條	
@@ -794,7 +797,7 @@
 壞	繁	U+58DE	fai5	f	ai	5	fai5	詞條	
 坏	簡	U+574F	fai5	f	ai	5	fai5	詞條	
 坐	通	U+5750	co1	c	o	1	tsʰɔ1	詞條	~嫽、~桌
-坐	通	U+5750	co5	c	o	5	tsʰɔ5	單字詞條	攸~奈份、~一望二
+坐	通	U+5750	co5	c	o	5	tsʰɔ5	單字詞條	㚢~奈份、~一望二
 坑	通	U+5751	hang1	h	ang	1	haŋ1	詞條	
 壢	繁	U+58E2	lag8	l	ag	8	lak8	詞條	
 坜	簡	U+575C	lag8	l	ag	8	lak8	詞條	
@@ -925,7 +928,6 @@
 嫩	通	U+5AE9	nun5	n	un	5	nun5	單字詞條	
 嫲	通	U+5AF2	ma2	m	a	2	ma2	詞條	
 嫽	通	U+5AFD	liau5	l	iau	5	liau5	詞條	
-嬚	通	U+5B1A	giung5	g	iung	5	kiuŋ5	單字詞條	
 嬲	通	U+5B32	liau5	l	iau	5	liau5	單字詞條	
 嬤	繁	U+5B24	ma2	m	a	2	ma2	詞條	
 嬷	簡	U+5B37	ma2	m	a	2	ma2	詞條	
@@ -1487,7 +1489,7 @@
 搦	通	U+6426	nag8	n	ag	8	nak8	單字詞條	
 搬	通	U+642C	ban1	b	an	1	pan1	詞條	
 搭	通	U+642D	dab7	d	ab	7	tap7	單字詞條	~信、~碓
-搭	通	U+642D	ngia2	ng	ia	2	ŋia2	單字詞條	倕~唔起
+搭	通	U+642D	ngia2	ng	ia	2	ŋia2	單字詞條	𠊎~唔起
 搵	繁	U+6435	iag8		iag	8	iak8	單字詞條	~水欸
 揾	簡	U+63FE	vun5	v	un	5	vun5	單字詞條	~浴、牛~湖
 揾	簡	U+63FE	iag8		iag	8	iak8	單字詞條	~水欸
@@ -1502,8 +1504,6 @@
 摆	簡	U+6446	bai3	b	ai	3	pai3	單字詞條	
 搖	繁	U+6416	iau2		iau	2	iau2	詞條	
 摇	簡	U+6447	iau2		iau	2	iau2	詞條	
-擯	繁	U+64EF	bin3	b	in	3	pin3	單字詞條	
-摈	簡	U+6448	bin3	b	in	3	pin3	單字詞條	
 攤	繁	U+6524	tan1	t	an	1	tʰan1	詞條	
 摊	簡	U+644A	tan1	t	an	1	tʰan1	詞條	
 摋	繁	U+644B	mag8	m	ag	8	mak8	單字詞條	~懵、~~風
@@ -1513,7 +1513,7 @@
 摕	通	U+6455	tiab8	t	iab	8	tʰiap8	單字詞條	
 摗	通	U+6457	ie5		ie	5	iɛ5	單字詞條	
 摝	通	U+645D	lud7	l	ud	7	lut7	詞條	烏~~
-摝	通	U+645D	lug7	l	ug	7	luk7	單字詞條	莫~倕好麼、~屎棍
+摝	通	U+645D	lug7	l	ug	7	luk7	單字詞條	莫~𠊎好麼、~屎棍
 摵	通	U+6475	iad8		iad	8	iat8	單字詞條	用力搬動
 摵	通	U+6475	zi5	z	i	5	tsi5	單字詞條	抓胳肢窩撓癢
 摸	通	U+6478	mia1	m	ia	1	mia1	單字詞條	~門唔倒、目屎嗟~
@@ -1524,7 +1524,7 @@
 摿	通	U+647F	siu3	s	iu	3	siu3	單字詞條	
 撂	通	U+6482	la5	l	a	5	la5	詞條	
 撅	通	U+6485	kiad8	k	iad	8	kʰiat8	詞條	~羹
-撅	通	U+6485	nun3	n	un	3	nun3	單字詞條	同倕~緊來
+撅	通	U+6485	nun3	n	un	3	nun3	單字詞條	同𠊎~緊來
 撇	通	U+6487	ped7	p	ed	7	pʰɛt7	單字詞條	
 撐	繁	U+6490	cang5	c	ang	5	tsʰaŋ5	單字詞條	
 撑	簡	U+6491	cang5	c	ang	5	tsʰaŋ5	單字詞條	
@@ -1568,10 +1568,6 @@
 攮	通	U+652E	nang5	n	ang	5	naŋ5	單字詞條	
 支	通	U+652F	gi1	g	i	1	ki1	詞條	
 收	通	U+6536	su1	s	u	1	su1	詞條	
-攸	通	U+6538	n2		n	2	n̩2	單字詞條	~兜人、~等人
-攸	通	U+6538	ngi2	ng	i	2	ŋi2	單字詞條	~個、~兜人
-攸	通	U+6538	ngia1	ng	ia	1	ŋia1	詞條	~個
-攸	通	U+6538	ngie1	ng	ie	1	ŋiɛ1	詞條	~個
 改	通	U+6539	goi3	g	oi	3	kɔi3	單字詞條	
 放	通	U+653E	biong5	b	iong	5	piɔŋ5	單字詞條	~假、~債
 放	通	U+653E	pong5	p	ong	5	pʰɔŋ5	詞條	~大、~大鏡
@@ -1683,10 +1679,10 @@
 朒	通	U+6712	nug8	n	ug	8	nuk8	詞條	
 朗	通	U+6717	long5	l	ong	5	lɔŋ5	詞條	
 朘	通	U+6718	zoi1	z	oi	1	tsɔi1	詞條	
-望	通	U+671B	mong5	m	ong	5	mɔŋ5	單字詞條	倕~撇咹久、吊~
+望	通	U+671B	mong5	m	ong	5	mɔŋ5	單字詞條	𠊎~撇咹久、吊~
 望	通	U+671B	vong5	v	ong	5	vɔŋ5	詞條	人~欸
 朝	通	U+671D	cau2	c	au	2	tsʰau2	詞條	一~天子一~臣
-朝	通	U+671D	zau1	z	au	1	tsau1	單字詞條	攸食欸~麼、~晨
+朝	通	U+671D	zau1	z	au	1	tsau1	單字詞條	㚢食欸~麼、~晨
 木	通	U+6728	mug7	m	ug	7	muk7	詞條	
 末	通	U+672B	mad8	m	ad	8	mat8	單字詞條	
 本	通	U+672C	bun3	b	un	3	pun3	詞條	
@@ -1846,7 +1842,7 @@
 歙	通	U+6B59	hib7	h	ib	7	hip7	單字詞條	
 止	通	U+6B62	zii3	z	ii	3	tsɿ3	詞條	
 正	通	U+6B63	zang1	z	ang	1	tsaŋ1	詞條	~月半、~月松
-正	通	U+6B63	zang5	z	ang	5	tsaŋ5	單字詞條	攸行得~、~氣
+正	通	U+6B63	zang5	z	ang	5	tsaŋ5	單字詞條	㚢行得~、~氣
 正	通	U+6B63	ziin5	z	iin	5	tsən5	詞條	公~
 步	通	U+6B65	pu5	p	u	5	pʰu5	詞條	
 歪	通	U+6B6A	vai1	v	ai	1	vai1	單字詞條	
@@ -2101,8 +2097,6 @@
 焗	通	U+7117	gug8	g	ug	8	kuk8	單字詞條	吤幾日好~、等佢~下添
 焦	通	U+7126	ziau1	z	iau	1	tsiau1	詞條	
 然	通	U+7136	ian2		ian	2	ian2	詞條	
-煉	繁	U+7149	lad7	l	ad	7	lat7	詞條	
-炼	簡	U+70BC	lad7	l	ad	7	lat7	詞條	
 煎	通	U+714E	zien1	z	ien	1	tsiɛn1	詞條	
 煞	通	U+715E	sad7	s	ad	7	sat7	詞條	
 煠	通	U+7160	sab8	s	ab	8	sap8	單字詞條	
@@ -2117,7 +2111,7 @@
 燂	通	U+71C2	tam2	t	am	2	tʰam2	單字詞條	
 燕	通	U+71D5	ian5		ian	5	ian5	詞條	
 燠	通	U+71E0	lad7	l	ad	7	lat7	詞條	
-燣	通	U+71E3	lad7	l	ad	7	lat7	單字詞條	
+燣	通	U+71E3	lad7	l	ad	7	lat7	詞條	
 燥	通	U+71E5	zau1	z	au	1	tsau1	單字詞條	~蔫蔫、~樵熱火
 燥	通	U+71E5	zau5	z	au	5	tsau5	詞條	噢~
 燶	繁	U+71F6	lad7	l	ad	7	lat7	詞條	
@@ -2229,7 +2223,6 @@
 疤	通	U+75A4	ba1	b	a	1	pa1	詞條	
 癧	繁	U+7667	lag8	l	ag	8	lak8	詞條	
 疬	簡	U+75AC	lag8	l	ag	8	lak8	詞條	
-疰	通	U+75B0	tai3	t	ai	3	tʰai3	單字詞條	
 疳	通	U+75B3	gam1	g	am	1	kam1	詞條	~積
 疳	通	U+75B3	zid7	z	id	7	tsit7	詞條	尿~
 痾	繁	U+75FE	ko2	k	o	2	kʰɔ2	詞條	
@@ -2339,7 +2332,7 @@
 瞪	通	U+77AA	dang1	d	ang	1	taŋ1	單字詞條	
 瞭	通	U+77AD	liau2	l	iau	2	liau2	詞條	
 知	通	U+77E5	ai1		ai	1	ai1	詞條	快樂唔~日欸過
-知	通	U+77E5	di1	d	i	1	ti1	單字詞條	攸~麼、~得
+知	通	U+77E5	di1	d	i	1	ti1	單字詞條	㚢~麼、~得
 短	通	U+77ED	don3	d	on	3	tɔn3	單字詞條	
 矮	通	U+77EE	ai3		ai	3	ai3	詞條	
 石	通	U+77F3	sag8	s	ag	8	sak8	單字詞條	
@@ -2483,8 +2476,8 @@
 笼	簡	U+7B3C	lung1	l	ung	1	luŋ1	詞條	爛雞~塞狗徠
 笼	簡	U+7B3C	lung2	l	ung	2	luŋ2	詞條	燈~椒、爛燈~
 笿	通	U+7B3F	lag8	l	ag	8	lak8	詞條	
-等	通	U+7B49	den1	d	en	1	tɛn1	詞條	佢~人、倕~人
-等	通	U+7B49	den3	d	en	3	tɛn3	單字詞條	倕食~飯、~路
+等	通	U+7B49	den1	d	en	1	tɛn1	詞條	㚢~人、佢~人
+等	通	U+7B49	den3	d	en	3	tɛn3	單字詞條	𠊎食~飯、~路
 筋	通	U+7B4B	gin1	g	in	1	kin1	詞條	
 筒	通	U+7B52	tung2	t	ung	2	tʰuŋ2	詞條	
 答	通	U+7B54	dab7	d	ab	7	tap7	單字詞條	
@@ -2531,7 +2524,7 @@
 粑	通	U+7C91	ba1	b	a	1	pa1	詞條	貓揶餈~
 粑	通	U+7C91	ba2	b	a	2	pa2	詞條	屙~、吆~~
 粗	通	U+7C97	cii1	c	ii	1	tsʰɿ1	詞條	
-粘	通	U+7C98	ngiam2	ng	iam	2	ŋiam2	單字詞條	倕~阿哥睡、~嫲
+粘	通	U+7C98	ngiam2	ng	iam	2	ŋiam2	單字詞條	𠊎~阿哥睡、~嫲
 粘	通	U+7C98	zam1	z	am	1	tsam1	詞條	~米
 粟	通	U+7C9F	siug7	s	iug	7	siuk7	詞條	
 粥	通	U+7CA5	zug7	z	ug	7	tsuk7	單字詞條	
@@ -3276,8 +3269,9 @@
 遽	通	U+907D	giag7	g	iag	7	kiak7	單字詞條	行~滴、~惜
 遽	通	U+907D	ti5	t	i	5	tʰi5	詞條	聽~
 邀	通	U+9080	iau1		iau	1	iau1	單字詞條	
-邃	通	U+9083	lai2	l	ai	2	lai2	單字詞條	
+邃	通	U+9083	lai2	l	ai	2	lai2	詞條	
 邋	通	U+908B	lab8	l	ab	8	lap8	單字詞條	
+邌	通	U+908C	lai2	l	ai	2	lai2	單字詞條	
 那	通	U+90A3	na2	n	a	2	na2	詞條	
 邦	通	U+90A6	bang5	b	ang	5	paŋ5	詞條	
 鄰	繁	U+9130	lin2	l	in	2	lin2	詞條	
@@ -3363,9 +3357,9 @@
 鋪	繁	U+92EA	pu5	p	u	5	pʰu5	單字詞條	十華里
 铺	簡	U+94FA	pu1	p	u	1	pʰu1	詞條	打~、捲~蓋
 铺	簡	U+94FA	pu5	p	u	5	pʰu5	單字詞條	十華里
-鏈	繁	U+93C8	lien2	l	ien	2	liɛn2	單字詞條	同倕~轉去
+鏈	繁	U+93C8	lien2	l	ien	2	liɛn2	單字詞條	同𠊎~轉去
 鏈	繁	U+93C8	lien5	l	ien	5	liɛn5	詞條	頦~
-链	簡	U+94FE	lien2	l	ien	2	liɛn2	單字詞條	同倕~轉去
+链	簡	U+94FE	lien2	l	ien	2	liɛn2	單字詞條	同𠊎~轉去
 链	簡	U+94FE	lien5	l	ien	5	liɛn5	詞條	頦~
 鎖	繁	U+9396	so3	s	o	3	sɔ3	詞條	
 锁	簡	U+9501	so3	s	o	3	sɔ3	詞條	
@@ -3445,7 +3439,7 @@
 陋	通	U+964B	leu5	l	eu	5	lɛu5	詞條	
 降	通	U+964D	gong5	g	ong	5	kɔŋ5	單字詞條	
 限	通	U+9650	han5	h	an	5	han5	單字詞條	打~
-限	通	U+9650	ken3	k	en	3	kʰɛn3	單字詞條	倕真係好~
+限	通	U+9650	ken3	k	en	3	kʰɛn3	單字詞條	𠊎真係好~
 陔	通	U+9654	bi1	b	i	1	pi1	詞條	
 除	通	U+9664	cu2	c	u	2	tsʰu2	詞條	
 險	繁	U+96AA	hiam3	h	iam	3	hiam3	單字詞條	
@@ -3710,13 +3704,18 @@
 龙	簡	U+9F99	liung2	l	iung	2	liuŋ2	詞條	
 龜	繁	U+9F9C	gui1	g	ui	1	kui1	詞條	
 龟	簡	U+9F9F	gui1	g	ui	1	kui1	詞條	
+𠊎	通	U+2028E	nga1	ng	a	1	ŋa1	詞條	~個
+𠊎	通	U+2028E	ngai2	ng	ai	2	ŋai2	單字詞條	~係客家人、~個
 𠶧	通	U+20DA7	diam2	d	iam	2	tiam2	詞條	
 孻	繁	U+5B7B	lai5	l	ai	5	lai5	詞條	
 𡥧	簡	U+21967	lai5	l	ai	5	lai5	詞條	
 𡱒	通	U+21C52	dug7	d	ug	7	tuk7	詞條	
 𡳞	通	U+21CDE	lin3	l	in	3	lin3	詞條	
+𤊶	通	U+242B6	lad7	l	ad	7	lat7	單字詞條	
+𤵉	通	U+24D49	tai3	t	ai	3	tʰai3	單字詞條	
 𥻘	通	U+25ED8	kud8	k	ud	8	kʰut8	單字詞條	
 𧊅	通	U+27285	guai3	g	uai	3	kuai3	詞條	
 𧌝	通	U+2731D	ngiam5	ng	iam	5	ŋiam5	詞條	
+𫱔	通	U+2BC54	giung5	g	iung	5	kiuŋ5	單字詞條	
 詝	繁	U+8A5D	cog7	c	og	7	tsʰɔk7	詞條	
 𬣞	簡	U+2C8DE	cog7	c	og	7	tsʰɔk7	詞條	
