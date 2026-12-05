@@ -339,7 +339,6 @@
 倍	通	U+500D	be5	b	e	5	pe5	單字詞條	
 倒	通	U+5012	doo3	d	oo	3	tɔ3	單字詞條	~店、~水
 倒	通	U+5012	doo5	d	oo	5	tɔ5	單字詞條	~找、~車
-倕	通	U+5015	ngai1	ng	ai	1	ŋɑi1	單字詞條	
 倖	繁	U+5016	sheng5	sh	eng	5	ʃeŋ5	詞條	黃~三仙
 幸	簡	U+5E78	sheng5	sh	eng	5	ʃeŋ5	詞條	黃~三仙
 倘	通	U+5018	toong1	t	oong	1	tʰɔŋ1	詞條	
@@ -531,7 +530,7 @@
 凿	簡	U+51FF	co6	c	o	6	tsʰo6	單字詞條	~哩、~子
 刀	通	U+5200	doo1	d	oo	1	tɔ1	單字詞條	
 刁	通	U+5201	dioo1	d	ioo	1	tiɔ1	單字詞條	
-分	通	U+5206	beng1	b	eng	1	peŋ1	單字詞條	~倕、~家
+分	通	U+5206	beng1	b	eng	1	peŋ1	單字詞條	~家、~班
 分	通	U+5206	feng1	f	eng	1	feŋ1	單字詞條	~米、通~
 分	通	U+5206	feng6	f	eng	6	feŋ6	單字詞條	情~、本~
 切	通	U+5207	ce2	c	e	2	tsʰe2	單字詞條	
@@ -1088,7 +1087,7 @@
 嘛	通	U+561B	ma2	m	a	2	mɑ2	詞條	
 嘞	通	U+561E	le1	l	e	1	le1	詞條	有~人、使得口~
 嘞	通	U+561E	le2	l	e	2	le2	單字詞條	好~、成~
-嘞	通	U+561E	le3	l	e	3	le3	詞條	擤鼻~、得豬踩~
+嘞	通	U+561E	le3	l	e	3	le3	詞條	𧻷~、擤鼻~
 嘞	通	U+561E	le5	l	e	5	le5	單字詞條	放學~、來去歸~
 嘞	通	U+561E	le6	l	e	6	le6	詞條	要種~、會來世~
 嘟	通	U+561F	du3	d	u	3	tu3	單字詞條	嘴~~哩
@@ -2379,10 +2378,10 @@
 撄	簡	U+6484	eng1		eng	1	eŋ1	單字詞條	
 撇	通	U+6487	pe2	p	e	2	pʰe2	單字詞條	食~嘞、菜葉黃~嘞
 撇	通	U+6487	pie2	p	ie	2	pʰie2	詞條	潽~、會冇~
-撐	繁	U+6490	cang1	c	ang	1	tsʰɑŋ1	單字詞條	斜柱支撐；籠蓋要~穩、~門棍
+撐	繁	U+6490	cang1	c	ang	1	tsʰɑŋ1	單字詞條	斜柱支撐；~𣎜、籠蓋要~穩
 撐	繁	U+6490	cang5	c	ang	5	tsʰɑŋ5	單字詞條	~棍、~門棍
 撐	繁	U+6490	cang6	c	ang	6	tsʰɑŋ6	單字詞條	~大腹腸
-撑	簡	U+6491	cang1	c	ang	1	tsʰɑŋ1	單字詞條	斜柱支撐；籠蓋要~穩、~門棍
+撑	簡	U+6491	cang1	c	ang	1	tsʰɑŋ1	單字詞條	斜柱支撐；~𣎜、籠蓋要~穩
 撑	簡	U+6491	cang5	c	ang	5	tsʰɑŋ5	單字詞條	~棍、~門棍
 撑	簡	U+6491	cang6	c	ang	6	tsʰɑŋ6	單字詞條	~大腹腸
 撒	通	U+6492	sa5	s	a	5	sɑ5	詞條	
@@ -5257,6 +5256,7 @@
 躍	繁	U+8E8D	cio2	c	io	2	tsʰio2	單字詞條	~博、~前~後
 跃	簡	U+8DC3	ioo3		ioo	3	iɔ3	詞條	紅旗~過汀江
 跃	簡	U+8DC3	cio2	c	io	2	tsʰio2	單字詞條	~博、~前~後
+躐	通	U+8E90	cio2	c	io	2	tsʰio2	詞條	
 身	通	U+8EAB	sheng1	sh	eng	1	ʃeŋ1	單字詞條	
 躲	通	U+8EB2	do3	d	o	3	to3	單字詞條	
 躺	通	U+8EBA	tang3	t	ang	3	tʰɑŋ3	單字詞條	~椅、~牀
@@ -6176,3 +6176,8 @@
 龛	簡	U+9F9B	koong1	k	oong	1	kʰɔŋ1	單字詞條	
 龜	繁	U+9F9C	gui1	g	ui	1	kui1	單字詞條	
 龟	簡	U+9F9F	gui1	g	ui	1	kui1	單字詞條	
+𠊎	通	U+2028E	ngai1	ng	ai	1	ŋɑi1	單字詞條	
+𣎜	通	U+2339C	neng5	n	eng	5	neŋ5	單字詞條	
+𣛮	通	U+236EE	shang6	sh	ang	6	ʃɑŋ6	詞條	
+𧻷	通	U+27EF7	bu1	b	u	1	pu1	單字詞條	
+𧽤	通	U+27F64	bioo1	b	ioo	1	piɔ1	單字詞條	

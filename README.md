@@ -11,8 +11,8 @@
 | [`data/huidong-daling/惠東大嶺.tsv`](data/huidong-daling/惠東大嶺.tsv) | 959 | 914 | 《客家話通用詞典》「惠」欄（2004）＋周日健 1994 補 67 字 |
 | [`data/hongkong-newterritories/香港新界.tsv`](data/hongkong-newterritories/香港新界.tsv) | 12,485 | 11,816 | 香港本土語言保育協會《發音字典》字表 |
 | [`data/xingning/興寧.tsv`](data/xingning/興寧.tsv) | 9,114 | 7,805 | 饒秉才《興寧客家話詞典》（2017）附錄三同音字表 |
-| [`data/changting/長汀.tsv`](data/changting/長汀.tsv) | 6,177 | 5,086 | 周存《長汀話詞典》（2023） |
-| [`data/meixian/梅縣.tsv`](data/meixian/梅縣.tsv) | 3,721 | 3,151 | 張維耿《客家方言標準音詞典》（2020） |
+| [`data/changting/長汀.tsv`](data/changting/長汀.tsv) | 6,182 | 5,091 | 周存《長汀話詞典》（2023） |
+| [`data/meixian/梅縣.tsv`](data/meixian/梅縣.tsv) | 3,720 | 3,150 | 張維耿《客家方言標準音詞典》（2020） |
 | [`data/wuhua/五華.tsv`](data/wuhua/五華.tsv) | 5,788 | 5,061 | 朱炳玉《五華客家話研究》（2010）同音字表 |
 
 十點之中，長汀屬汀州片，其餘九點（含香港新界、五華）同屬客家話粵臺片梅惠小片（《中國語言地圖集》第二版，2012）。1987 年版地圖集分嘉應、興華、新惠、韶南四小片（梅縣在嘉應，大埔、興寧在興華，惠陽、惠東、寶安在新惠），第二版改分梅惠、龍華兩小片，本庫從第二版。
