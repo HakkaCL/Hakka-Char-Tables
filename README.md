@@ -4,7 +4,7 @@
 
 | 方言點 | 條目 | 字數 | 母本 |
 |---|---:|---:|---|
-| [`data/dabu-baihou/大埔百侯.tsv`](data/dabu-baihou/大埔百侯.tsv) | 4,884 | 4,443 | 何耿鏞《客家方言詞典》（2012）＋田調 |
+| [`data/dabu-baihou/大埔百侯.tsv`](data/dabu-baihou/大埔百侯.tsv) | 4,886 | 4,443 | 何耿鏞《客家方言詞典》（2012）＋田調 |
 | [`data/shenzhen-baoan/深圳寶安.tsv`](data/shenzhen-baoan/深圳寶安.tsv) | 19,026 | 14,934 | 《客家話大辭典》寶安腔網絡版 |
 | [`data/huiyang-danshui/惠陽淡水.tsv`](data/huiyang-danshui/惠陽淡水.tsv) | 1,052 | 991 | 《惠陽縣志》方言篇（2003） |
 | [`data/huiyang-1987/惠陽1987.tsv`](data/huiyang-1987/惠陽1987.tsv) | 1,649 | 1,621 | 周日健〈惠陽客家話音系〉（1987）單音節表 |
